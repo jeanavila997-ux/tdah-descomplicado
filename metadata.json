@@ -1,0 +1,6 @@
+{
+  "name": "TDAH Descomplicado",
+  "description": "Uma página de vendas minimalista e persuasiva para o e-book TDAH Descomplicado, estruturada para prender o foco e converter clientes com TDAH através de acessibilidade e interatividade cognitiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

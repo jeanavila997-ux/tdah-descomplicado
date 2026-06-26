@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TDAH Descomplicado — Carrossel Instagram (5 Slides)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=STIX+Two+Text:ital,wght@0,400;0,700;0,900;1,400&family=Source+Code+Pro:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --neon-primary: #BBF351;
+    --neon-secondary: #00BCFF;
+    --neon-accent: #FF00E5;
+    --neon-surface: #FFFFFF;
+    --neon-text: #111827;
+    --neon-dark: #0A0A0F;
+    --neon-warning: #D97706;
+    --neon-danger: #DC2626;
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: #1a1a2e;
+    color: var(--neon-text);
+    padding: 40px 20px;
+  }
+
+  .slide-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 60px;
+    gap: 12px;
+  }
+
+  .slide-label {
+    font-family: 'Source Code Pro', monospace;
+    font-size: 14px;
+    color: var(--neon-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .slide {
+    width: 1080px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
+    box-shadow: 0 0 80px rgba(187, 243, 81, 0.15);
+    border-radius: 8px;
+  }
+
+  /* === SLIDE 1: COVER / HOOK === */
+  .slide-1 {
+    background: var(--neon-dark);
+  }
+
+  .slide-1 .glow-bg-1 {
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(187, 243, 81, 0.3), transparent 70%);
+    filter: blur(40px);
+  }
+
+  .slide-1 .glow-bg-2 {
+    position: absolute;
+    bottom: -150px;
+    left: -100px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 188, 255, 0.2), transparent 70%);
+    filter: blur(50px);
+  }
+
+  .slide-1 .badge-top {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border: 2px solid var(--neon-primary);
+    border-radius: 999px;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--neon-primary);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    box-shadow: 0 0 30px rgba(187, 243, 81, 0.4);
+    align-self: flex-start;
+    margin-bottom: 40px;
+  }
+
+  .slide-1 h1 {
+    position: relative;
+    z-index: 2;
+    font-family: 'STIX Two Text', serif;
+    font-size: 120px;
+    font-weight: 900;
+    line-height: 1.0;
+    color: var(--neon-surface);
+    text-shadow: 0 0 40px rgba(187, 243, 81, 0.5);
+    margin-bottom: 30px;
+  }
+
+  .slide-1 h1 .neon-highlight {
+    color: var(--neon-primary);
+    text-shadow: 0 0 60px var(--neon-primary), 0 0 20px var(--neon-primary);
+  }
+
+  .slide-1 h1 .neon-secondary {
+    color: var(--neon-secondary);
+    text-shadow: 0 0 60px var(--neon-secondary), 0 0 20px var(--neon-secondary);
+  }
+
+  .slide-1 .subtitle {
+    position: relative;
+    z-index: 2;
+    font-size: 32px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 800px;
+    line-height: 1.4;
+  }
+
+  .slide-1 .swipe-hint {
+    position: absolute;
+    bottom: 60px;
+    right: 80px;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 2;
+  }
+
+  .slide-1 .swipe-hint::after {
+    content: '→';
+    font-size: 28px;
+    color: var(--neon-primary);
+    animation: pulse-arrow 1.5s infinite;
+  }
+
+  @keyframes pulse-arrow {
+    0%, 100% { transform: translateX(0); opacity: 1; }
+    50% { transform: translateX(10px); opacity: 0.5; }
+  }
+
+  /* === SLIDE 2: THE PROBLEM === */
+  .slide-2 {
+    background: var(--neon-surface);
+  }
+
+  .slide-2 .slide-num {
+    position: absolute;
+    top: 60px;
+    left: 80px;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--neon-primary);
+    letter-spacing: 3px;
+  }
+
+  .slide-2 h2 {
+    font-family: 'STIX Two Text', serif;
+    font-size: 72px;
+    font-weight: 900;
+    color: var(--neon-text);
+    margin-bottom: 40px;
+    line-height: 1.1;
+  }
+
+  .slide-2 h2 .strike {
+    text-decoration: line-through;
+    text-decoration-color: var(--neon-danger);
+    text-decoration-thickness: 4px;
+  }
+
+  .slide-2 .problem-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .slide-2 .problem-list li {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--neon-text);
+    line-height: 1.4;
+  }
+
+  .slide-2 .problem-list li .icon {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: var(--neon-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--neon-primary);
+    box-shadow: 0 0 30px rgba(187, 243, 81, 0.3);
+  }
+
+  /* === SLIDE 3: THE REASON === */
+  .slide-3 {
+    background: var(--neon-dark);
+  }
+
+  .slide-3 .glow-3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(0, 188, 255, 0.15), transparent 70%);
+    filter: blur(60px);
+  }
+
+  .slide-3 .slide-num {
+    position: absolute;
+    top: 60px;
+    left: 80px;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--neon-secondary);
+    letter-spacing: 3px;
+    z-index: 2;
+  }
+
+  .slide-3 h2 {
+    position: relative;
+    z-index: 2;
+    font-family: 'STIX Two Text', serif;
+    font-size: 84px;
+    font-weight: 900;
+    color: var(--neon-surface);
+    margin-bottom: 50px;
+    line-height: 1.1;
+  }
+
+  .slide-3 h2 .highlight-cyan {
+    color: var(--neon-secondary);
+    text-shadow: 0 0 50px var(--neon-secondary);
+  }
+
+  .slide-3 .brain-visual {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .slide-3 .brain-card {
+    flex: 1;
+    padding: 40px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(0, 188, 255, 0.2);
+    text-align: center;
+  }
+
+  .slide-3 .brain-card .card-title {
+    font-family: 'Source Code Pro', monospace;
+    font-size: 18px;
+    color: var(--neon-secondary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+  }
+
+  .slide-3 .brain-card .card-text {
+    font-size: 28px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.4;
+  }
+
+  .slide-3 .insight {
+    position: relative;
+    z-index: 2;
+    padding: 24px 32px;
+    border-left: 6px solid var(--neon-primary);
+    background: rgba(187, 243, 81, 0.08);
+    border-radius: 0 16px 16px 0;
+    font-size: 32px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.5;
+    max-width: 800px;
+  }
+
+  /* === SLIDE 4: THE SOLUTION === */
+  .slide-4 {
+    background: var(--neon-surface);
+  }
+
+  .slide-4 .slide-num {
+    position: absolute;
+    top: 60px;
+    left: 80px;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--neon-primary);
+    letter-spacing: 3px;
+  }
+
+  .slide-4 h2 {
+    font-family: 'STIX Two Text', serif;
+    font-size: 64px;
+    font-weight: 900;
+    color: var(--neon-text);
+    margin-bottom: 40px;
+    line-height: 1.1;
+  }
+
+  .slide-4 h2 .green {
+    color: #16A34A;
+  }
+
+  .slide-4 .features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  .slide-4 .feature-card {
+    padding: 40px;
+    border-radius: 20px;
+    border: 3px solid var(--neon-text);
+    box-shadow: 0 0 40px rgba(187, 243, 81, 0.2);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slide-4 .feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: var(--neon-primary);
+  }
+
+  .slide-4 .feature-card.cyan::before { background: var(--neon-secondary); }
+  .slide-4 .feature-card.magenta::before { background: var(--neon-accent); }
+  .slide-4 .feature-card.green::before { background: #16A34A; }
+
+  .slide-4 .feature-card .emoji {
+    font-size: 48px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .slide-4 .feature-card h3 {
+    font-family: 'STIX Two Text', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--neon-text);
+    margin-bottom: 12px;
+  }
+
+  .slide-4 .feature-card p {
+    font-size: 22px;
+    font-weight: 400;
+    color: rgba(17, 24, 39, 0.7);
+    line-height: 1.4;
+  }
+
+  /* === SLIDE 5: CTA === */
+  .slide-5 {
+    background: var(--neon-dark);
+    align-items: center;
+    text-align: center;
+  }
+
+  .slide-5 .glow-cta-1 {
+    position: absolute;
+    top: -200px;
+    left: -200px;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(187, 243, 81, 0.25), transparent 70%);
+    filter: blur(50px);
+  }
+
+  .slide-5 .glow-cta-2 {
+    position: absolute;
+    bottom: -200px;
+    right: -200px;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(255, 0, 229, 0.15), transparent 70%);
+    filter: blur(50px);
+  }
+
+  .slide-5 .slide-num {
+    position: absolute;
+    top: 60px;
+    left: 80px;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--neon-primary);
+    letter-spacing: 3px;
+    z-index: 2;
+  }
+
+  .slide-5 h2 {
+    position: relative;
+    z-index: 2;
+    font-family: 'STIX Two Text', serif;
+    font-size: 96px;
+    font-weight: 900;
+    color: var(--neon-surface);
+    line-height: 1.0;
+    margin-bottom: 24px;
+  }
+
+  .slide-5 h2 .green {
+    color: var(--neon-primary);
+    text-shadow: 0 0 60px var(--neon-primary);
+  }
+
+  .slide-5 .price {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 50px;
+  }
+
+  .slide-5 .price .old-price {
+    font-size: 42px;
+    color: rgba(255, 255, 255, 0.4);
+    text-decoration: line-through;
+  }
+
+  .slide-5 .price .new-price {
+    font-family: 'STIX Two Text', serif;
+    font-size: 120px;
+    font-weight: 900;
+    color: var(--neon-primary);
+    text-shadow: 0 0 80px rgba(187, 243, 81, 0.6);
+  }
+
+  .slide-5 .price .currency {
+    font-size: 56px;
+    font-weight: 700;
+    color: var(--neon-primary);
+  }
+
+  .slide-5 .cta-button {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    padding: 28px 60px;
+    background: var(--neon-primary);
+    color: var(--neon-dark);
+    font-family: 'STIX Two Text', serif;
+    font-size: 36px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-radius: 20px;
+    box-shadow: 0 0 60px rgba(187, 243, 81, 0.5);
+    margin-bottom: 30px;
+  }
+
+  .slide-5 .guarantee {
+    position: relative;
+    z-index: 2;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .slide-5 .guarantee .check {
+    color: var(--neon-primary);
+  }
+
+  /* === SHARED === */
+  .slide-1, .slide-3, .slide-5 {
+    color: var(--neon-surface);
+  }
+
+  .print-note {
+    text-align: center;
+    color: rgba(255,255,255,0.3);
+    font-family: 'Source Code Pro', monospace;
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .slide-wrapper { margin-bottom: 0; page-break-after: always; }
+    .slide-label, .print-note { display: none; }
+    .slide { border-radius: 0; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-note">5 SLIDES · 1080x1080px cada · Arraste lateralmente no Instagram · Use "Salvar como PDF" para exportar</div>
+
+<!-- SLIDE 1: HOOK -->
+<div class="slide-wrapper">
+  <div class="slide-label">SLIDE 1/5 — Gancho</div>
+  <div class="slide slide-1">
+    <div class="glow-bg-1"></div>
+    <div class="glow-bg-2"></div>
+    <div class="badge-top">
+      <span>🧠</span> SISTEMA NEURO-COMPATÍVEL
+    </div>
+    <h1>
+      O problema não é<br>
+      sua <span class="neon-highlight">força de vontade.</span><br>
+      É o seu <span class="neon-secondary">sistema.</span>
+    </h1>
+    <p class="subtitle">
+      Agendas tradicionais foram feitas por pessoas neurotípicas. TDAH Descomplicado joga a FAVOR do seu cérebro — não contra ele.
+    </p>
+    <div class="swipe-hint">Arraste para ver</div>
+  </div>
+</div>
+
+<!-- SLIDE 2: THE PROBLEM -->
+<div class="slide-wrapper">
+  <div class="slide-label">SLIDE 2/5 — A Dor</div>
+  <div class="slide slide-2">
+    <div class="slide-num">02 / 05</div>
+    <h2>5 sinais de que<br>seu sistema te <span class="strike">sabota</span>:</h2>
+    <ul class="problem-list">
+      <li><span class="icon">1</span> Esquece reuniões e datas importantes</li>
+      <li><span class="icon">2</span> Abre 30 abas antes de começar qualquer coisa</li>
+      <li><span class="icon">3</span> Trava diante de tarefas grandes demais</li>
+      <li><span class="icon">4</span> Perde chaves, óculos e documentos dentro de casa</li>
+      <li><span class="icon">5</span> Trabalha até exaustão e colapsa nos dias seguintes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SLIDE 3: THE REASON -->
+<div class="slide-wrapper">
+  <div class="slide-label">SLIDE 3/5 — O Porquê</div>
+  <div class="slide slide-3">
+    <div class="glow-3"></div>
+    <div class="slide-num">03 / 05</div>
+    <h2>O cérebro TDAH enxerga<br>o tempo como:<br><span class="highlight-cyan">"Agora" ou "Nunca"</span></h2>
+    <div class="brain-visual">
+      <div class="brain-card">
+        <div class="card-title">Neurotípico</div>
+        <div class="card-text">Prazo em 2 semanas → planeja, divide e executa gradualmente</div>
+      </div>
+      <div class="brain-card" style="border-color: rgba(187,243,81,0.4); background: rgba(187,243,81,0.06);">
+        <div class="card-title" style="color: var(--neon-primary);">TDAH</div>
+        <div class="card-text">Prazo em 2 semanas → não consegue agir. Só funciona sob pânico da véspera</div>
+      </div>
+    </div>
+    <div class="insight">
+      Por isso prazos longos não funcionam. A solução é <strong>fatiar o tempo em blocos de 5 minutos</strong> — o que o método TDAH Descomplicado faz desde o primeiro capítulo.
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 4: THE SOLUTION -->
+<div class="slide-wrapper">
+  <div class="slide-label">SLIDE 4/5 — A Solução</div>
+  <div class="slide slide-4">
+    <div class="slide-num">04 / 05</div>
+    <h2>O kit que joga <span class="green">a favor</span><br>do seu cérebro:</h2>
+    <div class="features">
+      <div class="feature-card">
+        <span class="emoji">🎯</span>
+        <h3>Hiperfoco sob Demanda</h3>
+        <p>Ative seu canal natural de foco sem esperar pelo pânico da data de entrega.</p>
+      </div>
+      <div class="feature-card cyan">
+        <span class="emoji">⏳</span>
+        <h3>Fatiamento de 5 Min</h3>
+        <p>Transforme "Não Agora" em micro-metas que qualquer cérebro TDAH consegue iniciar.</p>
+      </div>
+      <div class="feature-card magenta">
+        <span class="emoji">🧠</span>
+        <h3>Segundo Cérebro</h3>
+        <p>Memória de trabalho blindada com atrito zero. Reduz esquecimentos em 94%.</p>
+      </div>
+      <div class="feature-card green">
+        <span class="emoji">⚖️</span>
+        <h3>Gestão de Dopamina</h3>
+        <p>Ganchos de recompensa imediata que mantêm seu cérebro motivado nas tarefas chatas.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 5: CTA -->
+<div class="slide-wrapper">
+  <div class="slide-label">SLIDE 5/5 — Call to Action</div>
+  <div class="slide slide-5">
+    <div class="glow-cta-1"></div>
+    <div class="glow-cta-2"></div>
+    <div class="slide-num">05 / 05</div>
+    <h2>Recupere suas horas<br>de <span class="green">foco hoje.</span></h2>
+    <div class="price">
+      <span class="old-price">R$ 97</span>
+      <span class="currency">R$</span>
+      <span class="new-price">47</span>
+    </div>
+    <div class="cta-button">
+      Garantir Meu Kit →
+    </div>
+    <div class="guarantee">
+      <span class="check">✓</span> 7 dias de garantia &nbsp;·&nbsp; <span class="check">✓</span> Acesso vitalício &nbsp;·&nbsp; <span class="check">✓</span> Bônus inclusos
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

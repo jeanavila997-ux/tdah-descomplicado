@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-bg: #FDFDFD; /* Pristine white / Clean Minimalism */
+  --color-brand-text: #1A1A1A; /* Crisp deep charcoal for maximum readability */
+  --color-brand-primary: #4F46E5; /* Royal Indigo focus accent */
+  --color-brand-accent: #4F46E5; /* High conversion Clean Indigo for direct action calls */
+  --color-brand-muted: #F3F4F6; /* Extremely soft grey border separators */
+  --color-brand-highlight: #EEF2FF; /* Calming light indigo background tint for low-fatigue callouts */
+}
+
+/* Custom visual pulse for focus anchors without flashing */
+@keyframes calm-pulse {
+  0%, 100% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+
+.animate-calm-pulse {
+  animation: calm-pulse 3s ease-in-out infinite;
+}
+
+/* Hide scrollbars for ultra-minimalist focus look but keep scroll functional */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Styling for ADHD highlighted reading */
+.bionic-reading strong {
+  font-weight: 600;
+  color: var(--color-brand-text);
+}
+
+.bionic-reading span {
+  font-weight: 400;
+  opacity: 1;
+}
+
