@@ -28,7 +28,7 @@ export const DopamineChecklist: React.FC<DopamineChecklistProps> = ({ isBionic }
   };
 
   return (
-    <div className="bg-slate-900/60 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
+    <div className="bg-white/80 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
         <div>
           <span className="text-xs font-mono font-bold text-brand-primary uppercase tracking-widest">

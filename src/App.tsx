@@ -142,7 +142,7 @@ export default function App() {
       </AnimatePresence>
 
       {/* 3. COGNITIVE CONTROL PANEL (FLOATING DOCK) */}
-      <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-999 bg-slate-950/80 backdrop-blur-lg border border-brand-muted/70 py-2.5 px-4 rounded-2xl shadow-2xl flex items-center gap-4 max-w-[95vw] transition-all hover:border-brand-primary/20">
+      <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-999 bg-white/80 backdrop-blur-lg border border-brand-muted/70 py-2.5 px-4 rounded-2xl shadow-2xl flex items-center gap-4 max-w-[95vw] transition-all hover:border-brand-primary/20">
         {/* Bionic Toggle */}
         <button
           onClick={() => setIsBionic(!isBionic)}
@@ -325,7 +325,7 @@ export default function App() {
               
               <a
                 href="#diagnostico"
-                className="flex-1 bg-slate-900 hover:bg-slate-800 text-brand-text border border-brand-muted font-display font-bold py-4 px-8 rounded-xl text-sm uppercase tracking-wider transition-colors flex items-center justify-content-center gap-2 text-center"
+                className="flex-1 bg-white hover:bg-slate-50 text-brand-text border border-brand-muted font-display font-bold py-4 px-8 rounded-xl text-sm uppercase tracking-wider transition-colors flex items-center justify-content-center gap-2 text-center"
               >
                 <span>Fazer Teste de Sobrecarga</span>
               </a>
@@ -347,7 +347,7 @@ export default function App() {
                 <div className="absolute inset-0 bg-brand-primary/10 rounded-3xl blur-2xl -z-10 group-hover:scale-105 transition-transform duration-500" />
               )}
               
-              <div className="bg-slate-900/60 backdrop-blur border border-brand-muted p-4 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <div className="bg-white/80 backdrop-blur border border-brand-muted p-4 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
                 {!imageError ? (
                   <img
                     src={coverImagePath}
@@ -425,7 +425,7 @@ export default function App() {
       </section>
 
       {/* 8. BENEFITS BENTO SECTION */}
-      <section className="py-16 bg-[#0c1322] border-y border-brand-muted">
+      <section className="py-16 bg-slate-50 border-y border-brand-muted">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           
           <div className="text-center mb-12 space-y-2">
@@ -442,7 +442,7 @@ export default function App() {
             {benefitItems.map((item) => (
               <div 
                 key={item.id} 
-                className="p-6 rounded-2xl border border-brand-muted bg-slate-900/40 hover:bg-slate-900/80 hover:shadow-[0_0_20px_rgba(0,188,255,0.15)] transition-all duration-300 flex flex-col justify-between group"
+                className="p-6 rounded-2xl border border-brand-muted bg-white hover:bg-white hover:shadow-md transition-all duration-300 flex flex-col justify-between group"
               >
                 <div>
                   <div className="h-12 w-12 rounded-xl bg-brand-primary/5 flex items-center justify-content-center text-2xl mb-4 group-hover:scale-110 transition-transform">
@@ -516,7 +516,7 @@ export default function App() {
       </section>
 
       {/* 10. CURRICULUM ACCORDION (REDUCING INFORMATION OVERLOAD) */}
-      <section className="py-16 bg-[#0c1322] border-y border-brand-muted">
+      <section className="py-16 bg-slate-50 border-y border-brand-muted">
         <div className="max-w-3xl mx-auto px-6">
           
           <div className="text-center mb-10 space-y-2">
@@ -536,7 +536,7 @@ export default function App() {
                 <div 
                   key={mod.id} 
                   className={`border rounded-xl transition-all duration-300 ${
-                    isExpanded ? "border-brand-primary bg-brand-bg/30" : "border-brand-muted bg-slate-900/50"
+                    isExpanded ? "border-brand-primary bg-brand-bg/30" : "border-brand-muted bg-white"
                   }`}
                 >
                   <button
@@ -601,7 +601,7 @@ export default function App() {
       </section>
 
       {/* 12. SOCIAL PROOF (TESTIMONIALS) */}
-      <section className="py-16 bg-[#0c1322] border-y border-brand-muted">
+      <section className="py-16 bg-slate-50 border-y border-brand-muted">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           
           <div className="text-center mb-12 space-y-2">
@@ -668,7 +668,7 @@ export default function App() {
             return (
               <div 
                 key={faq.id} 
-                className="border border-brand-muted rounded-xl bg-slate-900/50 transition-all overflow-hidden"
+                className="border border-brand-muted rounded-xl bg-white transition-all overflow-hidden"
               >
                 <button
                   onClick={() => toggleFaq(faq.id)}

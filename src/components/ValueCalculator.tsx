@@ -19,7 +19,7 @@ export const ValueCalculator: React.FC<ValueCalculatorProps> = ({ isBionic }) =>
   const leakCoverageRatio = Math.round(monthlyLeak / ebookPrice);
 
   return (
-    <div className="bg-slate-900/60 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
+    <div className="bg-white/80 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
       <div className="text-center mb-6">
         <span className="text-xs font-mono font-bold text-brand-accent uppercase tracking-widest bg-brand-highlight px-3 py-1 rounded-full border border-brand-accent/20">
           Calculadora de Custo Cognitivo ⏳

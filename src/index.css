@@ -6,12 +6,12 @@
   --font-display: "STIX Two Text", serif;
   --font-mono: "Source Code Pro", monospace;
   
-  --color-brand-bg: #080c14; /* Deep dark space */
-  --color-brand-text: #f3f4f6; /* Off-white for high contrast */
-  --color-brand-primary: #BBF351; /* Neon green primary */
-  --color-brand-accent: #00BCFF; /* Electric blue accent */
-  --color-brand-muted: #1e293b; /* Dark borders */
-  --color-brand-highlight: rgba(187, 243, 81, 0.1); /* Soft neon green highlight */
+  --color-brand-bg: #FAFBFD; /* Pristine soft white / Clean Minimalism */
+  --color-brand-text: #1E293B; /* Deep slate gray for maximum readability */
+  --color-brand-primary: #4F46E5; /* Calm indigo focus accent */
+  --color-brand-accent: #0EA5E9; /* Softer ciano/sky accent for sub-elements */
+  --color-brand-muted: #E2E8F0; /* Soft grey border separators */
+  --color-brand-highlight: #EEF2FF; /* Calming light indigo background tint */
 }
 
 /* Custom visual pulse for focus anchors without flashing */

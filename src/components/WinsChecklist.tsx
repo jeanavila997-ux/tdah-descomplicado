@@ -34,7 +34,7 @@ export const WinsChecklist: React.FC<WinsChecklistProps> = ({ isBionic, onCtaCli
   const progressPercent = Math.round((totalPoints / maxPoints) * 100);
 
   return (
-    <div className="bg-slate-900/60 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
+    <div className="bg-white/80 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
       <div className="text-center mb-6">
         <div className="inline-flex h-10 w-10 rounded-full bg-brand-highlight text-brand-primary items-center justify-center mb-3">
           <Award className="h-5 w-5 animate-calm-pulse" />

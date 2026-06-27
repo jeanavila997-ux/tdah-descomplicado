@@ -65,7 +65,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
 
   return (
     <div className="fixed inset-0 bg-brand-text/50 backdrop-blur-sm z-9999 flex items-center justify-content-center p-4">
-      <div className="bg-[#0e1626] border border-brand-muted w-full max-w-lg rounded-2xl shadow-2xl relative overflow-hidden flex flex-col max-h-[90vh]">
+      <div className="bg-white border border-brand-muted w-full max-w-lg rounded-2xl shadow-2xl relative overflow-hidden flex flex-col max-h-[90vh]">
         
         {/* Copy Success Toast */}
         {showCopyToast && (
@@ -203,7 +203,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
                   <div className="inline-block p-4 border border-brand-muted rounded-2xl bg-brand-bg">
                     <div className="h-40 w-40 bg-brand-text/10 rounded flex items-center justify-content-center relative">
                       <QrCode className="h-28 w-28 text-brand-text/80" />
-                      <div className="absolute inset-0 bg-slate-950/85 flex flex-col items-center justify-content-center p-2 rounded">
+                      <div className="absolute inset-0 bg-white/85 flex flex-col items-center justify-content-center p-2 rounded">
                         <span className="text-[10px] font-mono font-bold text-brand-primary tracking-widest block uppercase mb-1">Cakto Pay</span>
                         <div className="h-10 w-10 rounded bg-brand-primary/10 flex items-center justify-content-center">
                           <CheckCircle className="h-5 w-5 text-brand-primary" />
