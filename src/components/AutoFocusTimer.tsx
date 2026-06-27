@@ -75,7 +75,7 @@ export const AutoFocusTimer: React.FC<AutoFocusTimerProps> = ({ isBionic }) => {
   const progressPercent = ((25 * 60 - secondsLeft) / (25 * 60)) * 100;
 
   return (
-    <div className="bg-white border border-brand-muted rounded-2xl p-6 shadow-sm max-w-md mx-auto transition-all duration-300 hover:shadow-md text-center">
+    <div className="bg-slate-900/60 backdrop-blur border border-brand-muted rounded-2xl p-6 shadow-sm max-w-md mx-auto transition-all duration-300 hover:shadow-md text-center">
       {/* Hidden Audio Chime */}
       <audio 
         ref={audioRef}

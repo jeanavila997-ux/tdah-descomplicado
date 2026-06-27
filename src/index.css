@@ -1,16 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=Source+Code+Pro:wght@400;600&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Roboto", sans-serif;
+  --font-display: "STIX Two Text", serif;
+  --font-mono: "Source Code Pro", monospace;
   
-  --color-brand-bg: #FDFDFD; /* Pristine white / Clean Minimalism */
-  --color-brand-text: #1A1A1A; /* Crisp deep charcoal for maximum readability */
-  --color-brand-primary: #4F46E5; /* Royal Indigo focus accent */
-  --color-brand-accent: #4F46E5; /* High conversion Clean Indigo for direct action calls */
-  --color-brand-muted: #F3F4F6; /* Extremely soft grey border separators */
-  --color-brand-highlight: #EEF2FF; /* Calming light indigo background tint for low-fatigue callouts */
+  --color-brand-bg: #080c14; /* Deep dark space */
+  --color-brand-text: #f3f4f6; /* Off-white for high contrast */
+  --color-brand-primary: #BBF351; /* Neon green primary */
+  --color-brand-accent: #00BCFF; /* Electric blue accent */
+  --color-brand-muted: #1e293b; /* Dark borders */
+  --color-brand-highlight: rgba(187, 243, 81, 0.1); /* Soft neon green highlight */
 }
 
 /* Custom visual pulse for focus anchors without flashing */

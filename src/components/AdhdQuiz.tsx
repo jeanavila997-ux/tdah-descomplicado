@@ -73,7 +73,7 @@ export const AdhdQuiz: React.FC<AdhdQuizProps> = ({ isBionic, onCtaClick }) => {
   }
 
   return (
-    <div className="bg-white border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
+    <div className="bg-slate-900/60 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
       {!showResult ? (
         <div>
           {/* Header */}
@@ -177,7 +177,7 @@ export const AdhdQuiz: React.FC<AdhdQuizProps> = ({ isBionic, onCtaClick }) => {
           </div>
 
           {/* Profile Card */}
-          <div className="text-left border border-brand-muted rounded-xl p-5 mb-6 bg-white shadow-sm">
+          <div className="text-left border border-brand-muted rounded-xl p-5 mb-6 bg-slate-950/60 shadow-sm">
             <span className="text-xs font-mono font-bold text-brand-primary block mb-1 uppercase tracking-wider">Seu Perfil Cognitivo</span>
             <h4 className="font-display font-bold text-lg text-brand-text mb-2 flex items-center gap-2">
               {profileName}
