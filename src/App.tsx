@@ -40,9 +40,11 @@ import coverImage from "./assets/images/capa-ebook.png";
 import binauralAudio from "./assets/binaural.wav";
 import brownNoiseAudio from "./assets/brown_noise.wav";
 import whiteNoiseAudio from "./assets/white_noise.wav";
+import gammaAudio from "./assets/gamma_40hz.wav";
 
 const AUDIO_TRACKS = [
   { id: "binaural", name: "Frequência Alfa (10Hz)", src: binauralAudio, desc: "Ondas binaurais para relaxamento mental e foco ativo." },
+  { id: "gamma", name: "Ondas Gama (40Hz)", src: gammaAudio, desc: "Binaural de alta frequência recomendado para foco cognitivo intenso." },
   { id: "brown", name: "Ruído Marrom Profundo", src: brownNoiseAudio, desc: "Som grave e denso, perfeito para silenciar pensamentos acelerados." },
   { id: "white", name: "Som de Chuva Suave", src: whiteNoiseAudio, desc: "Ruído rosa modulado para isolamento acústico natural." }
 ];
