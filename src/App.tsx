@@ -42,9 +42,9 @@ import brownNoiseAudio from "./assets/brown_noise.wav";
 import whiteNoiseAudio from "./assets/white_noise.wav";
 
 const AUDIO_TRACKS = [
-  { id: "binaural", name: "Ondas Binaurais (40Hz)", src: binauralAudio, desc: "Sincroniza as ondas cerebrais para foco profundo." },
-  { id: "brown", name: "Ruído Marrom Calmo", src: brownNoiseAudio, desc: "Som denso e grave que bloqueia pensamentos acelerados." },
-  { id: "white", name: "Ruído Branco", src: whiteNoiseAudio, desc: "Frequência constante ideal para abafar sons externos." }
+  { id: "binaural", name: "Frequência Alfa (10Hz)", src: binauralAudio, desc: "Ondas binaurais para relaxamento mental e foco ativo." },
+  { id: "brown", name: "Ruído Marrom Profundo", src: brownNoiseAudio, desc: "Som grave e denso, perfeito para silenciar pensamentos acelerados." },
+  { id: "white", name: "Som de Chuva Suave", src: whiteNoiseAudio, desc: "Ruído rosa modulado para isolamento acústico natural." }
 ];
 
 // Try to resolve the generated cover mockup, fallback to visual component if needed
