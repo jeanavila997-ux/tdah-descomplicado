@@ -1,15 +1,18 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&family=Source+Code+Pro:wght@400;600&display=swap');
+/* Google Fonts removed — tipografia servida via @fontsource-variable/geist (self-hosted) */
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
+@import "@fontsource/caveat";
 
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --font-sans: "Roboto", sans-serif;
-  --font-display: "STIX Two Text", serif;
-  --font-mono: "Source Code Pro", monospace;
+  /* Tipografia: Geist Variable (self-hosted via @fontsource-variable/geist) */
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-handwritten: "Caveat", cursive;
 
   --color-brand-bg: #FAFBFD; /* Pristine soft white / Clean Minimalism */
   --color-brand-text: #1E293B; /* Deep slate gray for maximum readability */
@@ -17,6 +20,10 @@
   --color-brand-accent: #0EA5E9; /* Softer ciano/sky accent for sub-elements */
   --color-brand-muted: #E2E8F0; /* Soft grey border separators */
   --color-brand-highlight: #EEF2FF; /* Calming light indigo background tint */
+}
+
+.font-handwritten {
+  font-family: var(--font-handwritten);
 }
 
 /* Custom visual pulse for focus anchors without flashing */
