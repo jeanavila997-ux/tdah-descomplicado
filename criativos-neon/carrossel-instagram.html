@@ -11,19 +11,19 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   :root {
-    --neon-primary: #BBF351;
-    --neon-secondary: #00BCFF;
-    --neon-accent: #FF00E5;
+    --neon-primary: #4F46E5;
+    --neon-secondary: #0EA5E9;
+    --neon-accent: #F43F5E;
     --neon-surface: #FFFFFF;
-    --neon-text: #111827;
-    --neon-dark: #0A0A0F;
-    --neon-warning: #D97706;
-    --neon-danger: #DC2626;
+    --neon-text: #1E293B;
+    --neon-dark: #FAFBFD;
+    --neon-warning: #F59E0B;
+    --neon-danger: #EF4444;
   }
 
   body {
     font-family: 'Roboto', sans-serif;
-    background: #1a1a2e;
+    background: #E2E8F0;
     color: var(--neon-text);
     padding: 40px 20px;
   }
@@ -53,7 +53,7 @@
     flex-direction: column;
     justify-content: center;
     padding: 80px;
-    box-shadow: 0 0 80px rgba(187, 243, 81, 0.15);
+    box-shadow: 0 10px 40px rgba(79, 70, 229, 0.08);
     border-radius: 8px;
   }
 
@@ -68,7 +68,7 @@
     right: -100px;
     width: 500px;
     height: 500px;
-    background: radial-gradient(circle, rgba(187, 243, 81, 0.3), transparent 70%);
+    background: radial-gradient(circle, rgba(79, 70, 229, 0.08), transparent 70%);
     filter: blur(40px);
   }
 
@@ -78,7 +78,7 @@
     left: -100px;
     width: 600px;
     height: 600px;
-    background: radial-gradient(circle, rgba(0, 188, 255, 0.2), transparent 70%);
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.05), transparent 70%);
     filter: blur(50px);
   }
 
@@ -97,7 +97,7 @@
     color: var(--neon-primary);
     text-transform: uppercase;
     letter-spacing: 3px;
-    box-shadow: 0 0 30px rgba(187, 243, 81, 0.4);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
     align-self: flex-start;
     margin-bottom: 40px;
   }
@@ -109,19 +109,16 @@
     font-size: 120px;
     font-weight: 900;
     line-height: 1.0;
-    color: var(--neon-surface);
-    text-shadow: 0 0 40px rgba(187, 243, 81, 0.5);
+    color: var(--neon-text);
     margin-bottom: 30px;
   }
 
   .slide-1 h1 .neon-highlight {
     color: var(--neon-primary);
-    text-shadow: 0 0 60px var(--neon-primary), 0 0 20px var(--neon-primary);
   }
 
   .slide-1 h1 .neon-secondary {
     color: var(--neon-secondary);
-    text-shadow: 0 0 60px var(--neon-secondary), 0 0 20px var(--neon-secondary);
   }
 
   .slide-1 .subtitle {
@@ -129,7 +126,7 @@
     z-index: 2;
     font-size: 32px;
     font-weight: 300;
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(30, 41, 59, 0.7);
     max-width: 800px;
     line-height: 1.4;
   }
@@ -140,7 +137,7 @@
     right: 80px;
     font-family: 'Source Code Pro', monospace;
     font-size: 18px;
-    color: rgba(255, 255, 255, 0.4);
+    color: rgba(30, 41, 59, 0.5);
     display: flex;
     align-items: center;
     gap: 10px;
@@ -218,8 +215,7 @@
     justify-content: center;
     font-size: 28px;
     font-weight: 900;
-    color: var(--neon-primary);
-    box-shadow: 0 0 30px rgba(187, 243, 81, 0.3);
+    color: var(--neon-surface);
   }
 
   /* === SLIDE 3: THE REASON === */
@@ -234,7 +230,7 @@
     transform: translate(-50%, -50%);
     width: 700px;
     height: 700px;
-    background: radial-gradient(circle, rgba(0, 188, 255, 0.15), transparent 70%);
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.05), transparent 70%);
     filter: blur(60px);
   }
 
@@ -256,14 +252,13 @@
     font-family: 'STIX Two Text', serif;
     font-size: 84px;
     font-weight: 900;
-    color: var(--neon-surface);
+    color: var(--neon-text);
     margin-bottom: 50px;
     line-height: 1.1;
   }
 
   .slide-3 h2 .highlight-cyan {
     color: var(--neon-secondary);
-    text-shadow: 0 0 50px var(--neon-secondary);
   }
 
   .slide-3 .brain-visual {
@@ -278,8 +273,8 @@
     flex: 1;
     padding: 40px;
     border-radius: 24px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px solid rgba(0, 188, 255, 0.2);
+    background: var(--neon-surface);
+    border: 2px solid rgba(14, 165, 233, 0.2);
     text-align: center;
   }
 
@@ -295,7 +290,7 @@
   .slide-3 .brain-card .card-text {
     font-size: 28px;
     font-weight: 400;
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--neon-text);
     line-height: 1.4;
   }
 
@@ -304,10 +299,10 @@
     z-index: 2;
     padding: 24px 32px;
     border-left: 6px solid var(--neon-primary);
-    background: rgba(187, 243, 81, 0.08);
+    background: rgba(79, 70, 229, 0.08);
     border-radius: 0 16px 16px 0;
     font-size: 32px;
-    color: rgba(255, 255, 255, 0.9);
+    color: var(--neon-text);
     line-height: 1.5;
     max-width: 800px;
   }
@@ -350,8 +345,8 @@
   .slide-4 .feature-card {
     padding: 40px;
     border-radius: 20px;
-    border: 3px solid var(--neon-text);
-    box-shadow: 0 0 40px rgba(187, 243, 81, 0.2);
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.05);
     position: relative;
     overflow: hidden;
   }
@@ -387,7 +382,7 @@
   .slide-4 .feature-card p {
     font-size: 22px;
     font-weight: 400;
-    color: rgba(17, 24, 39, 0.7);
+    color: rgba(30, 41, 59, 0.7);
     line-height: 1.4;
   }
 
@@ -404,7 +399,7 @@
     left: -200px;
     width: 700px;
     height: 700px;
-    background: radial-gradient(circle, rgba(187, 243, 81, 0.25), transparent 70%);
+    background: radial-gradient(circle, rgba(79, 70, 229, 0.08), transparent 70%);
     filter: blur(50px);
   }
 
@@ -414,7 +409,7 @@
     right: -200px;
     width: 700px;
     height: 700px;
-    background: radial-gradient(circle, rgba(255, 0, 229, 0.15), transparent 70%);
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.06), transparent 70%);
     filter: blur(50px);
   }
 
@@ -436,14 +431,13 @@
     font-family: 'STIX Two Text', serif;
     font-size: 96px;
     font-weight: 900;
-    color: var(--neon-surface);
+    color: var(--neon-text);
     line-height: 1.0;
     margin-bottom: 24px;
   }
 
   .slide-5 h2 .green {
     color: var(--neon-primary);
-    text-shadow: 0 0 60px var(--neon-primary);
   }
 
   .slide-5 .price {
@@ -457,7 +451,7 @@
 
   .slide-5 .price .old-price {
     font-size: 42px;
-    color: rgba(255, 255, 255, 0.4);
+    color: rgba(30, 41, 59, 0.4);
     text-decoration: line-through;
   }
 
@@ -465,14 +459,13 @@
     font-family: 'STIX Two Text', serif;
     font-size: 120px;
     font-weight: 900;
-    color: var(--neon-primary);
-    text-shadow: 0 0 80px rgba(187, 243, 81, 0.6);
+    color: var(--neon-text);
   }
 
   .slide-5 .price .currency {
     font-size: 56px;
     font-weight: 700;
-    color: var(--neon-primary);
+    color: var(--neon-text);
   }
 
   .slide-5 .cta-button {
@@ -483,14 +476,14 @@
     gap: 16px;
     padding: 28px 60px;
     background: var(--neon-primary);
-    color: var(--neon-dark);
+    color: var(--neon-surface);
     font-family: 'STIX Two Text', serif;
     font-size: 36px;
     font-weight: 900;
     text-transform: uppercase;
     letter-spacing: 3px;
     border-radius: 20px;
-    box-shadow: 0 0 60px rgba(187, 243, 81, 0.5);
+    box-shadow: 0 8px 30px rgba(79, 70, 229, 0.3);
     margin-bottom: 30px;
   }
 
@@ -499,7 +492,7 @@
     z-index: 2;
     font-family: 'Source Code Pro', monospace;
     font-size: 22px;
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(30, 41, 59, 0.5);
     text-transform: uppercase;
     letter-spacing: 2px;
   }
@@ -510,12 +503,12 @@
 
   /* === SHARED === */
   .slide-1, .slide-3, .slide-5 {
-    color: var(--neon-surface);
+    color: var(--neon-text);
   }
 
   .print-note {
     text-align: center;
-    color: rgba(255,255,255,0.3);
+    color: rgba(30, 41, 59, 0.4);
     font-family: 'Source Code Pro', monospace;
     font-size: 14px;
     margin-bottom: 40px;
@@ -582,7 +575,7 @@
         <div class="card-title">Neurotípico</div>
         <div class="card-text">Prazo em 2 semanas → planeja, divide e executa gradualmente</div>
       </div>
-      <div class="brain-card" style="border-color: rgba(187,243,81,0.4); background: rgba(187,243,81,0.06);">
+      <div class="brain-card" style="border-color: rgba(79, 70, 229, 0.4); background: rgba(79, 70, 229, 0.06);">
         <div class="card-title" style="color: var(--neon-primary);">TDAH</div>
         <div class="card-text">Prazo em 2 semanas → não consegue agir. Só funciona sob pânico da véspera</div>
       </div>

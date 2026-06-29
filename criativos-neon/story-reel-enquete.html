@@ -11,17 +11,17 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   :root {
-    --neon-primary: #BBF351;
-    --neon-secondary: #00BCFF;
-    --neon-accent: #FF00E5;
+    --neon-primary: #4F46E5;
+    --neon-secondary: #0EA5E9;
+    --neon-accent: #F43F5E;
     --neon-surface: #FFFFFF;
-    --neon-text: #111827;
-    --neon-dark: #0A0A0F;
+    --neon-text: #1E293B;
+    --neon-dark: #FAFBFD;
   }
 
   body {
     font-family: 'Roboto', sans-serif;
-    background: #1a1a2e;
+    background: #E2E8F0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -32,7 +32,7 @@
   .label {
     font-family: 'Source Code Pro', monospace;
     font-size: 14px;
-    color: #666;
+    color: #64748B;
     text-transform: uppercase;
     letter-spacing: 2px;
   }
@@ -65,7 +65,7 @@
     position: relative;
     overflow: hidden;
     border-radius: 12px;
-    box-shadow: 0 0 80px rgba(187, 243, 81, 0.15);
+    box-shadow: 0 10px 40px rgba(79, 70, 229, 0.08);
   }
 
   /* === STORY 1: ENQUETE "Você já abandonou um planner?" === */
@@ -82,7 +82,7 @@
     right: -150px;
     width: 600px;
     height: 600px;
-    background: radial-gradient(circle, rgba(187, 243, 81, 0.2), transparent 70%);
+    background: radial-gradient(circle, rgba(79, 70, 229, 0.08), transparent 70%);
     filter: blur(50px);
   }
 
@@ -92,7 +92,7 @@
     left: -100px;
     width: 500px;
     height: 500px;
-    background: radial-gradient(circle, rgba(0, 188, 255, 0.12), transparent 70%);
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.05), transparent 70%);
     filter: blur(50px);
   }
 
@@ -116,14 +116,14 @@
     font-family: 'STIX Two Text', serif;
     font-size: 24px;
     font-weight: 900;
-    color: var(--neon-dark);
-    box-shadow: 0 0 30px rgba(187, 243, 81, 0.4);
+    color: var(--neon-surface);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
   }
 
   .story-1 .brand .name {
     font-size: 24px;
     font-weight: 700;
-    color: var(--neon-surface);
+    color: var(--neon-text);
   }
 
   .story-1 .tag {
@@ -143,7 +143,6 @@
     letter-spacing: 2px;
     align-self: flex-start;
     margin-bottom: 40px;
-    box-shadow: 0 0 25px rgba(0, 188, 255, 0.2);
   }
 
   .story-1 h1 {
@@ -153,13 +152,12 @@
     font-size: 80px;
     font-weight: 900;
     line-height: 1.05;
-    color: var(--neon-surface);
+    color: var(--neon-text);
     margin-bottom: 60px;
   }
 
   .story-1 h1 .green {
     color: var(--neon-primary);
-    text-shadow: 0 0 50px rgba(187, 243, 81, 0.5);
   }
 
   .story-1 .poll-section {
@@ -175,7 +173,7 @@
     font-family: 'Source Code Pro', monospace;
     font-size: 20px;
     font-weight: 700;
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(30, 41, 59, 0.5);
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 8px;
@@ -183,21 +181,21 @@
 
   .story-1 .poll-option {
     padding: 28px 36px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 2px solid rgba(255, 255, 255, 0.1);
+    background: var(--neon-surface);
+    border: 2px solid #E2E8F0;
     border-radius: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     font-size: 36px;
     font-weight: 700;
-    color: var(--neon-surface);
+    color: var(--neon-text);
     transition: all 0.3s;
   }
 
   .story-1 .poll-option.yes {
-    border-color: rgba(187, 243, 81, 0.3);
-    background: rgba(187, 243, 81, 0.05);
+    border-color: rgba(79, 70, 229, 0.3);
+    background: rgba(79, 70, 229, 0.05);
   }
 
   .story-1 .poll-option.yes .option-text {
@@ -205,8 +203,8 @@
   }
 
   .story-1 .poll-option.no {
-    border-color: rgba(0, 188, 255, 0.3);
-    background: rgba(0, 188, 255, 0.05);
+    border-color: rgba(14, 165, 233, 0.3);
+    background: rgba(14, 165, 233, 0.05);
   }
 
   .story-1 .poll-option.no .option-text {
@@ -220,7 +218,7 @@
   .story-1 .poll-percentage {
     font-family: 'Source Code Pro', monospace;
     font-size: 24px;
-    color: rgba(255, 255, 255, 0.3);
+    color: rgba(30, 41, 59, 0.4);
   }
 
   .story-1 .bottom-cta {
@@ -232,7 +230,7 @@
 
   .story-1 .bottom-cta .text {
     font-size: 24px;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(30, 41, 59, 0.6);
     margin-bottom: 20px;
   }
 
@@ -265,7 +263,7 @@
     transform: translate(-50%, -50%);
     width: 900px;
     height: 900px;
-    background: radial-gradient(circle, rgba(187, 243, 81, 0.15), transparent 60%);
+    background: radial-gradient(circle, rgba(79, 70, 229, 0.08), transparent 60%);
     filter: blur(80px);
   }
 
@@ -275,7 +273,7 @@
     right: -100px;
     width: 500px;
     height: 500px;
-    background: radial-gradient(circle, rgba(255, 0, 229, 0.1), transparent 70%);
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.05), transparent 70%);
     filter: blur(50px);
   }
 
@@ -299,13 +297,13 @@
     font-family: 'STIX Two Text', serif;
     font-size: 24px;
     font-weight: 900;
-    color: var(--neon-dark);
+    color: var(--neon-surface);
   }
 
   .story-2 .brand .name {
     font-size: 24px;
     font-weight: 700;
-    color: var(--neon-surface);
+    color: var(--neon-text);
   }
 
   .story-2 .tag {
@@ -315,13 +313,13 @@
     align-items: center;
     gap: 8px;
     padding: 10px 24px;
-    background: rgba(220, 38, 38, 0.15);
-    border: 2px solid rgba(220, 38, 38, 0.4);
+    background: rgba(244, 63, 94, 0.15);
+    border: 2px solid rgba(244, 63, 94, 0.4);
     border-radius: 999px;
     font-family: 'Source Code Pro', monospace;
     font-size: 20px;
     font-weight: 700;
-    color: #FF6B6B;
+    color: var(--neon-accent);
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 40px;
@@ -334,13 +332,12 @@
     font-size: 72px;
     font-weight: 900;
     line-height: 1.05;
-    color: var(--neon-surface);
+    color: var(--neon-text);
     margin-bottom: 40px;
   }
 
   .story-2 h1 .green {
     color: var(--neon-primary);
-    text-shadow: 0 0 60px rgba(187, 243, 81, 0.6);
   }
 
   .story-2 .countdown {
@@ -362,7 +359,6 @@
     font-size: 120px;
     font-weight: 900;
     color: var(--neon-primary);
-    text-shadow: 0 0 60px rgba(187, 243, 81, 0.5);
     line-height: 1;
   }
 
@@ -370,7 +366,7 @@
     font-family: 'Source Code Pro', monospace;
     font-size: 18px;
     font-weight: 700;
-    color: rgba(255, 255, 255, 0.4);
+    color: rgba(30, 41, 59, 0.5);
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-top: 8px;
@@ -380,7 +376,7 @@
     font-family: 'STIX Two Text', serif;
     font-size: 80px;
     font-weight: 900;
-    color: rgba(255, 255, 255, 0.2);
+    color: rgba(30, 41, 59, 0.2);
     display: flex;
     align-items: flex-start;
   }
@@ -396,7 +392,7 @@
 
   .story-2 .price-row .old-price {
     font-size: 40px;
-    color: rgba(255, 255, 255, 0.3);
+    color: rgba(30, 41, 59, 0.4);
     text-decoration: line-through;
   }
 
@@ -404,21 +400,20 @@
     font-family: 'STIX Two Text', serif;
     font-size: 100px;
     font-weight: 900;
-    color: var(--neon-primary);
-    text-shadow: 0 0 80px rgba(187, 243, 81, 0.5);
+    color: var(--neon-text);
   }
 
   .story-2 .price-row .currency {
     font-size: 48px;
     font-weight: 700;
-    color: var(--neon-primary);
+    color: var(--neon-text);
   }
 
   .story-2 .cta-text {
     position: relative;
     z-index: 2;
     font-size: 28px;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(30, 41, 59, 0.6);
     margin-bottom: 16px;
   }
 
@@ -456,7 +451,7 @@
     left: -100px;
     width: 500px;
     height: 500px;
-    background: radial-gradient(circle, rgba(187, 243, 81, 0.15), transparent 70%);
+    background: radial-gradient(circle, rgba(79, 70, 229, 0.05), transparent 70%);
     filter: blur(40px);
   }
 
@@ -501,7 +496,7 @@
     font-family: 'Source Code Pro', monospace;
     font-size: 18px;
     font-weight: 700;
-    color: var(--neon-text);
+    color: var(--neon-surface);
     text-transform: uppercase;
     letter-spacing: 2px;
     align-self: flex-start;
@@ -532,7 +527,6 @@
     height: 8px;
     background: var(--neon-primary);
     border-radius: 4px;
-    box-shadow: 0 0 15px var(--neon-primary);
   }
 
   .story-3 .feature-list {
@@ -565,8 +559,7 @@
     justify-content: center;
     font-size: 24px;
     font-weight: 900;
-    color: var(--neon-text);
-    box-shadow: 0 0 20px rgba(187, 243, 81, 0.3);
+    color: var(--neon-surface);
   }
 
   .story-3 .screenshot-mockup {
@@ -574,6 +567,8 @@
     z-index: 2;
     flex: 1;
     background: var(--neon-dark);
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.05);
     border-radius: 24px;
     padding: 40px;
     display: flex;
@@ -597,13 +592,13 @@
     font-family: 'STIX Two Text', serif;
     font-size: 36px;
     font-weight: 900;
-    color: var(--neon-surface);
+    color: var(--neon-text);
     text-align: center;
   }
 
   .story-3 .screenshot-mockup .mockup-text {
     font-size: 18px;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(30, 41, 59, 0.65);
     text-align: center;
     max-width: 600px;
     line-height: 1.5;
@@ -612,14 +607,14 @@
   .story-3 .screenshot-mockup .mockup-button {
     padding: 16px 40px;
     background: var(--neon-primary);
-    color: var(--neon-dark);
+    color: var(--neon-surface);
     font-family: 'STIX Two Text', serif;
     font-size: 22px;
     font-weight: 900;
     text-transform: uppercase;
     letter-spacing: 2px;
     border-radius: 12px;
-    box-shadow: 0 0 30px rgba(187, 243, 81, 0.4);
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.2);
   }
 
   .story-3 .bottom-cta {
@@ -631,7 +626,7 @@
 
   .story-3 .bottom-cta .text {
     font-size: 24px;
-    color: rgba(17, 24, 39, 0.6);
+    color: rgba(30, 41, 59, 0.6);
     margin-bottom: 12px;
   }
 

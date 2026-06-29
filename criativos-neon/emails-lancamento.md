@@ -1,7 +1,7 @@
 # Sequência de E-mails de Lançamento — TDAH Descomplicado
 
 > 5 e-mails para funil de nutrição (lead → compra)
-> Design system: Neon
+> Design system: Soft Light (Clean Minimalism)
 > Público primário: Adultos com TDAH | Secundário: Profissionais/estudantes sobrecarregados
 
 ---

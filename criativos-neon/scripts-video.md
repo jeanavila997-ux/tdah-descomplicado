@@ -3,7 +3,7 @@
 > 3 roteiros prontos para Reels / TikTok / YouTube Shorts
 > Formato: vertical (9:16)
 > Duração alvo: 15-60 segundos cada
-> Design system visual: Neon (verde-limão #BBF351 + ciano #00BCFF + preto #0A0A0F)
+> Design system visual: Soft Light (índigo #4F46E5 + azul-celeste #0EA5E9 + fundo soft-white #FAFBFD)
 > Público: Adultos com TDAH (primário), profissionais/estudantes sobrecarregados (secundário)
 
 ---
@@ -86,9 +86,9 @@ R$ 47 · Garantia 7 dias
 ### Notas de Produção — Roteiro 1
 
 - **Música de fundo:** Lo-fi calmo, batida suave, sem vocal
-- **Cores:** Fundo escuro (#0A0A0F), texto em verde-limão (#BBF351) e ciano (#00BCFF)
+- **Cores:** Fundo soft-white (#FAFBFD), texto em índigo (#4F46E5) e azul-celeste (#0EA5E9)
 - **Fonte:** STIX Two Text (headlines) e Source Code Pro (detalhes)
-- **Efeitos:** Glow neon no texto, cortes rápidos a cada 3 segundos para manter atenção
+- **Efeitos:** Sombra suave no texto, cortes rápidos a cada 3 segundos para manter atenção
 - **CTA na bio:** Link direto para a seção #diagnostico da landing page (quiz)
 
 ---
