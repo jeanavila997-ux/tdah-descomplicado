@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { 
   Brain, 
@@ -38,6 +38,14 @@ import { benefitItems, kitModules, testimonials, faqItems } from "./data";
 
 import coverImage from "./assets/images/capa-ebook.png";
 import binauralAudio from "./assets/binaural.wav";
+import brownNoiseAudio from "./assets/brown_noise.wav";
+import whiteNoiseAudio from "./assets/white_noise.wav";
+
+const AUDIO_TRACKS = [
+  { id: "binaural", name: "Ondas Binaurais (40Hz)", src: binauralAudio, desc: "Sincroniza as ondas cerebrais para foco profundo." },
+  { id: "brown", name: "Ruído Marrom Calmo", src: brownNoiseAudio, desc: "Som denso e grave que bloqueia pensamentos acelerados." },
+  { id: "white", name: "Ruído Branco", src: whiteNoiseAudio, desc: "Frequência constante ideal para abafar sons externos." }
+];
 
 // Try to resolve the generated cover mockup, fallback to visual component if needed
 const coverImagePath = coverImage;
@@ -47,8 +55,19 @@ export default function App() {
   const [isBionic, setIsBionic] = useState<boolean>(false); // Standard uniform typography by default
   const [isHyperfocus, setIsHyperfocus] = useState<boolean>(false);
   const [isAudioPlaying, setIsAudioPlaying] = useState<boolean>(false);
+  const [audioVolume, setAudioVolume] = useState<number>(0.5);
+  const [activeTrackId, setActiveTrackId] = useState<string>("binaural");
   const [imageError, setImageError] = useState<boolean>(false);
   
+  const audioRef = useRef<HTMLAudioElement>(null);
+
+  // Sync volume to audio element
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.volume = audioVolume;
+    }
+  }, [audioVolume, isAudioPlaying]);
+
   // Interactive UI States
   const [scrollProgress, setScrollProgress] = useState<number>(0);
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
@@ -220,7 +239,7 @@ export default function App() {
               </div>
               <div className="flex-1">
                 <span className="text-[10px] font-mono font-bold text-brand-primary uppercase tracking-wider block">ÁUDIO DE FOCO</span>
-                <span className="text-xs font-bold block truncate">Ondas Binaurais (40Hz Theta)</span>
+                <span className="text-xs font-bold block truncate">{AUDIO_TRACKS.find(t => t.id === activeTrackId)?.name}</span>
               </div>
               <button 
                 onClick={() => setIsAudioPlaying(false)}
@@ -229,18 +248,42 @@ export default function App() {
                 Desligar
               </button>
             </div>
-            {/* Ambient Audio Element Playing Binaural Beats */}
+            {/* Ambient Audio Element */}
             <audio 
-              src={binauralAudio} 
+              ref={audioRef}
+              src={AUDIO_TRACKS.find(t => t.id === activeTrackId)?.src} 
               autoPlay 
               loop 
               style={{ display: "none" }} 
             />
-            <div className="h-1 bg-white/10 rounded-full mt-2 overflow-hidden">
-              <div className="h-full bg-brand-primary w-2/3 animate-pulse" />
+            
+            <div className="mt-4 space-y-3">
+              <select 
+                value={activeTrackId}
+                onChange={(e) => setActiveTrackId(e.target.value)}
+                className="w-full bg-black/20 border border-white/20 rounded-md text-xs p-1.5 text-white/90 focus:outline-none focus:border-brand-primary cursor-pointer"
+              >
+                {AUDIO_TRACKS.map(t => (
+                  <option key={t.id} value={t.id} className="bg-brand-text text-white">
+                    {t.name}
+                  </option>
+                ))}
+              </select>
+
+              <div className="flex items-center gap-2">
+                <VolumeX className="h-3 w-3 text-white/50" />
+                <input 
+                  type="range" 
+                  min="0" max="1" step="0.01" 
+                  value={audioVolume}
+                  onChange={(e) => setAudioVolume(parseFloat(e.target.value))}
+                  className="w-full h-1 bg-white/20 rounded-lg appearance-none cursor-pointer accent-brand-primary"
+                />
+                <Volume2 className="h-3 w-3 text-white/50" />
+              </div>
             </div>
-            <p className="text-[9px] text-white/50 mt-1">
-              *Tocando som ambiental calmo. Perfeito para bloquear barulhos externos!
+            <p className="text-[9px] text-white/50 mt-2">
+              *{AUDIO_TRACKS.find(t => t.id === activeTrackId)?.desc}
             </p>
           </motion.div>
         )}
