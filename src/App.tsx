@@ -36,8 +36,11 @@ import { AutoFocusTimer } from "./components/AutoFocusTimer";
 import { CheckoutModal } from "./components/CheckoutModal";
 import { benefitItems, kitModules, testimonials, faqItems } from "./data";
 
+import coverImage from "./assets/images/capa-ebook.png";
+import binauralAudio from "./assets/binaural.wav";
+
 // Try to resolve the generated cover mockup, fallback to visual component if needed
-const coverImagePath = "/src/assets/images/tdah_descomplicado_cover_1782384262142.jpg";
+const coverImagePath = coverImage;
 
 export default function App() {
   // Cognitive States
@@ -226,9 +229,9 @@ export default function App() {
                 Desligar
               </button>
             </div>
-            {/* Ambient Audio Element Playing Real Calming Water Sound */}
+            {/* Ambient Audio Element Playing Binaural Beats */}
             <audio 
-              src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav" 
+              src={binauralAudio} 
               autoPlay 
               loop 
               style={{ display: "none" }} 
