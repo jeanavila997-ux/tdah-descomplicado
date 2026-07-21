@@ -126,6 +126,7 @@ export default function App() {
 
   // Helper to open checkout and trigger positive feedback
   const handleOpenCheckout = () => {
+    window.fbq?.("track", "InitiateCheckout");
     window.open("https://pay.cakto.com.br/9u9w6q4_940459", "_blank");
   };
 
