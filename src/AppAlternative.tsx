@@ -1169,13 +1169,13 @@ export default function AppAlternative() {
         <div className="max-w-4xl mx-auto px-6 space-y-8 relative">
           <div className="space-y-3">
             <span className="text-xs font-mono font-bold text-yellow-400 uppercase tracking-widest bg-yellow-500/10 border border-yellow-500/20 px-3 py-1 rounded-full">
-              OFERTA DE LANÇAMENTO EXCLUSIVA
+              ACESSO IMEDIATO
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
               Recupere Suas Horas de Foco Hoje.
             </h2>
             <p className="text-xs md:text-sm text-slate-400 max-w-lg mx-auto font-light leading-relaxed">
-              Zere a culpa crônica por não terminar seus projetos. Adquira o e-book TDAH Descomplicado com 50% de desconto imediato.
+              Zere a culpa crônica por não terminar seus projetos. Adquira o e-book TDAH Descomplicado por R$ 47, com acesso imediato.
             </p>
           </div>
 
@@ -1186,7 +1186,6 @@ export default function AppAlternative() {
               Acesso Vitalício + Atualizações Gratuitas
             </span>
             <div className="flex justify-center items-baseline gap-2">
-              <span className="text-slate-500 text-base line-through font-mono">R$ 97,00</span>
               <span className="text-yellow-400 text-4xl md:text-5xl font-extrabold font-mono shadow-sm">
                 R$ 47,00
               </span>
