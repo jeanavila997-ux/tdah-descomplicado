@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { 
   Brain, 
-  Sparkles, 
   CheckCircle2, 
   Zap, 
   Award, 
@@ -75,8 +74,6 @@ export default function App() {
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
   const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState<boolean>(false);
-  const [showNotification, setShowNotification] = useState<boolean>(false);
-  const [notificationMsg, setNotificationMsg] = useState<string>("");
 
   // Track scroll for the focus progress bar
   useEffect(() => {
@@ -92,42 +89,14 @@ export default function App() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Trigger dopamine notification simulation periodically
-  useEffect(() => {
-    const notifications = [
-      "🔥 Guilherme S. acabou de economizar 2h de procrastinação hoje!",
-      "⚡ Beatriz M. ativou o Segundo Cérebro de Atrito Zero!",
-      "🎯 14 pessoas com TDAH diagnosticaram sua sobrecarga mental na última hora.",
-      "🏷️ Desconto de lançamento (50% OFF) expira hoje à meia-noite!"
-    ];
-
-    let count = 0;
-    const interval = setInterval(() => {
-      setNotificationMsg(notifications[count % notifications.length]);
-      setShowNotification(true);
-      count++;
-      
-      // Auto hide after 5 seconds
-      setTimeout(() => {
-        setShowNotification(false);
-      }, 5000);
-
-    }, 25000); // Every 25s
-
-    // Initial alert
-    setTimeout(() => {
-      setNotificationMsg(notifications[3]);
-      setShowNotification(true);
-      setTimeout(() => setShowNotification(false), 6000);
-    }, 4000);
-
-    return () => clearInterval(interval);
-  }, []);
-
   // Helper to open checkout and trigger positive feedback
   const handleOpenCheckout = () => {
     window.fbq?.("track", "InitiateCheckout");
-    window.open("https://pay.cakto.com.br/9u9w6q4_940459", "_blank");
+    // Mesma aba: evita bloqueio de pop-up (navegador do Instagram/Facebook).
+    // Pequeno atraso para o evento InitiateCheckout sair antes da navegação.
+    setTimeout(() => {
+      window.location.href = "https://pay.cakto.com.br/9u9w6q4_940459";
+    }, 300);
   };
 
   const toggleModule = (id: number) => {
@@ -150,21 +119,6 @@ export default function App() {
           style={{ width: `${scrollProgress}%` }}
         />
       </div>
-
-      {/* 2. DYNAMIC DOPAMINE NOTIFICATION BADGE */}
-      <AnimatePresence>
-        {showNotification && (
-          <motion.div
-            initial={{ opacity: 0, y: 50, x: "-50%" }}
-            animate={{ opacity: 1, y: 0, x: "-50%" }}
-            exit={{ opacity: 0, y: 20, x: "-50%" }}
-            className="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-brand-primary text-brand-bg text-xs md:text-sm px-5 py-3 rounded-full shadow-xl border border-brand-primary/20 flex items-center gap-2 max-w-[90vw] whitespace-nowrap"
-          >
-            <Sparkles className="h-4 w-4 text-brand-accent shrink-0 animate-calm-pulse" />
-            <span className="font-semibold">{notificationMsg}</span>
-          </motion.div>
-        )}
-      </AnimatePresence>
 
       {/* 3. COGNITIVE CONTROL PANEL (FLOATING DOCK) */}
       <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-999 bg-white/80 backdrop-blur-lg border border-brand-muted/70 py-2.5 px-4 rounded-2xl shadow-2xl flex items-center gap-4 max-w-[95vw] transition-all hover:border-brand-primary/20">
