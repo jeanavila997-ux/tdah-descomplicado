@@ -12,7 +12,7 @@
 | `anuncio-1-o-ciclo.html` | 1080x1350 · 1 variante | Meta Ads — Gatilho: aversão à perda + reconhecimento |
 | `anuncio-2-antes-depois.html` | 1080x1350 · 1 variante | Meta Ads — Gatilho: contraste visual + ancoragem |
 | `anuncio-3-nao-e-o-que-voce-pensa.html` | 1080x1350 · 1 variante | Meta Ads — Gatilho: quebra de padrão + curiosidade |
-| `anuncio-4-depoimento-real.html` | 1080x1350 · 1 variante | Meta Ads — Gatilho: prova social + identidade |
+| ~~`anuncio-4-depoimento-real.html`~~ | removido | Sugeria trocar remédio (Ritalina) pelo ebook e mostrava avaliações sem origem. Não recriar: depoimento só de comprador real, com autorização, e sem falar de medicamento. |
 | `anuncio-5-desafio-7s.html` | 1080x1350 · 1 variante | Meta Ads — Gatilho: gamificação + reciprocidade |
 | `landing-page-soft-light.html` | HTML responsivo | Página de conversão (destino dos anúncios) |
 | `emails-lancamento.md` | Markdown · 5 e-mails | Funil de e-mail nurturing |

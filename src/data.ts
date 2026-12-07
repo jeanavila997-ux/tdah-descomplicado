@@ -72,7 +72,7 @@ export const benefitItems: BenefitItem[] = [
     emoji: "🎯",
     title: "Hiperfoco sob Demanda",
     description: "Aprenda a ativar seu canal natural de hiperfoco sem precisar esperar a pressão extrema ou o pânico da data de entrega.",
-    focusPoint: "Reduz o estresse cortisólico."
+    focusPoint: "Menos correria na véspera da entrega."
   },
   {
     id: 2,
@@ -86,7 +86,7 @@ export const benefitItems: BenefitItem[] = [
     emoji: "🧠",
     title: "Memória de Trabalho Blindada",
     description: "Implemente um 'Segundo Cérebro' digital e físico de atrito zero, liberando sua cabeça de tentar lembrar de compromissos.",
-    focusPoint: "Reduz esquecimentos em 94%."
+    focusPoint: "Menos coisas para guardar de cabeça."
   },
   {
     id: 4,
@@ -130,51 +130,26 @@ export const checklistItems: ChecklistItem[] = [
   }
 ];
 
-export const testimonials: Testimonial[] = [
-  {
-    id: 1,
-    name: "Guilherme Santos",
-    role: "Designer Gráfico (TDAH diagnosticado aos 28 anos)",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
-    text: "O que eu mais gostei é que não tenta te forçar a acordar 5h da manhã ou fazer listas de tarefas gigantes. O fatiamento de 5 minutos salvou minhas entregas profissionais.",
-    rating: 5,
-    tag: "Resultados Práticos"
-  },
-  {
-    id: 2,
-    name: "Beatriz Mello",
-    role: "Estudante de Medicina (TDAH combinado)",
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face",
-    text: "Páginas limpas, direto ao ponto e sem aquela enrolação de autoajuda. O Segundo Cérebro digital organizou minhas matérias sem me dar fadiga de decisão.",
-    rating: 5,
-    tag: "Estudos & Provas"
-  },
-  {
-    id: 3,
-    name: "Carlos Eduardo",
-    role: "Empreendedor e Programador",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
-    text: "Eu achava que nunca conseguiria manter um hábito. A técnica de Micro-Recompensas Dopaminérgicas é a única que funcionou a longo prazo para mim.",
-    rating: 5,
-    tag: "Foco Profissional"
-  }
-];
+// Depoimentos: deixe vazio até ter relatos reais de compradores, com autorização por
+// escrito para nome e foto. A seção some da landing enquanto a lista estiver vazia.
+// Os três exemplos anteriores usavam fotos de banco de imagem e foram removidos.
+export const testimonials: Testimonial[] = [];
 
 export const faqItems: FAQItem[] = [
   {
     id: 1,
     question: "O e-book serve para quem NÃO tem diagnóstico oficial de TDAH?",
-    answer: "Com certeza! Qualquer pessoa com mentes aceleradas, dificuldades de foco, procrastinação severa ou sobrecarga diária colherá os frutos imediatamente das técnicas de atrito zero."
+    answer: "Com certeza! Qualquer pessoa com mentes aceleradas, dificuldades de foco, procrastinação severa ou sobrecarga diária pode usar as técnicas de atrito zero. O material não é tratamento e não substitui acompanhamento profissional."
   },
   {
     id: 2,
     question: "Em quanto tempo vou começar a ver resultados?",
-    answer: "No exato instante em que abrir o material. Ele é projetado para leitura biónica opcional e aplicação em 5 minutos. Você terminará o primeiro módulo com uma mudança real em andamento."
+    answer: "Depende da sua rotina. Os capítulos são curtos e cada técnica foi pensada para ser testada em poucos minutos, então dá para começar a aplicar já no primeiro módulo."
   },
   {
     id: 3,
     question: "Como funciona a garantia de 7 dias?",
-    answer: "Sem pegadinhas! Se você sentir que o método não se adapta ao seu ritmo cerebral ou se não gostar da cor das fontes, basta nos enviar um e-mail. Nós devolvemos 100% do seu investimento de imediato."
+    answer: "Você tem 7 dias, contados da compra, para pedir o reembolso, sem precisar explicar o motivo. É só pedir pela Cakto ou mandar um e-mail. Devolvemos 100% do valor pago."
   },
   {
     id: 4,
@@ -194,7 +169,7 @@ export const kitModules: KitModule[] = [
       "O protocolo de Aquecimento Cognitivo em 3 minutos",
       "Como usar o barulho branco estruturado para induzir foco rápido"
     ],
-    cognitiveBenefit: "Substitui a ansiedade do pânico por estímulos calmos."
+    cognitiveBenefit: "Troca a correria de última hora por um começo mais calmo."
   },
   {
     id: 2,
@@ -218,7 +193,7 @@ export const kitModules: KitModule[] = [
       "O método de 'Gavetas de Energia' para planejar de acordo com o seu ânimo",
       "A técnica de micro-compensações semanais para manter a constância"
     ],
-    cognitiveBenefit: "Previne o esgotamento (burnout) e a culpa diária."
+    cognitiveBenefit: "Ajuda a distribuir o esforço ao longo da semana."
   },
   {
     id: 4,
@@ -228,8 +203,8 @@ export const kitModules: KitModule[] = [
     points: [
       "Áudio de resgate de emergência quando você travar",
       "Sessão guiada de desaceleração mental pós-trabalho",
-      "Sincronizador de ritmo respiratório para foco imediato"
+      "Pausa guiada de respiração para recomeçar a tarefa"
     ],
-    cognitiveBenefit: "Feedback tátil e auditivo que acalma a mente hiperativa."
+    cognitiveBenefit: "Áudios curtos para retomar a tarefa quando travar."
   }
 ];

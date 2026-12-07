@@ -172,7 +172,7 @@ export const AdhdQuiz: React.FC<AdhdQuizProps> = ({ isBionic, onCtaClick }) => {
               />
             </div>
             <p className="text-xs text-brand-text/60">
-              *Seu cérebro consome cerca de 30% mais energia para sustentar tarefas de baixo interesse imediato.
+              *Este teste é só uma autoavaliação de rotina, não um diagnóstico.
             </p>
           </div>
 

@@ -33,6 +33,7 @@ import { DopamineChecklist } from "./components/DopamineChecklist";
 import { WinsChecklist } from "./components/WinsChecklist";
 import { AutoFocusTimer } from "./components/AutoFocusTimer";
 import { CheckoutModal } from "./components/CheckoutModal";
+import { buildCheckoutUrl } from "./checkout";
 import { benefitItems, kitModules, testimonials, faqItems } from "./data";
 
 import coverImage from "./assets/images/capa-ebook.png";
@@ -95,7 +96,7 @@ export default function App() {
     // Mesma aba: evita bloqueio de pop-up (navegador do Instagram/Facebook).
     // Pequeno atraso para o evento InitiateCheckout sair antes da navegação.
     setTimeout(() => {
-      window.location.href = "https://pay.cakto.com.br/9u9w6q4_940459";
+      window.location.href = buildCheckoutUrl();
     }, 300);
   };
 
@@ -300,7 +301,7 @@ export default function App() {
             <div className="grid grid-cols-2 gap-4 max-w-md pt-2">
               <div className="flex items-center gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-brand-primary shrink-0" />
-                <span className="text-xs md:text-sm font-semibold text-brand-text/80">Leitura em 5 minutos</span>
+                <span className="text-xs md:text-sm font-semibold text-brand-text/80">Capítulos curtos</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-brand-primary shrink-0" />
@@ -312,7 +313,7 @@ export default function App() {
               </div>
               <div className="flex items-center gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-brand-primary shrink-0" />
-                <span className="text-xs md:text-sm font-semibold text-brand-text/80">Garantia Sem Perguntas</span>
+                <span className="text-xs md:text-sm font-semibold text-brand-text/80">Reembolso em 7 dias</span>
               </div>
             </div>
 
@@ -603,7 +604,8 @@ export default function App() {
         <ValueCalculator isBionic={isBionic} />
       </section>
 
-      {/* 12. SOCIAL PROOF (TESTIMONIALS) */}
+      {/* 12. SOCIAL PROOF (TESTIMONIALS) — só aparece com depoimentos reais e autorizados em data.ts */}
+      {testimonials.length > 0 && (
       <section className="py-16 bg-slate-50 border-y border-brand-muted">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           
@@ -613,7 +615,7 @@ export default function App() {
               Quem Segue Nosso Ritmo Sem Ansiedade
             </h2>
             <p className="text-sm md:text-base text-brand-text/60">
-              Histórias reais de pessoas com TDAH que encontraram paz no TDAH Descomplicado.
+              Relatos de leitores do TDAH Descomplicado, publicados com autorização.
             </p>
           </div>
 
@@ -652,6 +654,7 @@ export default function App() {
 
         </div>
       </section>
+      )}
 
       {/* 13. FREQUENTLY ASKED QUESTIONS (FAQ) */}
       <section className="py-16 px-6 md:px-12 max-w-3xl mx-auto">
@@ -736,7 +739,7 @@ export default function App() {
             Garantia Sem Atrito e Sem Risco
           </h3>
           <p className="text-xs md:text-sm text-brand-text/70 leading-relaxed">
-            Nós confiamos tanto na neuro-arquitetura do nosso método que oferecemos uma garantia especial para mentes irrequietas. Teste o e-book TDAH Descomplicado por 7 dias inteiros. Se você sentir que ele não consegue se prender à sua rotina ou se você simplesmente esquecer que comprou e quiser devolver, basta nos mandar um e-mail de linha única. Devolvemos 100% do seu dinheiro. Sem ressentimentos e sem burocracia.
+            Você tem 7 dias, contados da compra, para ler o e-book TDAH Descomplicado e decidir. Se não servir para a sua rotina, é só pedir o reembolso pela Cakto ou mandar um e-mail de uma linha. Devolvemos 100% do valor pago, sem precisar explicar o motivo.
           </p>
         </div>
       </section>
@@ -758,7 +761,7 @@ export default function App() {
               Recupere Suas Horas de Foco Hoje.
             </h2>
             <p className="text-xs md:text-sm text-white/70 max-w-lg mx-auto font-light">
-              Zere a culpa crônica por não terminar seus projetos. Garanta o e-book TDAH Descomplicado completo por R$ 47, com acesso imediato.
+              Um jeito mais leve de organizar a rotina e tirar os projetos do papel. Garanta o e-book TDAH Descomplicado completo por R$ 47, com acesso imediato.
             </p>
           </div>
 
@@ -771,7 +774,7 @@ export default function App() {
             </div>
             
             <p className="text-xs text-white/80 leading-normal font-sans">
-              Ou em até <strong>12x de R$ 4,73</strong> no cartão de crédito.
+              No checkout a Cakto soma R$ 0,99 de taxa. Parcelamento no cartão disponível, com juros.
             </p>
 
             <button
