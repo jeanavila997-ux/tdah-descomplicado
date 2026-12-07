@@ -29,6 +29,7 @@ import {
 } from "lucide-react";
 
 import { benefitItems, kitModules, testimonials, faqItems, quizQuestions } from "./data";
+import { buildCheckoutUrl } from "./checkout";
 import coverImage from "./assets/images/capa-ebook.png";
 import binauralAudio from "./assets/binaural.wav";
 import brownNoiseAudio from "./assets/brown_noise.wav";
@@ -81,7 +82,7 @@ export default function AppAlternative() {
     // Mesma aba: evita bloqueio de pop-up (navegador do Instagram/Facebook).
     // Pequeno atraso para o evento InitiateCheckout sair antes da navegação.
     setTimeout(() => {
-      window.location.href = "https://pay.cakto.com.br/9u9w6q4_940459";
+      window.location.href = buildCheckoutUrl();
     }, 300);
   };
 
@@ -112,7 +113,7 @@ export default function AppAlternative() {
     {
       id: 4,
       title: "Ciclo de Esgotamento",
-      desc: "Trabalhar 14 horas seguidas sob hiperfoco cortisólico e depois passar 3 dias sem energia.",
+      desc: "Trabalhar 14 horas seguidas no embalo e depois passar 3 dias sem energia.",
       hack: "Regulação Dopaminérgica Ativa: Tire micro-pausas programadas de 5 minutos ANTES que a exaustão chegue.",
       color: "border-emerald-500/30 text-emerald-300 bg-emerald-950/20"
     }
@@ -372,7 +373,7 @@ export default function AppAlternative() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-5 w-5 text-indigo-400 shrink-0" />
-                <span className="text-sm font-medium text-slate-300">Leitura Biónica em 5 minutos</span>
+                <span className="text-sm font-medium text-slate-300">Capítulos curtos com leitura biônica</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-5 w-5 text-indigo-400 shrink-0" />
@@ -384,7 +385,7 @@ export default function AppAlternative() {
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-5 w-5 text-indigo-400 shrink-0" />
-                <span className="text-sm font-medium text-slate-300">Garantia Incondicional de 7 dias</span>
+                <span className="text-sm font-medium text-slate-300">Reembolso em até 7 dias</span>
               </div>
             </div>
 
@@ -811,7 +812,7 @@ export default function AppAlternative() {
                   <Brain className="h-5 w-5 text-indigo-400 shrink-0 mt-0.5" />
                   <div>
                     <span className="text-[10px] font-mono font-bold text-indigo-400 uppercase tracking-widest block mb-1">
-                      Mecanismo Dopaminérgico
+                      Por que isso acontece
                     </span>
                     <p className="text-xs text-slate-300 leading-relaxed">
                       {renderBionicText(quizFeedback)}
@@ -1059,7 +1060,8 @@ export default function AppAlternative() {
         </div>
       </section>
 
-      {/* 13. SOCIAL PROOF (TESTIMONIALS) */}
+      {/* 13. SOCIAL PROOF (TESTIMONIALS) — só aparece com depoimentos reais e autorizados em data.ts */}
+      {testimonials.length > 0 && (
       <section className="py-20 bg-slate-950/40 border-y border-slate-900">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="text-center mb-12 space-y-2">
@@ -1106,6 +1108,7 @@ export default function AppAlternative() {
           </div>
         </div>
       </section>
+      )}
 
       {/* 14. FAQ */}
       <section className="py-20 px-6 md:px-12 max-w-3xl mx-auto">
@@ -1175,7 +1178,7 @@ export default function AppAlternative() {
               Recupere Suas Horas de Foco Hoje.
             </h2>
             <p className="text-xs md:text-sm text-slate-400 max-w-lg mx-auto font-light leading-relaxed">
-              Zere a culpa crônica por não terminar seus projetos. Adquira o e-book TDAH Descomplicado por R$ 47, com acesso imediato.
+              Um jeito mais leve de organizar a rotina e tirar os projetos do papel. Adquira o e-book TDAH Descomplicado por R$ 47, com acesso imediato.
             </p>
           </div>
 
@@ -1193,7 +1196,7 @@ export default function AppAlternative() {
             </div>
             
             <p className="text-xs text-slate-300 leading-normal">
-              Ou em até **12x de R$ 4,73** no cartão de crédito.
+              No checkout a Cakto soma R$ 0,99 de taxa. Parcelamento no cartão disponível, com juros.
             </p>
 
             <button
