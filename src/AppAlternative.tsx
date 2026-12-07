@@ -30,11 +30,11 @@ import {
 
 import { benefitItems, kitModules, testimonials, faqItems, quizQuestions } from "./data";
 import { buildCheckoutUrl } from "./checkout";
-import coverImage from "./assets/images/capa-ebook.png";
-import binauralAudio from "./assets/binaural.wav";
-import brownNoiseAudio from "./assets/brown_noise.wav";
-import whiteNoiseAudio from "./assets/white_noise.wav";
-import gammaAudio from "./assets/gamma_40hz.wav";
+import coverImage from "./assets/images/capa-ebook.webp";
+import binauralAudio from "./assets/binaural.flac";
+import brownNoiseAudio from "./assets/brown_noise.flac";
+import whiteNoiseAudio from "./assets/white_noise.flac";
+import gammaAudio from "./assets/gamma_40hz.flac";
 
 const AUDIO_TRACKS = [
   { id: "binaural", name: "Frequência Alfa (10Hz)", src: binauralAudio, desc: "Ondas binaurais para relaxamento mental e foco ativo." },
