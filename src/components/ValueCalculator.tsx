@@ -22,7 +22,7 @@ export const ValueCalculator: React.FC<ValueCalculatorProps> = ({ isBionic }) =>
     <div className="bg-white/80 backdrop-blur border border-brand-muted rounded-2xl p-6 md:p-8 shadow-sm max-w-2xl mx-auto transition-all duration-300 hover:shadow-md">
       <div className="text-center mb-6">
         <span className="text-xs font-mono font-bold text-brand-accent uppercase tracking-widest bg-brand-highlight px-3 py-1 rounded-full border border-brand-accent/20">
-          Calculadora de Custo Cognitivo ⏳
+          Calculadora do Custo da Desatenção ⏳
         </span>
         <h3 className="font-display text-xl md:text-2xl font-bold text-brand-text mt-3">
           Quanto Custa a sua Procrastinação?
@@ -126,7 +126,7 @@ export const ValueCalculator: React.FC<ValueCalculatorProps> = ({ isBionic }) =>
         <Sparkles className="h-5 w-5 text-brand-accent shrink-0 mt-0.5" />
         <p className="text-xs md:text-sm text-brand-text/90 leading-relaxed font-sans">
           <FocusReading
-            text={`Com apenas R$ 47,00 (menos que uma pizza), você adquire o e-book TDAH Descomplicado. O investimento se paga totalmente se você recuperar míseras ${Math.ceil(47 / hourlyRate)} horas de trabalho no mês inteiro.`}
+            text={`Com apenas R$ 47,00 (menos que uma pizza), você adquire o Sistema Atrito Zero. O investimento se paga totalmente se você recuperar míseras ${Math.ceil(47 / hourlyRate)} horas de trabalho no mês inteiro.`}
             isBionic={isBionic}
           />{" "}
           <strong>

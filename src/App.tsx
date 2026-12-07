@@ -243,6 +243,9 @@ export default function App() {
             <p className="text-[9px] text-white/50 mt-2">
               *{AUDIO_TRACKS.find(t => t.id === activeTrackId)?.desc}
             </p>
+            <p className="text-[9px] text-white/60 mt-1">
+              ⚠️ Recurso de relaxamento e ambiente. A pesquisa científica sobre binaurais ainda é preliminar — use como comodidade, não como terapia.
+            </p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -251,9 +254,9 @@ export default function App() {
       <header className="py-6 px-6 md:px-12 max-w-7xl mx-auto flex justify-between items-center bg-transparent relative z-10">
         <div className="flex items-center gap-2">
           <div className="h-10 w-10 rounded-xl bg-brand-primary flex items-center justify-content-center text-white font-display font-extrabold text-lg">
-            TD
+            SA
           </div>
-          <span className="font-display font-bold text-lg tracking-tight text-brand-text">TDAH Descomplicado</span>
+          <span className="font-display font-bold text-lg tracking-tight text-brand-text">Sistema Atrito Zero</span>
         </div>
         
         {/* Safe navigation anchor focusing purely on buying to bypass decision paralysis */}
@@ -283,16 +286,16 @@ export default function App() {
             </div>
 
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-extrabold text-brand-text leading-[1.1] tracking-tight">
-              O primeiro sistema de produtividade que não tenta te transformar em uma{" "}
+              O sistema de produtividade desenhado{" "}
               <span className="text-brand-primary relative inline-block">
-                máquina fria.
+                PARA o seu cérebro — não contra ele.
                 {!isHyperfocus && <span className="absolute left-0 bottom-1 w-full h-1 bg-brand-accent/30 rounded-full" />}
               </span>
             </h1>
 
             <p className="text-base md:text-lg text-brand-text/80 leading-relaxed max-w-2xl font-light">
               <FocusReading 
-                text="Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O e-book TDAH Descomplicado foi desenhado do zero para mentes aceleradas com TDAH que precisam de atrito zero, recompensas rápidas de dopamina e flexibilidade absoluta." 
+                text="Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O Sistema Atrito Zero foi desenhado do zero para mentes aceleradas — com ou sem laudo de TDAH — que precisam de atrito zero, recompensas rápidas de dopamina e flexibilidade absoluta." 
                 isBionic={isBionic} 
               />
             </p>
@@ -355,7 +358,7 @@ export default function App() {
                 {!imageError ? (
                   <img
                     src={coverImagePath}
-                    alt="Livro Digital TDAH Descomplicado"
+                    alt="Livro Digital Sistema Atrito Zero"
                     onError={() => setImageError(true)}
                     className="w-full h-auto rounded-2xl object-cover border border-brand-muted"
                     referrerPolicy="no-referrer"
@@ -368,7 +371,7 @@ export default function App() {
                   >
                     <div className="space-y-2">
                       <span className="text-[10px] font-mono tracking-widest text-brand-accent uppercase font-bold bg-white/10 px-2.5 py-1 rounded-full">SISTEMA COMPLETO</span>
-                      <h3 className="font-display font-extrabold text-3xl leading-tight">TDAH DESCOMPLICADO</h3>
+                      <h3 className="font-display font-extrabold text-3xl leading-tight">SISTEMA ATRITO ZERO</h3>
                       <p className="text-xs font-light text-white/70">O Manual da Produtividade Sem Ansiedade</p>
                     </div>
                     <div className="border-t border-white/15 pt-4 flex justify-between items-center">
@@ -376,7 +379,7 @@ export default function App() {
                         <p className="text-[9px] font-mono uppercase text-white/50">Neuro-Arquitetura</p>
                         <p className="text-xs font-semibold">TDAH Otimizado</p>
                       </div>
-                      <div className="h-8 w-8 rounded-full bg-white/10 flex items-center justify-content-center font-bold text-sm">TD</div>
+                      <div className="h-8 w-8 rounded-full bg-white/10 flex items-center justify-content-center font-bold text-sm">SA</div>
                     </div>
                   </div>
                 )}
@@ -422,6 +425,9 @@ export default function App() {
           </h2>
           <p className="text-sm md:text-base text-brand-text/60 max-w-xl mx-auto">
             Identifique onde seu cérebro mais perde energia de foco hoje. Responda em 30 segundos.
+          </p>
+          <p className="text-xs text-brand-text/50 max-w-xl mx-auto mt-2">
+            ⚠️ Quiz de autoconhecimento. Não é instrumento diagnóstico.
           </p>
         </div>
 
@@ -526,7 +532,7 @@ export default function App() {
           <div className="text-center mb-10 space-y-2">
             <span className="text-xs font-mono font-bold text-brand-primary uppercase tracking-widest">CONTEÚDO DO MÉTODO</span>
             <h2 className="font-display text-3xl font-extrabold text-brand-text">
-              Por Dentro do TDAH Descomplicado
+              Por Dentro do Sistema Atrito Zero
             </h2>
             <p className="text-xs md:text-sm text-brand-text/60">
               Clique nos módulos para ver os tópicos sem pressa, respeitando o ritmo de foco da sua mente.
@@ -602,6 +608,9 @@ export default function App() {
       {/* 11. VALUE PROPOSITION CALCULATOR SECTION */}
       <section className="py-16 px-6 md:px-12 max-w-7xl mx-auto">
         <ValueCalculator isBionic={isBionic} />
+        <p className="text-xs text-brand-text/50 text-center max-w-2xl mx-auto mt-4">
+          ⚠️ Estimativa ilustrativa baseada nas suas entradas. Não é avaliação profissional.
+        </p>
       </section>
 
       {/* 12. SOCIAL PROOF (TESTIMONIALS) — só aparece com depoimentos reais e autorizados em data.ts */}
@@ -615,7 +624,7 @@ export default function App() {
               Quem Segue Nosso Ritmo Sem Ansiedade
             </h2>
             <p className="text-sm md:text-base text-brand-text/60">
-              Relatos de leitores do TDAH Descomplicado, publicados com autorização.
+              Relatos de leitores do Sistema Atrito Zero, publicados com autorização.
             </p>
           </div>
 
@@ -655,6 +664,38 @@ export default function App() {
         </div>
       </section>
       )}
+
+      {/* 12.5. PARA QUEM NÃO É */}
+      <section className="py-16 px-6 bg-white border-y border-brand-muted">
+        <div className="max-w-2xl mx-auto space-y-6">
+          <div className="text-center space-y-2">
+            <span className="text-xs font-mono font-bold text-brand-primary uppercase tracking-widest">TRANSPARÊNCIA TOTAL</span>
+            <h2 className="font-display text-3xl font-extrabold text-brand-text">
+              Não é para você se:
+            </h2>
+          </div>
+          <ul className="space-y-3">
+            <li className="flex gap-3 items-start p-4 rounded-xl border border-brand-muted bg-slate-50">
+              <span className="text-brand-accent font-bold mt-0.5">✕</span>
+              <p className="text-xs md:text-sm text-brand-text/80 leading-relaxed">
+                Você quer diagnóstico, tratamento ou acompanhamento clínico — isso é papel de psiquiatra e psicólogo. Nenhum e-book substitui.
+              </p>
+            </li>
+            <li className="flex gap-3 items-start p-4 rounded-xl border border-brand-muted bg-slate-50">
+              <span className="text-brand-accent font-bold mt-0.5">✕</span>
+              <p className="text-xs md:text-sm text-brand-text/80 leading-relaxed">
+                Você quer virar máquina: 3 horas de deep work heroico, sem pausa. Aqui o foco é leve e sustentável, não brutal.
+              </p>
+            </li>
+            <li className="flex gap-3 items-start p-4 rounded-xl border border-brand-muted bg-slate-50">
+              <span className="text-brand-accent font-bold mt-0.5">✕</span>
+              <p className="text-xs md:text-sm text-brand-text/80 leading-relaxed">
+                Você ama calendários rígidos e disciplina por disciplina — o sistema é feito justamente para quem destrava com flexibilidade.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
 
       {/* 13. FREQUENTLY ASKED QUESTIONS (FAQ) */}
       <section className="py-16 px-6 md:px-12 max-w-3xl mx-auto">
@@ -739,7 +780,7 @@ export default function App() {
             Garantia Sem Atrito e Sem Risco
           </h3>
           <p className="text-xs md:text-sm text-brand-text/70 leading-relaxed">
-            Você tem 7 dias, contados da compra, para ler o e-book TDAH Descomplicado e decidir. Se não servir para a sua rotina, é só pedir o reembolso pela Cakto ou mandar um e-mail de uma linha. Devolvemos 100% do valor pago, sem precisar explicar o motivo.
+            Você tem 7 dias, contados da compra, para ler o Sistema Atrito Zero e decidir. Se não servir para a sua rotina, é só pedir o reembolso pela Cakto ou mandar um e-mail de uma linha. Devolvemos 100% do valor pago, sem precisar explicar o motivo.
           </p>
         </div>
       </section>
@@ -761,7 +802,36 @@ export default function App() {
               Recupere Suas Horas de Foco Hoje.
             </h2>
             <p className="text-xs md:text-sm text-white/70 max-w-lg mx-auto font-light">
-              Um jeito mais leve de organizar a rotina e tirar os projetos do papel. Garanta o e-book TDAH Descomplicado completo por R$ 47, com acesso imediato.
+              Um jeito mais leve de organizar a rotina e tirar os projetos do papel. Garanta o acesso ao Sistema Atrito Zero por R$ 47, com acesso imediato.
+            </p>
+          </div>
+
+          {/* Value Stack (bloc 9) */}
+          <div className="w-full max-w-md mx-auto bg-white/5 border border-white/10 rounded-2xl p-6 text-left space-y-3 shadow-2xl backdrop-blur-md">
+            <span className="text-[10px] font-mono font-bold text-brand-accent uppercase tracking-widest block">📦 O QUE VOCÊ RECEBE HOJE</span>
+            <div className="space-y-2 text-xs md:text-sm font-sans">
+              {[
+                ["Módulo 1: O Hack do Hiperfoco Consciente", "R$ 97"],
+                ["Módulo 2: O Segundo Cérebro de Atrito Zero", "R$ 97"],
+                ["Módulo 3: Planejamento Não Linear", "R$ 67"],
+                ["BÔNUS: 6 Áudios de Foco de 5 minutos", "R$ 47"],
+                ["BÔNUS: Caderno de Micro-Vitórias", "R$ 27"],
+              ].map(([label, price]) => (
+                <div key={label} className="flex justify-between items-center gap-3 border-b border-white/5 pb-2">
+                  <span className="text-white/80">{label}</span>
+                  <span className="text-white/40 line-through font-mono whitespace-nowrap">{price}</span>
+                </div>
+              ))}
+            </div>
+            <div className="flex justify-between items-center text-sm md:text-base font-display font-bold pt-1">
+              <span className="text-white/90">Valor real: <span className="line-through text-white/40">R$ 335</span></span>
+              <span className="text-brand-accent">→ Seu acesso: R$ 47</span>
+            </div>
+            <p className="text-[11px] text-white/70 leading-relaxed font-sans">
+              Se o sistema te poupar apenas 2 horas de foco por mês, o investimento já se pagou.
+            </p>
+            <p className="text-[11px] text-white/80 leading-relaxed font-sans">
+              🛡️ Garantia incondicional de 7 dias — ou seu dinheiro de volta.
             </p>
           </div>
 
@@ -802,10 +872,10 @@ export default function App() {
       <footer className="bg-brand-text text-white/40 border-t border-white/5 py-12 px-6 text-center text-xs md:text-sm font-sans space-y-4">
         <div className="max-w-4xl mx-auto space-y-3">
           <p className="font-mono tracking-wide text-[10px]">
-            TDAH DESCOMPLICADO © 2026 · TODOS OS DIREITOS RESERVADOS
+            SISTEMA ATRITO ZERO © 2026 · TODOS OS DIREITOS RESERVADOS
           </p>
           <p className="max-w-2xl mx-auto text-[11px] leading-relaxed opacity-60">
-            Aviso de responsabilidade: Este material destina-se ao desenvolvimento de habilidades práticas de produtividade, organização de rotina e redução de atrito comportamental. Embora estruturado com bases científicas de acessibilidade cognitiva e neurodivergência, as informações oferecidas não substituem avaliação médica formal, diagnósticos clínicos, psicoterapia ou tratamento medicamentoso recomendado por profissionais de saúde registrados.
+            AVISO IMPORTANTE: Este material é conteúdo educativo e de bem-estar. Não é diagnóstico, tratamento ou prescrição médica, psicológica ou psiquiátrica. Se você suspeita de TDAH, procure um profissional de saúde. Nunca suspenda ou modifique um tratamento por conta de um e-book.
           </p>
           <p className="text-[10px] opacity-40">
             Transações financeiras e custódia de dados garantidas pela <a href="https://cakto.com.br" target="_blank" rel="noopener noreferrer" className="hover:text-white underline">Cakto Tecnologia de Pagamentos</a>.

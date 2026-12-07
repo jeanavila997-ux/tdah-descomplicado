@@ -50,7 +50,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         text: "A sensação de que a data final está 'tão longe' que simplesmente não consigo agir.",
         score: 3,
-        feedback: "Miopia temporal! O TDAH enxerga apenas o 'Agora' ou 'Não Agora'."
+        feedback: "Cegueira temporal! O TDAH enxerga apenas o 'Agora' ou 'Não Agora'."
       },
       {
         text: "Desisto na metade porque a empolgação inicial desapareceu completamente.",
@@ -78,7 +78,7 @@ export const benefitItems: BenefitItem[] = [
     id: 2,
     emoji: "⏳",
     title: "Fatiamento de Tempo",
-    description: "Técnicas de micro-tempo desenhadas para contornar a miopia temporal. Transforme o 'Não Agora' em metas simples de 5 minutos.",
+    description: "Técnicas de micro-tempo desenhadas para contornar a cegueira temporal. Transforme o 'Não Agora' em metas simples de 5 minutos.",
     focusPoint: "Zera a paralisia inicial."
   },
   {
@@ -139,22 +139,22 @@ export const faqItems: FAQItem[] = [
   {
     id: 1,
     question: "O e-book serve para quem NÃO tem diagnóstico oficial de TDAH?",
-    answer: "Com certeza! Qualquer pessoa com mentes aceleradas, dificuldades de foco, procrastinação severa ou sobrecarga diária pode usar as técnicas de atrito zero. O material não é tratamento e não substitui acompanhamento profissional."
+    answer: "Sim. As estratégias funcionam para qualquer mente acelerada, com ou sem laudo. É material educativo — não diagnóstico e não substitui acompanhamento profissional."
   },
   {
     id: 2,
     question: "Em quanto tempo vou começar a ver resultados?",
-    answer: "Depende da sua rotina. Os capítulos são curtos e cada técnica foi pensada para ser testada em poucos minutos, então dá para começar a aplicar já no primeiro módulo."
+    answer: "Micro-vitórias no dia 1 (agenda rígida → caderno de 3 prioridades). Consistência real entre 2 e 4 semanas de uso leve."
   },
   {
     id: 3,
     question: "Como funciona a garantia de 7 dias?",
-    answer: "Você tem 7 dias, contados da compra, para pedir o reembolso, sem precisar explicar o motivo. É só pedir pela Cakto ou mandar um e-mail. Devolvemos 100% do valor pago."
+    answer: "7 dias, sem perguntas: um e-mail dentro do prazo e o reembolso é 100%."
   },
   {
     id: 4,
     question: "O material é em vídeo ou texto?",
-    answer: "É um kit digital híbrido super otimizado: Guias de leitura rápida (com tipografia otimizada e Bionic Reading), planilhas de atrito zero para o Notion/Excel e guias em áudio de 5 minutos para ouvir em qualquer lugar."
+    answer: "Texto de leitura curta + 6 áudios de 5 min + guia bônus. Nada longo: pensado para foco curto."
   }
 ];
 
@@ -163,7 +163,7 @@ export const kitModules: KitModule[] = [
     id: 1,
     title: "Módulo 1: O Hack do Hiperfoco Consciente",
     subtitle: "Como domar a onda dopaminérgica do TDAH",
-    duration: "45 min de leitura / 5 min p/ aplicar",
+    duration: "1h de leitura + template incluso",
     points: [
       "A física da paralisia: por que você trava antes de começar e como destravar",
       "O protocolo de Aquecimento Cognitivo em 3 minutos",
@@ -175,7 +175,7 @@ export const kitModules: KitModule[] = [
     id: 2,
     title: "Módulo 2: O Segundo Cérebro de Atrito Zero",
     subtitle: "Nunca mais gaste energia tentando lembrar das coisas",
-    duration: "1 hora de leitura / Template pronto incluso",
+    duration: "50 min + planner incluso",
     points: [
       "A regra dos 3 cliques para salvar qualquer informação essencial",
       "Como estruturar pastas físicas e digitais sem criar uma pilha de bagunça",
@@ -187,7 +187,7 @@ export const kitModules: KitModule[] = [
     id: 3,
     title: "Módulo 3: Planejamento Não Linear",
     subtitle: "Calendários e listas que aceitam a flutuação do seu humor",
-    duration: "50 min de leitura / Planner customizado incluso",
+    duration: "Planner customizado incluso",
     points: [
       "Por que as listas tradicionais falham miseravelmente com o TDAH",
       "O método de 'Gavetas de Energia' para planejar de acordo com o seu ânimo",

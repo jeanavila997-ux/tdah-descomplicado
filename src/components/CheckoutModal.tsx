@@ -144,7 +144,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
               <div className="border border-brand-muted rounded-xl p-4 bg-brand-bg">
                 <span className="text-[10px] font-mono font-bold text-brand-text/40 uppercase tracking-widest block mb-2">Resumo da Compra</span>
                 <div className="flex justify-between text-sm font-medium text-brand-text mb-1">
-                  <span>e-book TDAH Descomplicado (Completo + Bônus)</span>
+                  <span>Sistema Atrito Zero (Completo + Bônus)</span>
                   <span className="text-brand-primary">R$ 47,00</span>
                 </div>
                 <div className="flex justify-between text-[11px] text-brand-text/50">

@@ -53,7 +53,6 @@ export default function AppAlternative() {
   const [imageError, setImageError] = useState<boolean>(false);
   const [scrollProgress, setScrollProgress] = useState<number>(0);
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
-  const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
 
   const audioRef = useRef<HTMLAudioElement>(null);
 
@@ -88,6 +87,7 @@ export default function AppAlternative() {
 
   // Interactive Struggles Board States
   const [selectedStruggle, setSelectedStruggle] = useState<number | null>(null);
+  const AUTOR = { nome: "", bio: "" };
   const struggles = [
     {
       id: 1,
@@ -98,7 +98,7 @@ export default function AppAlternative() {
     },
     {
       id: 2,
-      title: "Miopia Temporal",
+      title: "Cegueira Temporal",
       desc: "Dificuldade extrema com datas distantes. Para você, o tempo é apenas 'Agora' ou 'Não Agora'.",
       hack: "Técnica do Fatiamento de 5 Minutos: Quebre prazos em micro-metas visíveis no seu campo de visão física.",
       color: "border-amber-500/30 text-amber-300 bg-amber-950/20"
@@ -322,9 +322,9 @@ export default function AppAlternative() {
       <header className="py-6 px-6 md:px-12 max-w-7xl mx-auto flex justify-between items-center bg-transparent relative z-10">
         <div className="flex items-center gap-2">
           <div className="h-10 w-10 rounded-xl bg-indigo-600 flex items-center justify-center text-white font-extrabold text-lg shadow-[0_0_15px_rgba(99,102,241,0.4)]">
-            TD
+            SA
           </div>
-          <span className="font-bold text-lg tracking-tight text-white font-mono">TDAH Descomplicado</span>
+          <span className="font-bold text-lg tracking-tight text-white font-mono">Sistema Atrito Zero</span>
         </div>
         
         <button
@@ -351,22 +351,22 @@ export default function AppAlternative() {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-xs font-mono font-bold text-indigo-300 tracking-wide shadow-sm">
               <Brain className="h-3.5 w-3.5 text-indigo-400" />
-              <span>SISTEMA DE ORGANIZAÇÃO NEURO-COMPATÍVEL</span>
+              <span>SISTEMA ATRITO ZERO · FOCO ATIVO · ATRITO ZERO</span>
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold leading-[1.05] tracking-tight text-white">
-              TDAH
+              Sistema
               <span className="block font-handwritten text-yellow-400 text-5xl md:text-7xl mt-1 select-none transform rotate-[-2deg] origin-left">
-                Descomplicado
+                Atrito Zero
               </span>
             </h1>
 
             <h2 className="text-xl md:text-2xl font-bold text-slate-200 mt-2 leading-relaxed">
-              O primeiro sistema de produtividade que não tenta te transformar em uma máquina fria.
+              O sistema de produtividade desenhado PARA o seu cérebro — não contra ele.
             </h2>
 
             <p className="text-base md:text-lg text-slate-300/90 leading-relaxed font-light max-w-2xl">
-              {renderBionicText("Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O e-book TDAH Descomplicado foi desenhado do zero para mentes aceleradas com TDAH que precisam de atrito zero, recompensas rápidas de dopamina e flexibilidade absoluta.")}
+              {renderBionicText("Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O Sistema Atrito Zero foi desenhado do zero para mentes aceleradas — com ou sem laudo de TDAH — que precisam de atrito zero, recompensas rápidas de dopamina e flexibilidade absoluta.")}
             </p>
 
             {/* Micro checks */}
@@ -427,7 +427,7 @@ export default function AppAlternative() {
                 {!imageError ? (
                   <img
                     src={coverImage}
-                    alt="Capa do Ebook TDAH Descomplicado"
+                    alt="Capa do Sistema Atrito Zero"
                     onError={() => setImageError(true)}
                     className="w-full h-auto rounded-2xl object-cover border border-slate-800"
                     referrerPolicy="no-referrer"
@@ -436,15 +436,15 @@ export default function AppAlternative() {
                   <div className="w-full aspect-[3/4] bg-gradient-to-br from-indigo-950 to-slate-950 text-white rounded-2xl flex flex-col justify-between p-8 text-left border border-indigo-500/30">
                     <div className="space-y-2">
                       <span className="text-[9px] font-mono tracking-widest text-yellow-400 uppercase font-bold bg-yellow-500/10 px-2 py-0.5 rounded-full border border-yellow-500/20">MANUAL PRÁTICO</span>
-                      <h3 className="font-extrabold text-3xl leading-tight">TDAH DESCOMPLICADO</h3>
-                      <p className="text-xs text-slate-400">Produtividade neuro-compatível sem ansiedade</p>
+                      <h3 className="font-extrabold text-3xl leading-tight">SISTEMA ATRITO ZERO</h3>
+                      <p className="text-xs text-slate-400">Produtividade neuro-compatível para mentes aceleradas</p>
                     </div>
                     <div className="border-t border-slate-800 pt-4 flex justify-between items-center">
                       <div>
                         <p className="text-[9px] font-mono uppercase text-slate-500">Foco Ativo</p>
                         <p className="text-xs font-semibold text-slate-300">Atrito Zero</p>
                       </div>
-                      <div className="h-8 w-8 rounded-full bg-indigo-500/20 flex items-center justify-center font-bold text-sm text-indigo-300">TD</div>
+                      <div className="h-8 w-8 rounded-full bg-indigo-500/20 flex items-center justify-center font-bold text-sm text-indigo-300">SA</div>
                     </div>
                   </div>
                 )}
@@ -649,7 +649,7 @@ export default function AppAlternative() {
                 <span>Modulador Acústico</span>
               </span>
               <h3 className="text-2xl md:text-3xl font-extrabold text-white">
-                Cabine de Isolamento Auditivo 🎧
+                Cabine de Foco 🎧
               </h3>
               <p className="text-xs md:text-sm text-slate-400 leading-relaxed font-light">
                 {renderBionicText("O cérebro TDAH sofre com 'ruído residual' (diálogo interno constante). Sons como Ruído Marrom ou Ondas Binaurais de 40Hz ajudam a preencher esse canal residual, induzindo o estado de fluxo mais rápido. Teste as faixas abaixo diretamente do seu navegador.")}
@@ -666,12 +666,15 @@ export default function AppAlternative() {
                   <span>Ajuste o volume para um nível sutil, apenas como som ambiente.</span>
                 </div>
               </div>
+              <p className="text-[10px] text-slate-500 font-mono leading-relaxed">
+                ⚠️ Recurso de relaxamento e ambiente. A pesquisa científica sobre binaurais ainda é preliminar — use como comodidade, não como terapia.
+              </p>
             </div>
 
             {/* Right Deck Controller */}
             <div className="lg:col-span-6 bg-slate-950/80 rounded-2xl p-5 md:p-6 border border-slate-800 relative">
               <div className="flex justify-between items-center mb-4">
-                <span className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">Sincronizador Cerebral</span>
+                <span className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">Player de Foco</span>
                 <span className="flex items-center gap-1 text-[10px] font-mono text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 px-2 py-0.5 rounded">
                   Status: {isAudioPlaying ? "Transmitindo" : "Pausado"}
                 </span>
@@ -756,6 +759,7 @@ export default function AppAlternative() {
           <p className="text-sm md:text-slate-400 max-w-xl mx-auto text-slate-400">
             Saiba em qual perfil seu cérebro se enquadra sob pressão. Responda em 30 segundos.
           </p>
+          <p className="text-[10px] text-slate-500 font-mono">⚠️ Quiz de autoconhecimento. Não é instrumento diagnóstico.</p>
         </div>
 
         <div className="bg-[#0B0F19]/50 backdrop-blur-xl border border-slate-800 rounded-3xl p-6 md:p-8 max-w-2xl mx-auto shadow-xl">
@@ -908,11 +912,12 @@ export default function AppAlternative() {
         <div className="text-center mb-12 space-y-2">
           <span className="text-xs font-mono font-bold text-indigo-400 uppercase tracking-widest block">CUSTO DE OPORTUNIDADE</span>
           <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Calculadora de Perda Cognitiva
+            Calculadora do Custo da Desatenção
           </h2>
           <p className="text-sm md:text-slate-400 max-w-xl mx-auto text-slate-400">
-            Arraste as barras para mensurar o impacto monetário da procrastinação involuntária no seu bolso.
+            Arraste as barras para mensurar o impacto financeiro da procrastinação involuntária no seu bolso.
           </p>
+          <p className="text-[10px] text-slate-500 font-mono">⚠️ Estimativa ilustrativa baseada nas suas entradas. Não é avaliação profissional.</p>
         </div>
 
         <div className="bg-[#0B0F19]/50 backdrop-blur-xl border border-slate-800 rounded-3xl p-6 md:p-8 max-w-2xl mx-auto shadow-xl">
@@ -992,7 +997,7 @@ export default function AppAlternative() {
       <section className="py-20 px-6 md:px-12 max-w-3xl mx-auto">
         <div className="text-center mb-12 space-y-2">
           <span className="text-xs font-mono font-bold text-indigo-400 uppercase tracking-widest block">CRONOGRAMA DE ENTREGA</span>
-          <h2 className="text-3xl font-extrabold text-white">Por Dentro do E-book</h2>
+          <h2 className="text-3xl font-extrabold text-white">Por Dentro do Sistema Atrito Zero</h2>
           <p className="text-xs md:text-sm text-slate-400">
             Clique nos módulos abaixo para descobrir o conteúdo planejado, respeitando o ritmo do seu cérebro.
           </p>
@@ -1060,7 +1065,107 @@ export default function AppAlternative() {
         </div>
       </section>
 
-      {/* 13. SOCIAL PROOF (TESTIMONIALS) — só aparece com depoimentos reais e autorizados em data.ts */}
+      {/* 13. VALUE STACK — O QUE VOCÊ RECEBE HOJE */}
+      <section className="py-20 px-6 md:px-12 max-w-3xl mx-auto">
+        <div className="text-center mb-12 space-y-2">
+          <span className="text-xs font-mono font-bold text-yellow-400 uppercase tracking-widest block">📦 O QUE VOCÊ RECEBE HOJE</span>
+          <h2 className="text-3xl md:text-4xl font-extrabold text-white">
+            Tudo isso por menos que uma pizza
+          </h2>
+          <p className="text-xs md:text-sm text-slate-400">
+            Sem assinatura, sem mensalidade: um único pagamento e acesso vitalício.
+          </p>
+        </div>
+
+        <div className="space-y-3">
+          {[
+            { label: "Módulo 1: Hack do Hiperfoco Consciente + template", price: "R$ 97" },
+            { label: "Módulo 2: Segundo Cérebro de Atrito Zero + planner", price: "R$ 97" },
+            { label: "Módulo 3: Planejamento Não Linear", price: "R$ 67" },
+            { label: "BÔNUS: Guia de Áudio de Resgate de Foco (6 áudios de 5 min)", price: "R$ 47" },
+            { label: "Caderno de Produtividade 3 Prioridades", price: "R$ 27" }
+          ].map((item, i) => (
+            <div
+              key={i}
+              className="flex justify-between items-center gap-4 border border-slate-800 bg-[#0B0F19]/40 rounded-xl p-4"
+            >
+              <div className="flex gap-2.5 items-start">
+                <span className="text-indigo-400 mt-0.5 shrink-0">✔</span>
+                <span className="text-xs md:text-sm text-slate-300">{renderBionicText(item.label)}</span>
+              </div>
+              <span className="text-xs md:text-sm font-mono text-slate-400 shrink-0">{item.price}</span>
+            </div>
+          ))}
+
+          <div className="border border-yellow-500/30 bg-yellow-500/5 rounded-xl p-5 text-center space-y-2">
+            <p className="text-sm md:text-base font-mono text-slate-300">
+              Valor real: <span className="text-slate-500 line-through">R$ 335</span> → Seu acesso:{" "}
+              <span className="text-yellow-400 text-2xl md:text-3xl font-extrabold">R$ 47</span>
+            </p>
+            <p className="text-xs text-slate-400">
+              Se o sistema te poupar apenas 2 horas de foco por mês, o investimento já se pagou.
+            </p>
+          </div>
+
+          <button
+            onClick={handleOpenCheckout}
+            className="w-full bg-yellow-500 hover:bg-yellow-400 text-slate-950 font-extrabold py-4 px-8 rounded-xl text-base uppercase tracking-wider transition-all duration-300 hover:scale-[1.02] shadow-[0_0_20px_rgba(234,179,8,0.3)] flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Quero Meu Acesso Imediato</span>
+            <ArrowRight className="h-5 w-5" />
+          </button>
+
+          <div className="flex justify-center items-center gap-2 text-xs font-mono text-slate-500">
+            <ShieldCheck className="h-4 w-4 text-emerald-500" />
+            <span>🛡️ Garantia incondicional de 7 dias — ou seu dinheiro de volta.</span>
+          </div>
+        </div>
+      </section>
+
+      {/* 14. PARA QUEM NÃO É */}
+      <section className="pb-20 px-6 md:px-12 max-w-3xl mx-auto">
+        <div className="border border-rose-500/20 bg-rose-500/5 rounded-2xl p-6 md:p-8 space-y-4">
+          <h3 className="text-lg md:text-xl font-bold text-white">
+            Não é para você se:
+          </h3>
+          <ul className="space-y-3">
+            <li className="flex gap-2.5 text-xs md:text-sm text-slate-400 items-start">
+              <span className="text-rose-400 mt-0.5 shrink-0">✕</span>
+              <span>Você quer diagnóstico, tratamento ou acompanhamento clínico — isso é papel de psiquiatra e psicólogo. Nenhum e-book substitui.</span>
+            </li>
+            <li className="flex gap-2.5 text-xs md:text-sm text-slate-400 items-start">
+              <span className="text-rose-400 mt-0.5 shrink-0">✕</span>
+              <span>Você quer virar máquina: 3 horas de deep work heroico, sem pausa. Aqui o foco é leve e sustentável, não brutal.</span>
+            </li>
+            <li className="flex gap-2.5 text-xs md:text-sm text-slate-400 items-start">
+              <span className="text-rose-400 mt-0.5 shrink-0">✕</span>
+              <span>Você ama calendários rígidos e disciplina por disciplina — o sistema é feito justamente para quem destrava com flexibilidade.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      {/* 15. AUTOR — só aparece com nome e bio preenchidos */}
+      {AUTOR.nome && (
+        <section className="py-20 px-6 md:px-12 max-w-3xl mx-auto">
+          <div className="border border-slate-800 bg-[#0B0F19]/40 rounded-2xl p-6 md:p-8 flex flex-col sm:flex-row gap-6 items-start">
+            <div className="h-16 w-16 rounded-full bg-indigo-500/20 flex items-center justify-center font-extrabold text-lg text-indigo-300 shrink-0">
+              SA
+            </div>
+            <div className="space-y-2">
+              <h3 className="font-bold text-lg text-white">{AUTOR.nome}</h3>
+              <p className="text-xs md:text-sm text-slate-400 leading-relaxed font-light">
+                {renderBionicText(AUTOR.bio)}
+              </p>
+              <p className="text-[10px] text-slate-500 font-mono leading-relaxed">
+                (Não sou médico nem psicólogo: este é um sistema de organização, não de tratamento.)
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 16. SOCIAL PROOF (TESTIMONIALS) — só aparece com depoimentos reais e autorizados em data.ts */}
       {testimonials.length > 0 && (
       <section className="py-20 bg-slate-950/40 border-y border-slate-900">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
@@ -1070,7 +1175,7 @@ export default function AppAlternative() {
               Histórias de Organização Neuro-Compatível
             </h2>
             <p className="text-sm md:text-slate-400 text-slate-400">
-              Veja depoimentos de quem encontrou harmonia e foco ativo através do TDAH Descomplicado.
+              Veja depoimentos de quem encontrou harmonia e foco ativo através do Sistema Atrito Zero.
             </p>
           </div>
 
@@ -1121,44 +1226,21 @@ export default function AppAlternative() {
         </div>
 
         <div className="space-y-3">
-          {faqItems.map((faq) => {
-            const isFaqExpanded = expandedFaq === faq.id;
-            return (
-              <div 
-                key={faq.id} 
-                className="border border-slate-800 rounded-xl bg-[#0B0F19]/20 transition-all overflow-hidden"
-              >
-                <button
-                  onClick={() => setExpandedFaq(isFaqExpanded ? null : faq.id)}
-                  className="w-full text-left p-4 md:p-5 flex justify-between items-center gap-4 cursor-pointer"
-                >
-                  <span className="font-bold text-xs md:text-sm text-white">
-                    {renderBionicText(faq.question)}
-                  </span>
-                  <ChevronDown className={`h-4 w-4 text-slate-500 transition-transform duration-300 shrink-0 ${
-                    isFaqExpanded ? "rotate-180 text-indigo-400" : ""
-                  }`} />
-                </button>
-
-                <AnimatePresence>
-                  {isFaqExpanded && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      className="overflow-hidden"
-                    >
-                      <div className="px-4 md:px-5 pb-5 pt-1 border-t border-slate-800/80">
-                        <p className="text-xs md:text-sm text-slate-400 leading-relaxed font-light">
-                          {renderBionicText(faq.answer)}
-                        </p>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+          {faqItems.map((faq) => (
+            <div
+              key={faq.id}
+              className="border border-slate-800 rounded-xl bg-[#0B0F19]/20 overflow-hidden"
+            >
+              <div className="p-4 md:p-5">
+                <h3 className="font-bold text-xs md:text-sm text-white mb-2">
+                  {renderBionicText(faq.question)}
+                </h3>
+                <p className="text-xs md:text-sm text-slate-400 leading-relaxed font-light">
+                  {renderBionicText(faq.answer)}
+                </p>
               </div>
-            );
-          })}
+            </div>
+          ))}
         </div>
       </section>
 
@@ -1178,7 +1260,7 @@ export default function AppAlternative() {
               Recupere Suas Horas de Foco Hoje.
             </h2>
             <p className="text-xs md:text-sm text-slate-400 max-w-lg mx-auto font-light leading-relaxed">
-              Um jeito mais leve de organizar a rotina e tirar os projetos do papel. Adquira o e-book TDAH Descomplicado por R$ 47, com acesso imediato.
+              Um jeito mais leve de organizar a rotina e tirar os projetos do papel. Garanta o acesso ao Sistema Atrito Zero por R$ 47, com acesso imediato.
             </p>
           </div>
 
@@ -1212,6 +1294,11 @@ export default function AppAlternative() {
               <span>·</span>
               <span className="flex items-center gap-1">🔒 Conexão SSL Criptografada</span>
             </div>
+
+            <div className="flex justify-center items-center gap-2 text-xs font-mono text-emerald-400">
+              <ShieldCheck className="h-4 w-4 text-emerald-500" />
+              <span>🛡️ Garantia incondicional de 7 dias — ou seu dinheiro de volta.</span>
+            </div>
           </div>
         </div>
       </section>
@@ -1235,10 +1322,13 @@ export default function AppAlternative() {
       <footer className="bg-slate-950 text-slate-600 border-t border-slate-900 py-12 px-6 text-center text-xs space-y-4">
         <div className="max-w-4xl mx-auto space-y-3">
           <p className="font-mono tracking-wide text-[10px] text-slate-500">
-            TDAH DESCOMPLICADO © 2026 · TODOS OS DIREITOS RESERVADOS
+            SISTEMA ATRITO ZERO © 2026 · TODOS OS DIREITOS RESERVADOS
           </p>
           <p className="max-w-2xl mx-auto text-[11px] leading-relaxed opacity-60">
-            Aviso de responsabilidade: Este material destina-se ao desenvolvimento de habilidades práticas de produtividade, organização de rotina e redução de atrito comportamental. As informações oferecidas não substituem avaliação médica formal, diagnósticos clínicos, psicoterapia ou tratamento recomendado por profissionais de saúde registrados.
+            AVISO IMPORTANTE: Este material é conteúdo educativo e de bem-estar. Não é diagnóstico, tratamento ou prescrição médica, psicológica ou psiquiátrica. Se você suspeita de TDAH, procure um profissional de saúde. Nunca suspenda ou modifique um tratamento por conta de um e-book.
+          </p>
+          <p className="max-w-2xl mx-auto text-[11px] leading-relaxed opacity-60">
+            Este site não tem vínculo com o Instituto TDAH Descomplicado.
           </p>
           <p className="text-[10px] opacity-40">
             Transações financeiras e custódia de dados garantidas pela <a href="https://cakto.com.br" target="_blank" rel="noopener noreferrer" className="hover:text-slate-400 underline">Cakto Tecnologia de Pagamentos</a>.

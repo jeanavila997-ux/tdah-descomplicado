@@ -108,7 +108,7 @@ export const WinsChecklist: React.FC<WinsChecklistProps> = ({ isBionic, onCtaCli
             <div>
               <p className="text-xs font-mono text-brand-accent font-bold uppercase mb-0.5">Dopamina Liberada! 🎉</p>
               <p className="text-xs text-brand-text/90 leading-relaxed">
-                Você já possui hábitos produtivos ativos! O e-book <strong>TDAH Descomplicado</strong> não vai forçar você a mudar sua personalidade, mas sim a impulsionar essa energia inicial para estruturar o resto da sua rotina de forma leve.
+                Você já possui hábitos produtivos ativos! O e-book <strong>Sistema Atrito Zero</strong> não vai forçar você a mudar sua personalidade, mas sim a impulsionar essa energia inicial para estruturar o resto da sua rotina de forma leve.
               </p>
             </div>
           </div>
