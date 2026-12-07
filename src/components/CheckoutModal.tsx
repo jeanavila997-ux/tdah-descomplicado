@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { X, Lock, CheckCircle, CreditCard, QrCode, Mail, ShieldCheck, Sparkles, Timer } from "lucide-react";
+import { X, Lock, CheckCircle, CreditCard, QrCode, Mail, ShieldCheck, Sparkles, Timer, BookOpen } from "lucide-react";
 
 interface CheckoutModalProps {
   isOpen: boolean;
@@ -318,9 +318,17 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
                   Seu Acesso está Liberado!
                 </h4>
                 <p className="text-sm text-brand-text/80 max-w-sm mx-auto leading-relaxed">
-                  Acabamos de disparar um e-mail com o link exclusivo para <strong>{email || "seu e-mail"}</strong>. Seu cérebro está pronto para as micro-vitórias!
+                  Acesso liberado! Um e-mail de confirmação foi disparado para <strong>{email || "seu e-mail"}</strong>. Seu cérebro está pronto para as micro-vitórias!
                 </p>
               </div>
+
+              <a
+                href="/leitor.html"
+                className="w-full bg-brand-primary hover:bg-brand-primary/90 text-white font-display font-bold py-4 rounded-xl text-sm uppercase tracking-wider transition-colors cursor-pointer flex items-center justify-center gap-2 no-underline"
+              >
+                <BookOpen className="h-5 w-5" />
+                Abrir o Ebook Agora
+              </a>
 
               {/* Steps checklist for dopamine */}
               <div className="border border-brand-muted rounded-xl p-5 bg-brand-bg text-left max-w-sm mx-auto space-y-3">

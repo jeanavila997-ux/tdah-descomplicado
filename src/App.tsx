@@ -261,7 +261,10 @@ export default function App() {
         
         {/* Safe navigation anchor focusing purely on buying to bypass decision paralysis */}
         <button
-          onClick={handleOpenCheckout}
+          onClick={() => {
+            window.fbq?.("track", "InitiateCheckout");
+            setIsCheckoutOpen(true);
+          }}
           className="text-xs font-mono font-bold tracking-wider uppercase text-brand-primary hover:text-brand-primary/80 transition-all border-b border-brand-primary/30 hover:border-brand-primary"
         >
           Ir Direto para o Kit ⚡
