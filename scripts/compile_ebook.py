@@ -10,13 +10,13 @@ def compile_ebook():
         print(f"Diretório {chapters_dir} não existe.")
         return
 
-    files = [f for f in os.listdir(chapters_dir) if f.endswith(".md")]
+    files = [f for f in os.listdir(chapters_dir) if re.match(r"^\d+.*\.md$", f)]
 
     def extract_number(filename):
         match = re.match(r"^(\d+)", filename)
         return int(match.group(1)) if match else 999
 
-    files = sorted(files, key=extract_number)
+    files = sorted(files, key=lambda filename: (extract_number(filename), filename))
 
     parts = []
     for file in files:
