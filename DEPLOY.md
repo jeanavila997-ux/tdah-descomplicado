@@ -68,3 +68,7 @@ O endpoint `/api/health` está disponível para verificar se o servidor está no
 | 404 em rotas | SPA fallback `*` no `server.js` não está funcionando; verifique se `dist/index.html` existe |
 | Porta em uso | Ajuste a variável `PORT` no hPanel |
 | CSS/JS 404 | Caminhos absolutos do Vite começam com `/`; certifique-se de que o domínio aponta corretamente |
+
+## Endereço em anúncios e links
+
+Use apenas o endereço principal (raiz do domínio) em anúncios, bio e links de campanha. A rota `/tdah` não existe e retorna 404; não usar.

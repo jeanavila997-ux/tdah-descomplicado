@@ -37,8 +37,8 @@ import whiteNoiseAudio from "./assets/white_noise.flac";
 import gammaAudio from "./assets/gamma_40hz.flac";
 
 const AUDIO_TRACKS = [
-  { id: "binaural", name: "Frequência Alfa (10Hz)", src: binauralAudio, desc: "Ondas binaurais para relaxamento mental e foco ativo." },
-  { id: "gamma", name: "Ondas Gama (40Hz)", src: gammaAudio, desc: "Binaural de alta frequência recomendado para foco cognitivo intenso." },
+  { id: "binaural", name: "Tom Suave de Fundo", src: binauralAudio, desc: "Tom contínuo e suave para som de fundo. Use com volume baixo." },
+  { id: "gamma", name: "Tom Agudo de Fundo", src: gammaAudio, desc: "Tom contínuo um pouco mais agudo, opcional, para som de fundo." },
   { id: "brown", name: "Ruído Marrom Profundo", src: brownNoiseAudio, desc: "Som grave e denso, perfeito para silenciar pensamentos acelerados." },
   { id: "white", name: "Som de Chuva Suave", src: whiteNoiseAudio, desc: "Ruído rosa modulado para isolamento acústico natural." }
 ];
@@ -366,7 +366,7 @@ export default function AppAlternative() {
             </h2>
 
             <p className="text-base md:text-lg text-slate-300/90 leading-relaxed font-light max-w-2xl">
-              {renderBionicText("Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O Sistema Atrito Zero foi desenhado do zero para mentes aceleradas — com ou sem laudo de TDAH — que precisam de atrito zero, recompensas rápidas de dopamina e flexibilidade absoluta.")}
+              {renderBionicText("Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O Sistema Atrito Zero foi desenhado do zero para mentes aceleradas — com ou sem laudo de TDAH — que precisam de atrito zero, recompensas rápidas e flexibilidade absoluta.")}
             </p>
 
             {/* Micro checks */}
@@ -456,7 +456,7 @@ export default function AppAlternative() {
                     <span>eBook Completo + 3 Bônus</span>
                   </div>
                   <span className="text-yellow-400 font-mono text-[9px] tracking-wider px-2 py-0.5 rounded bg-yellow-500/10 border border-yellow-500/20 uppercase font-bold">
-                    PDF + Notion + Áudios
+                    PDF + Notion + Roteiros
                   </span>
                 </div>
               </div>
@@ -490,7 +490,7 @@ export default function AppAlternative() {
             A culpa não é da sua força de vontade. É do método tradicional.
           </h2>
           <p className="text-sm md:text-base text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
-            {renderBionicText("Agendas rígidas foram feitas por pessoas neurotípicas para pessoas neurotípicas. Exigir que um cérebro TDAH funcione de forma linear e previsível gera ansiedade instantânea, levando a um ciclo constante de procrastinação e culpa. O segredo é atuar a favor da química do seu cérebro, não contra ela.")}
+            {renderBionicText("Agendas rígidas foram feitas por pessoas neurotípicas para pessoas neurotípicas. Exigir que uma mente acelerada funcione de forma linear e previsível gera ansiedade instantânea, levando a um ciclo constante de procrastinação e culpa. O segredo é atuar a favor da química do seu cérebro, não contra ela.")}
           </p>
         </div>
       </section>
@@ -572,7 +572,7 @@ export default function AppAlternative() {
               </div>
               <div className="flex gap-2.5 items-start">
                 <CheckCircle2 className="h-5 w-5 text-indigo-400 shrink-0 mt-0.5" />
-                <p><strong>Micro-vitórias diárias:</strong> Riscar itens simples treina o cérebro a liberar dopamina natural para as tarefas seguintes.</p>
+                <p><strong>Micro-vitórias diárias:</strong> Riscar itens simples cria sensação de progresso e ajuda a começar as tarefas seguintes.</p>
               </div>
             </div>
           </div>
@@ -652,14 +652,14 @@ export default function AppAlternative() {
                 Cabine de Foco 🎧
               </h3>
               <p className="text-xs md:text-sm text-slate-400 leading-relaxed font-light">
-                {renderBionicText("O cérebro TDAH sofre com 'ruído residual' (diálogo interno constante). Sons como Ruído Marrom ou Ondas Binaurais de 40Hz ajudam a preencher esse canal residual, induzindo o estado de fluxo mais rápido. Teste as faixas abaixo diretamente do seu navegador.")}
+                {renderBionicText("Muita gente se distrai com 'ruído residual' (diálogo interno constante). Sons contínuos, como o Ruído Marrom, podem servir de pano de fundo e ajudar a começar. Teste as faixas abaixo diretamente do seu navegador.")}
               </p>
 
               {/* Small audio track instructions */}
               <div className="space-y-2 text-xs text-slate-300 pt-1">
                 <div className="flex gap-2">
                   <span className="h-1.5 w-1.5 rounded-full bg-indigo-500 mt-1.5" />
-                  <span>Use fones de ouvido para as frequências binaurais (Alfa e Gama).</span>
+                  <span>Use fones de ouvido para ouvir melhor os tons suaves.</span>
                 </div>
                 <div className="flex gap-2">
                   <span className="h-1.5 w-1.5 rounded-full bg-indigo-500 mt-1.5" />
@@ -667,7 +667,7 @@ export default function AppAlternative() {
                 </div>
               </div>
               <p className="text-[10px] text-slate-500 font-mono leading-relaxed">
-                ⚠️ Recurso de relaxamento e ambiente. A pesquisa científica sobre binaurais ainda é preliminar — use como comodidade, não como terapia.
+                ⚠️ Som ambiente opcional, como comodidade. Não é terapia nem tratamento.
               </p>
             </div>
 
@@ -860,7 +860,7 @@ export default function AppAlternative() {
                   />
                 </div>
                 <p className="text-[10px] text-slate-500 leading-normal">
-                  *Este nível indica dispersão recorrente por busca química inconsciente de dopamina.
+                  *Este nível indica dispersão recorrente de atenção.
                 </p>
               </div>
 
@@ -936,7 +936,6 @@ export default function AppAlternative() {
               />
               <div className="flex justify-between text-[10px] font-mono text-slate-500 mt-1">
                 <span>1h (Mínimo)</span>
-                <span>4h (Média TDAH)</span>
                 <span>8h (Bloqueio Total)</span>
               </div>
             </div>
@@ -1079,11 +1078,11 @@ export default function AppAlternative() {
 
         <div className="space-y-3">
           {[
-            { label: "Módulo 1: Hack do Hiperfoco Consciente + template", price: "R$ 97" },
-            { label: "Módulo 2: Segundo Cérebro de Atrito Zero + planner", price: "R$ 97" },
-            { label: "Módulo 3: Planejamento Não Linear", price: "R$ 67" },
-            { label: "BÔNUS: Guia de Áudio de Resgate de Foco (6 áudios de 5 min)", price: "R$ 47" },
-            { label: "Caderno de Produtividade 3 Prioridades", price: "R$ 27" }
+            { label: "Módulo 1: Hack do Hiperfoco Consciente + template" },
+            { label: "Módulo 2: Segundo Cérebro de Atrito Zero + planner" },
+            { label: "Módulo 3: Planejamento Não Linear" },
+            { label: "BÔNUS: Guia de Roteiros de Resgate de Foco (6 roteiros de 5 min)" },
+            { label: "Caderno de Produtividade 3 Prioridades" }
           ].map((item, i) => (
             <div
               key={i}
@@ -1093,13 +1092,12 @@ export default function AppAlternative() {
                 <span className="text-indigo-400 mt-0.5 shrink-0">✔</span>
                 <span className="text-xs md:text-sm text-slate-300">{renderBionicText(item.label)}</span>
               </div>
-              <span className="text-xs md:text-sm font-mono text-slate-400 shrink-0">{item.price}</span>
             </div>
           ))}
 
           <div className="border border-yellow-500/30 bg-yellow-500/5 rounded-xl p-5 text-center space-y-2">
             <p className="text-sm md:text-base font-mono text-slate-300">
-              Valor real: <span className="text-slate-500 line-through">R$ 335</span> → Seu acesso:{" "}
+              Seu acesso:{" "}
               <span className="text-yellow-400 text-2xl md:text-3xl font-extrabold">R$ 47</span>
             </p>
             <p className="text-xs text-slate-400">

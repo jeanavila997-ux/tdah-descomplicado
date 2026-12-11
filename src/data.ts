@@ -8,7 +8,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         text: "Abro 15 abas, arrumo a mesa, faço um café e acabo não começando.",
         score: 3,
-        feedback: "Paralisia por análise! O cérebro TDAH busca dopamina rápida antes de começar."
+        feedback: "Paralisia por análise! Você busca uma recompensa rápida antes de começar."
       },
       {
         text: "Começo com muita energia, mas perco o foco nos primeiros 10 minutos.",
@@ -91,7 +91,7 @@ export const benefitItems: BenefitItem[] = [
   {
     id: 4,
     emoji: "⚖️",
-    title: "Gerenciamento de Dopamina",
+    title: "Recompensas Rápidas",
     description: "Estruture suas tarefas com ganchos de recompensa imediata, mantendo seu cérebro motivado mesmo nas atividades chatas.",
     focusPoint: "Aumenta a energia diária."
   }
@@ -154,7 +154,7 @@ export const faqItems: FAQItem[] = [
   {
     id: 4,
     question: "O material é em vídeo ou texto?",
-    answer: "Texto de leitura curta + 6 áudios de 5 min + guia bônus. Nada longo: pensado para foco curto."
+    answer: "Texto de leitura curta + 6 roteiros de 5 min + guia bônus. Nada longo: pensado para foco curto."
   }
 ];
 
@@ -162,7 +162,7 @@ export const kitModules: KitModule[] = [
   {
     id: 1,
     title: "Módulo 1: O Hack do Hiperfoco Consciente",
-    subtitle: "Como domar a onda dopaminérgica do TDAH",
+    subtitle: "Como usar a onda do hiperfoco a seu favor",
     duration: "1h de leitura + template incluso",
     points: [
       "A física da paralisia: por que você trava antes de começar e como destravar",
@@ -197,14 +197,14 @@ export const kitModules: KitModule[] = [
   },
   {
     id: 4,
-    title: "Bônus Exclusivo: O Guia de Áudio de Resgate de Foco",
-    subtitle: "Sessões guiadas de 5 minutos para reverter crises de procrastinação",
-    duration: "6 áudios de 5 minutos",
+    title: "Bônus Exclusivo: O Guia de Roteiros de Resgate de Foco",
+    subtitle: "Roteiros guiados de 5 minutos para reverter crises de procrastinação",
+    duration: "6 roteiros de 5 minutos",
     points: [
-      "Áudio de resgate de emergência quando você travar",
-      "Sessão guiada de desaceleração mental pós-trabalho",
+      "Roteiro de resgate de emergência quando você travar",
+      "Roteiro guiado de desaceleração mental pós-trabalho",
       "Pausa guiada de respiração para recomeçar a tarefa"
     ],
-    cognitiveBenefit: "Áudios curtos para retomar a tarefa quando travar."
+    cognitiveBenefit: "Roteiros curtos para retomar a tarefa quando travar."
   }
 ];

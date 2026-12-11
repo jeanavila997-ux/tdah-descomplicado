@@ -42,8 +42,8 @@ import whiteNoiseAudio from "./assets/white_noise.flac";
 import gammaAudio from "./assets/gamma_40hz.flac";
 
 const AUDIO_TRACKS = [
-  { id: "binaural", name: "Frequência Alfa (10Hz)", src: binauralAudio, desc: "Ondas binaurais para relaxamento mental e foco ativo." },
-  { id: "gamma", name: "Ondas Gama (40Hz)", src: gammaAudio, desc: "Binaural de alta frequência recomendado para foco cognitivo intenso." },
+  { id: "binaural", name: "Tom Suave de Fundo", src: binauralAudio, desc: "Tom contínuo e suave para som de fundo. Use com volume baixo." },
+  { id: "gamma", name: "Tom Agudo de Fundo", src: gammaAudio, desc: "Tom contínuo um pouco mais agudo, opcional, para som de fundo." },
   { id: "brown", name: "Ruído Marrom Profundo", src: brownNoiseAudio, desc: "Som grave e denso, perfeito para silenciar pensamentos acelerados." },
   { id: "white", name: "Som de Chuva Suave", src: whiteNoiseAudio, desc: "Ruído rosa modulado para isolamento acústico natural." }
 ];
@@ -242,7 +242,7 @@ export default function App() {
               *{AUDIO_TRACKS.find(t => t.id === activeTrackId)?.desc}
             </p>
             <p className="text-[9px] text-white/60 mt-1">
-              ⚠️ Recurso de relaxamento e ambiente. A pesquisa científica sobre binaurais ainda é preliminar — use como comodidade, não como terapia.
+              ⚠️ Som ambiente opcional, como comodidade. Não é terapia nem tratamento.
             </p>
           </motion.div>
         )}
@@ -293,7 +293,7 @@ export default function App() {
 
             <p className="text-base md:text-lg text-brand-text/80 leading-relaxed max-w-2xl font-light">
               <FocusReading 
-                text="Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O Sistema Atrito Zero foi desenhado do zero para mentes aceleradas — com ou sem laudo de TDAH — que precisam de atrito zero, recompensas rápidas de dopamina e flexibilidade absoluta." 
+                text="Pare de se culpar por não conseguir usar agendas tradicionais rígidas. O Sistema Atrito Zero foi desenhado do zero para mentes aceleradas — com ou sem laudo de TDAH — que precisam de atrito zero, recompensas rápidas e flexibilidade absoluta." 
                 isBionic={isBionic} 
               />
             </p>
@@ -387,7 +387,7 @@ export default function App() {
                     <BookOpen className="h-4 w-4 text-brand-primary" />
                     <span className="font-medium">1 eBook + 3 Bônus Inclusos</span>
                   </div>
-                  <span className="text-brand-accent font-bold font-mono uppercase text-[10px] tracking-wider px-2 py-0.5 rounded bg-brand-highlight border border-brand-accent/25">PDF + Planilhas + Áudios</span>
+                  <span className="text-brand-accent font-bold font-mono uppercase text-[10px] tracking-wider px-2 py-0.5 rounded bg-brand-highlight border border-brand-accent/25">PDF + Planilhas + Roteiros</span>
                 </div>
               </div>
             </div>
@@ -407,7 +407,7 @@ export default function App() {
           </h2>
           <p className="text-sm md:text-base text-brand-text/70 max-w-2xl mx-auto font-light leading-relaxed">
             <FocusReading
-              text="Agendas tradicionais foram feitas por pessoas neurotípicas para pessoas neurotípicas. Tentar seguir um planejamento mecânico rígido gera ansiedade e culpa instantânea no cérebro TDAH, levando à procrastinação protetora. Nosso sistema joga A FAVOR da sua química cerebral, não contra ela."
+              text="Agendas tradicionais foram feitas por pessoas neurotípicas para pessoas neurotípicas. Tentar seguir um planejamento mecânico rígido gera ansiedade e culpa instantânea em mentes aceleradas, levando à procrastinação protetora. Nosso sistema joga A FAVOR da sua química cerebral, não contra ela."
               isBionic={isBionic}
             />
           </p>
@@ -809,21 +809,20 @@ export default function App() {
             <span className="text-[10px] font-mono font-bold text-brand-accent uppercase tracking-widest block">📦 O QUE VOCÊ RECEBE HOJE</span>
             <div className="space-y-2 text-xs md:text-sm font-sans">
               {[
-                ["Módulo 1: O Hack do Hiperfoco Consciente", "R$ 97"],
-                ["Módulo 2: O Segundo Cérebro de Atrito Zero", "R$ 97"],
-                ["Módulo 3: Planejamento Não Linear", "R$ 67"],
-                ["BÔNUS: 6 Áudios de Foco de 5 minutos", "R$ 47"],
-                ["BÔNUS: Caderno de Micro-Vitórias", "R$ 27"],
-              ].map(([label, price]) => (
-                <div key={label} className="flex justify-between items-center gap-3 border-b border-white/5 pb-2">
+                "Módulo 1: O Hack do Hiperfoco Consciente",
+                "Módulo 2: O Segundo Cérebro de Atrito Zero",
+                "Módulo 3: Planejamento Não Linear",
+                "BÔNUS: 6 Roteiros de Foco de 5 minutos",
+                "BÔNUS: Caderno de Micro-Vitórias",
+              ].map((label) => (
+                <div key={label} className="flex items-center gap-3 border-b border-white/5 pb-2">
                   <span className="text-white/80">{label}</span>
-                  <span className="text-white/40 line-through font-mono whitespace-nowrap">{price}</span>
                 </div>
               ))}
             </div>
             <div className="flex justify-between items-center text-sm md:text-base font-display font-bold pt-1">
-              <span className="text-white/90">Valor real: <span className="line-through text-white/40">R$ 335</span></span>
-              <span className="text-brand-accent">→ Seu acesso: R$ 47</span>
+              <span className="text-white/90">Seu acesso hoje:</span>
+              <span className="text-brand-accent">R$ 47</span>
             </div>
             <p className="text-[11px] text-white/70 leading-relaxed font-sans">
               Se o sistema te poupar apenas 2 horas de foco por mês, o investimento já se pagou.
