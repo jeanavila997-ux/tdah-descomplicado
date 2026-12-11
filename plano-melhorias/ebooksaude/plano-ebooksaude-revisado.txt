@@ -1,0 +1,802 @@
+PLANO REVISADO - LANDING "SISTEMA ATRITO ZERO" (ebooksaude)
+Revisado em 11/12/2026 a partir de plano-ebooksaude.txt (tambem de 11/12/2026).
+O arquivo original nao foi alterado. Nada foi publicado, nada foi alterado no
+codigo, e nenhum comando de git, da Cakto, da Meta, do GitHub ou de DNS foi
+executado.
+
+COMO LER ESTE PLANO
+- [Conferido]: verificado nesta revisao em 11/12/2026, por leitura de
+  documentos oficiais, da pagina publicada, do checkout publico e de consultas
+  publicas de DNS e de registro do dominio.
+- [a confirmar]: nao foi possivel verificar de fora. A secao 7 lista cada item,
+  como confirmar e quem confirma. Depois de confirmado, apague a marcacao.
+- Comandos citados (git, npm) sao instrucoes para quem executar a etapa.
+- Toda etapa tem "Pronto quando" (a condicao), "Evidencia" (o que prova) e
+  "Responsavel" (quem faz e quem aprova). Sem evidencia anotada na secao 9, a
+  etapa nao conta como feita.
+- O site publico e sempre o resultado de um build do codigo-fonte. Ninguem
+  edita o repositorio publico a mao.
+- Decisoes e numeros ficam na secao 8. A lista que libera o anuncio e a secao 6.
+
+ORDEM DE EXECUCAO
+Etapa 0 decisoes -> 1 proteger o ebook -> 2 entrega e promessa -> 3 textos ->
+4 publicar -> 5 dominio proprio -> 6 medicao da compra -> 7 teste final ->
+8 anuncios
+
+============================================================
+1. OBJETIVO
+============================================================
+Vender o ebook de R$ 47,00 por uma landing page no ar, com checkout na Cakto,
+compra medida no Meta Pixel e promessa da pagina igual ao que o cliente
+recebe e ao total que ele paga.
+Nenhum anuncio pago antes de a secao 6 estar inteira, com evidencias.
+Meta numerica: custo maximo aceitavel por venda, a definir pelo dono (secao 8).
+Para calcular, o dono precisa do valor que sobra de cada venda depois das
+taxas da Cakto [a confirmar no painel ou no contrato].
+
+============================================================
+2. ESTADO ATUAL (conferido em 11/12/2026)
+============================================================
+Itens sem marcacao vieram do plano original e nao foram reconferidos nesta
+revisao, porque dependem de acesso a repositorio privado ou a conta.
+
+2.1 Publicacao
+- Site: https://jeanavila997-ux.github.io/ebooksaude-site/ [Conferido: HTTP 200]
+- Qualquer caminho alem da raiz (/tdah, /tdah/, /leitor.html ou um caminho
+  inventado) responde HTTP 404 e devolve o HTML da propria landing. [Conferido]
+  Causa: o 404.html publicado e uma copia do index.html.
+- Repositorio publico jeanavila997-ux/ebooksaude-site: um unico commit
+  (bd0e21a, "Build da landing a partir de tdah-descomplicado@3fc3d74"), de
+  11/12/2026, com 24 arquivos (.nojekyll, 404.html, index.html, favicon.svg e
+  assets/). Nao ha .pdf, audio, .env nem .map nesse commit. [Conferido pela API
+  publica do GitHub]
+- Codigo-fonte: repositorio privado jeanavila997-ux/tdah-descomplicado (main,
+  3fc3d74). Copia local em %USERPROFILE%\Projetos\tdah-descomplicado, 6 commits
+  atras da main. PDF e leitor.html ainda em public/.
+- Dominio proprio ainda nao configurado.
+- GitHub Pages publica a branch main, na pasta raiz.
+
+2.2 Pagina (lida no pacote publicado assets/index-BlTNvnQN.js)
+- Nome usado: "Sistema Atrito Zero". O nome do checkout nao e usado como nome
+  do produto na pagina. [Conferido]
+- Botao de compra leva a https://pay.cakto.com.br/9u9w6q4_940459 e repassa so
+  estes parametros: utm_source, utm_medium, utm_campaign, utm_content,
+  utm_term, src e sck. O fbclid nao e repassado. [Conferido]
+- A pagina dispara PageView ao abrir e InitiateCheckout ao clicar no botao de
+  compra. Nao dispara Purchase. Pixel: 1035453502180423. [Conferido]
+- Existem duas versoes da pagina: a padrao e outra ativada por ?v=1. [Conferido
+  que existem; a confirmar qual e a oficial]
+- Promessas encontradas: 3 modulos; planner; "6 audios de 5 minutos"; bonus
+  "Caderno de Micro-Vitorias"; "guia bonus"; "acesso imediato"; "acesso
+  vitalicio"; R$ 47,00; garantia de 7 dias com devolucao de 100%.
+  [Conferido; a pagina pode ter outras]
+- Frases de saude encontradas: "desenhado para o cerebro TDAH"; "descubra sua
+  cura neuro-compativel"; "O cerebro TDAH busca dopamina rapida"; "niveis
+  hormonais"; "quimica cerebral"; "dose natural de dopamina". [Conferido]
+- Avisos que ja existem: no rodape ("conteudo educativo... Nao e diagnostico,
+  tratamento ou prescricao medica, psicologica ou psiquiatrica"); no FAQ
+  ("nao diagnostico e nao substitui acompanhamento profissional"); no quiz
+  ("nao um diagnostico"). [Conferido]
+- Rodape: "Este site nao tem vinculo com o Instituto TDAH Descomplicado".
+  [Conferido]
+- Relatos: ha a frase "Relatos de leitores..., publicados com autorizacao".
+  [Conferido que o texto existe; a confirmar se as autorizacoes existem]
+- Nao foram encontrados no pacote publicado: politica de privacidade, termos,
+  canal de contato ou suporte, texto sobre cookies e qualquer endereco de
+  e-mail. A pagina manda pedir reembolso "por um e-mail", sem mostrar qual.
+  [Conferido por busca de texto]
+- Um audio e carregado de assets.mixkit.co. [Conferido]
+- A imagem de pre-visualizacao (og:image) aponta para "./favicon.svg", endereco
+  relativo. [Conferido no HTML]
+
+2.3 Checkout (pagina publica da Cakto)
+- Nome do produto: "PlayBook - TDAH Descomplicado". [Conferido]
+- Resumo do pedido: R$ 47,00 + "Taxa de servico" R$ 0,99 = total R$ 47,99. O
+  checkout descreve a taxa como "cobrada pela plataforma". [Conferido; a
+  confirmar se vale para todas as formas de pagamento]
+- Formas de pagamento: Pix, cartao, PicPay, Google Pay, dois cartoes, cartao
+  mais Pix e parcelamento. [Conferido]
+- O pixel 1035453502180423 esta instalado no checkout. [Conferido]
+- Dominio cadastrado para o pixel: pixels.darkgrey-penguin-368404.hostingersite.com
+  (verificado em 21/07/2026). [Conferido nos dados publicos do checkout]
+- Momento do Purchase para Pix: os dados publicos mostram o valor "gerado".
+  [Conferido o valor; a confirmar no painel o que ele significa]
+- Nao aparece token da API de Conversao nesses dados. [Conferido; coerente com
+  P1]
+- O texto do checkout nao menciona garantia nem reembolso. [Conferido no
+  HTML publicado]
+
+2.4 Dominio ebooksaude.shop
+- Registrado em 01/06/2026, com expiracao em 01/06/2027. O titular nao aparece
+  na consulta publica. [Conferido por RDAP; titular a confirmar]
+- DNS gerenciado na Hostinger (nameservers helios.dns-parking.com e
+  aster.dns-parking.com). [Conferido]
+- Hoje: a raiz aponta para 88.222.222.216 e 84.32.84.178; www aponta para
+  www.ebooksaude.shop.cdn.hstgr.net; nao ha registros MX nem TXT;
+  pixels.ebooksaude.shop nao existe. [Conferido]
+- https://ebooksaude.shop e https://www.ebooksaude.shop responderam HTTP 403
+  a esta revisao. [Conferido desta maquina; a confirmar o que o dono ve]
+
+Fontes consultadas nesta revisao
+- docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+- docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
+- api.github.com/repos/jeanavila997-ux/ebooksaude-site
+- ajuda.cakto.com.br/pt-br/articles/56-como-configurar-o-pixel-do-facebook-na-cakto
+  (atualizado em 10/12/2026)
+- transparency.meta.com/policies/ad-standards/ (Meta Advertising Standards)
+- developers.facebook.com/documentation/ads-commerce/conversions-api/parameters/fbp-and-fbc
+- facebook.com/business/help/112167992830700 (fase de aprendizado)
+- facebook.com/business/help/316478108955072 (edicoes significativas)
+- developers.cloudflare.com/pages/configuration/redirects/
+- cloudflare.com/terms (Self-Serve Subscription Agreement)
+- rdap.org/domain/ebooksaude.shop
+
+============================================================
+3. PROBLEMAS EM ABERTO
+============================================================
+P1. Purchase incompleto: na Cakto o pixel esta "So navegador", sem token da API
+    de Conversoes. Compras por Pix pagas depois nao chegam ao anuncio.
+P2. Nome diferente: a pagina vende "Sistema Atrito Zero", o checkout mostra
+    "PlayBook - TDAH Descomplicado". [Conferido]
+P3. A pagina promete 6 audios de 5 minutos. No codigo ha 6 roteiros em texto e
+    4 sons de fundo. Nao foi conferido o que a Cakto entrega.
+P4. O endereco /tdah abre a pagina, mas responde HTTP 404. Qualquer caminho
+    inexistente faz o mesmo. [Conferido] No plano original, nenhuma etapa
+    resolvia este problema.
+P5. Textos de saude ainda nao revisados. [Conferido: alem das duas frases
+    citadas no plano original, a pagina tem outras, entre elas "descubra sua
+    cura neuro-compativel"]
+P6. O PDF e o leitor continuam em public/ no repositorio privado: um build
+    publicado sem remover os dois entrega o ebook de graca. O repositorio
+    publico esta limpo hoje: um unico commit, sem PDF nem leitor. [Conferido]
+P7. O dominio do pixel na Cakto e um subdominio temporario da Hostinger.
+    [Conferido] O plano original registra que o endereco github.io nao serve,
+    por exigir CNAME em DNS proprio.
+P8. Os termos do GitHub Pages restringem uso comercial. A pagina pode ser
+    retirada do ar. [Conferido: a documentacao diz que o servico nao se destina
+    nem e permitido para paginas voltadas principalmente a facilitar
+    transacoes comerciais]
+
+Problemas encontrados nesta revisao
+P9.  Preco em destaque diferente do total: a pagina diz R$ 47,00 e, logo abaixo,
+     avisa que "no checkout a Cakto soma R$ 0,99 de taxa"; o checkout cobra
+     R$ 47,99. [Conferido na pagina publicada e no checkout]
+P10. O identificador do clique do anuncio (fbclid) nao e repassado da pagina
+     para o checkout. [Conferido no codigo; o tamanho do efeito na medicao e
+     a confirmar]
+P11. O Purchase para Pix pode estar disparando quando o Pix e gerado, antes
+     do pagamento. Se for assim, o numero de compras inclui pedidos nao
+     pagos. [a confirmar no painel da Cakto]
+P12. A pagina dispara InitiateCheckout ao clicar e, segundo a ajuda da Cakto,
+     o checkout dispara outro ao abrir. Um clique pode contar como dois.
+     [a confirmar no Gerenciador de Eventos]
+P13. A pagina nao mostra canal de contato ou suporte, politica de privacidade
+     nem termos de compra e reembolso. [Conferido]
+P14. Alem dos audios, a pagina promete planner, o bonus "Caderno de
+     Micro-Vitorias", "guia bonus", acesso imediato, acesso vitalicio com
+     atualizacoes e garantia de 7 dias com devolucao de 100%, e publica
+     relatos de leitores. Nada disso foi conferido contra a entrega.
+     [Conferido que a pagina promete]
+P15. As frases de saude sao um risco tambem para o anuncio: a Meta rejeita
+     anuncio que afirme ou sugira atributo pessoal do leitor, inclusive de
+     saude mental, e examina tambem a pagina de destino. [Conferido]
+P16. O checkout usa o nome "PlayBook - TDAH Descomplicado" e o rodape da
+     propria pagina diz: "Este site nao tem vinculo com o Instituto TDAH
+     Descomplicado". [Conferido que os dois textos existem; a confirmar de quem
+     e esse nome e se pode ser usado]
+P17. Ha duas versoes da pagina (padrao e ?v=1) e nenhuma foi definida como
+     oficial. [Conferido]
+P18. O dominio ebooksaude.shop aponta hoje para a Hostinger e responde 403. O
+     plano original trocaria os registros DNS sem registrar o que existe.
+     [Conferido]
+P19. Falta o plano do anuncio: evento de otimizacao, relacao entre verba e
+     aprendizado e criterio de parada com numeros.
+
+============================================================
+4. ETAPAS, EM ORDEM
+============================================================
+
+ETAPA 0 - Decisoes do dono (nenhuma outra etapa comeca antes)
+   0.1 Hospedagem definitiva da pagina que recebera anuncio.
+       Opcoes: (a) Cloudflare Pages; (b) hospedagem paga que o dono ja tenha
+       (a Hostinger ja gerencia o DNS do dominio; a confirmar se ha plano
+       ativo); (c) continuar no GitHub Pages.
+       Recomendacao desta revisao: (a) ou (b), por causa de P8. O endereco do
+       site, os registros DNS e o dominio do pixel dependem desta escolha.
+   0.2 Nome unico do produto.
+   0.3 Audios: gravar os 6 e entregar, ou tirar a promessa da pagina.
+   0.4 Endereco oficial do site: a raiz do dominio proprio. O endereco /tdah
+       sai de uso. Definir tambem qual das duas versoes da pagina e a oficial.
+   0.5 Quem aprova cada etapa.
+   Pronto quando: as cinco decisoes estao escritas na secao 8, com data.
+   Evidencia: secao 8.1 preenchida.
+   Responsavel: dono.
+
+ETAPA 1 - Proteger o ebook na fonte (resolve P6)
+   1.1 Na copia local do codigo-fonte, rodar git status. Se houver alteracao nao
+       salva, parar e consultar o dono. Depois: git checkout main; git pull
+   1.2 Tirar o PDF e o leitor.html de public/. Se o build copiar outra pasta de
+       arquivos estaticos, conferir essa pasta tambem.
+       [a confirmar: se o leitor.html e a forma de leitura dos compradores. Se
+       for, ele precisa ficar em area de acesso restrito, nunca no site
+       publico]
+   1.3 Procurar no codigo-fonte links ou enderecos que apontem para o PDF ou
+       para o leitor e remove-los.
+   1.4 Criar uma verificacao que roda depois do build e impede a publicacao se
+       encontrar em dist/: arquivo terminado em .pdf, .mp3, .wav, .m4a, .ogg,
+       .env ou .map; arquivo chamado leitor.html; ou qualquer uma das tres
+       frases dos capitulos escolhidas pelo dono na secao 8.5.
+       [a confirmar: nome do comando de build no package.json]
+   1.5 Registrar a mudanca no repositorio privado, com commit normal e sem
+       push forcado.
+   Pronto quando: o repositorio privado nao tem mais o PDF nem o leitor em
+   public/ e a verificacao do passo 1.4 reprova de proposito quando um PDF de
+   teste e colocado em public/.
+   Evidencia: saida da verificacao colada na secao 9.
+   Responsavel: assistente executa; dono autoriza o commit.
+
+ETAPA 2 - Entrega e promessa (resolve P2, P3, P9, P14 e P16)
+   2.1 Abrir a entrega do produto na Cakto (conteudo ou area de membros) e
+       listar os arquivos, com nome e tamanho.
+   2.2 Preencher a tabela "promessa x entrega" da secao 8.2. Ela ja comeca com o
+       que a pagina promete hoje: e-book com 3 modulos; planner; 6 audios de 5
+       minutos; bonus "Caderno de Micro-Vitorias"; "guia bonus"; acesso
+       imediato; garantia de 7 dias com devolucao de 100%; relatos de
+       leitores. Cada linha recebe "esta na entrega: sim ou nao" e o que a
+       pagina passara a dizer.
+   2.3 Audios (decisao 0.3): gravar e anexar os 6, ou tirar a promessa em todos
+       os lugares em que aparece (descricao da pagina, bonus, FAQ).
+       [a confirmar: limite de tamanho de arquivo na entrega da Cakto]
+   2.4 Nome unico (decisao 0.2): usar na pagina, no nome do produto na Cakto,
+       no arquivo entregue, no e-mail de acesso e nos anuncios.
+       Antes de fixar: o dono confirma se pode usar "TDAH Descomplicado", pois
+       o rodape da pagina diz nao ter vinculo com o "Instituto TDAH
+       Descomplicado" e hoje o checkout usa esse nome. [a confirmar]
+   2.5 Preco: a pagina diz R$ 47,00 e o checkout mostra total de R$ 47,99. O
+       dono escolhe: (a) absorver a taxa, se a Cakto permitir [a confirmar]; ou
+       (b) escrever na pagina o total cobrado. O valor mostrado na pagina tem
+       de ser igual ao total do checkout.
+   2.6 Garantia: conferir no produto da Cakto se a garantia de 7 dias esta
+       configurada [a confirmar] e escrever na pagina como pedir o reembolso.
+   2.7 Relatos: separar a autorizacao de cada relato publicado e guarda-la.
+       [a confirmar se existem]
+   Pronto quando: a tabela da secao 8.2 nao tem linha pendente e o nome, o
+   total cobrado e a garantia sao os mesmos na pagina e no checkout.
+   Evidencia: tabela preenchida e captura de tela do checkout na secao 9.
+   Responsavel: dono lista a entrega e decide; assistente altera os textos.
+
+ETAPA 3 - Revisao dos textos (resolve P5, P13 e P15)
+   3.1 Reescrever, para comecar, as frases de saude encontradas na pagina
+       (lista na secao 2.2). A lista completa sai de uma leitura da pagina
+       inteira, feita pelo assistente.
+   3.2 Regra para reescrever: falar de organizacao e produtividade. Se a frase
+       fala de cerebro, dopamina, hormonio, diagnostico ou cura, ela sai ou
+       vira descricao de como organizar tarefas. Nao prometer efeito clinico
+       nem resultado em prazo determinado.
+   3.3 Avisos: os do rodape, do FAQ e do quiz ja existem [Conferido]. Manter os
+       tres. O dono decide se um aviso curto aparece tambem perto das frases
+       reescritas.
+   3.4 O que falta na pagina [Conferido que nao aparecem no pacote publicado]:
+       canal de contato ou suporte; politica de privacidade; termos de compra
+       e reembolso; quem esta vendendo.
+       [a confirmar com quem entende de direito quais sao obrigatorios, qual
+       texto usar e como funciona o reembolso]
+       A pagina tem um campo de nome [a confirmar para que e usado]. Se o dado
+       for guardado ou enviado a alguem, o aviso de privacidade precisa dizer.
+   3.5 O texto dos anuncios segue a mesma regra. A Meta nao aceita anuncio que
+       afirme ou sugira atributo pessoal do leitor, inclusive saude fisica ou
+       mental [Conferido]. Logo, o anuncio nao deve dizer nem sugerir que
+       quem le tem TDAH. A revisao da Meta tambem olha a pagina de destino, e
+       o produto do anuncio tem de ser o da pagina.
+   3.6 Aplicar as alteracoes nas duas versoes da pagina, ou remover a versao
+       que nao for a oficial (decisao 0.4).
+   Pronto quando: a lista "frase antiga -> frase nova" da secao 8.6 esta
+   aprovada pelo dono, com data, e a busca das frases antigas no build final nao
+   encontra nada.
+   Evidencia: lista aprovada e resultado da busca na secao 9.
+   Responsavel: assistente propoe; dono aprova.
+
+ETAPA 4 - Build e publicacao unica (evita que P6 volte e prepara P4)
+   4.1 Rodar o build: npm ci; npm run build -- --base=./
+       Depois rodar a verificacao criada no passo 1.4. Se ela reprovar, o
+       build nao sai do computador.
+   4.2 Conferir no dist/:
+       (a) extensoes presentes: so html, js, css, svg e imagens;
+       (b) nenhum arquivo proibido do passo 1.4;
+       (c) as tres frases dos capitulos nao aparecem em nenhum arquivo;
+       (d) o nome novo aparece e o antigo nao aparece;
+       (e) o endereco do checkout e o mesmo da secao 2.2.
+   4.3 Arquivos que dependem da hospedagem (decisao 0.1):
+       - Cloudflare Pages: criar no build um arquivo _redirects com a linha
+         "/tdah / 301". Nao precisa de 404.html copiado da landing.
+         [Conferido: a Cloudflare Pages aceita redirecionamento 301 nesse
+         arquivo; a confirmar como ela mostra a pagina 404]
+       - Hospedagem propria: a confirmar o procedimento do plano.
+       - GitHub Pages: copiar dist/index.html para dist/404.html e criar
+         dist/.nojekyll. E o que esta publicado hoje [Conferido]. Nesse servico,
+         todo caminho inexistente abre a pagina com HTTP 404, que e a causa de
+         P4. [a confirmar: se o GitHub Pages oferece outra saida para o /tdah]
+         Por isso a recomendacao do passo 0.1 e nao usar o GitHub para a pagina
+         que recebe anuncio.
+   4.4 Publicar:
+       - Cloudflare Pages ou hospedagem propria: enviar a pasta dist/ inteira
+         conforme o procedimento da hospedagem.
+       - GitHub Pages: atualizar a copia local do repositorio publico; apagar
+         todo o conteudo rastreado, exceto o arquivo CNAME, se existir (criado
+         na Etapa 5); copiar o dist/ inteiro; conferir com git status que nao
+         sobrou arquivo de build antigo; fazer commit e push normais, sem
+         forcar.
+   4.5 Conferir depois de publicar, em janela anonima do navegador:
+       (a) a raiz abre com HTTP 200;
+       (b) o PDF e o leitor.html respondem 404 e nao entregam arquivo;
+       (c) o nome novo aparece;
+       (d) o botao leva ao checkout com os parametros do endereco;
+       (e) as frases antigas nao aparecem;
+       (f) a pagina abre no celular.
+       Repetir 4.2 e 4.5 a cada publicacao. Essa repeticao e o que impede P6.
+   4.6 Montar tudo e publicar uma vez. O GitHub Pages tem limite suave de 10
+       builds por hora. [Conferido]
+   Pronto quando: os itens de 4.5 passam na pagina publicada.
+   Evidencia: uma linha por publicacao na secao 9.1.
+   Responsavel: assistente executa; dono autoriza o envio.
+
+ETAPA 5 - Dominio proprio (resolve P7, P4 e P18)
+   5.1 O dono confirma que consegue abrir o registrador do dominio e o painel
+       DNS da Hostinger. [a confirmar: a consulta publica nao mostra o titular]
+       Anotar a expiracao em 01/06/2027 e criar lembrete para renovar com um
+       mes de antecedencia. Se o dominio expirar, os anuncios apontam para uma
+       pagina que nao abre.
+   5.2 Antes de mudar qualquer registro: copiar para a secao 9.2 a lista de
+       todos os registros DNS atuais. O dono anota o que o dominio mostra hoje
+       no navegador dele. [Conferido: o DNS aponta para a Hostinger e daqui o
+       dominio responde 403]
+   5.3 Configurar conforme a hospedagem (decisao 0.1). Primeiro cadastrar o
+       dominio no servico de hospedagem; so depois alterar o DNS.
+       (a) Cloudflare Pages: adicionar o dominio no projeto e seguir o que a
+           tela da Cloudflare mandar fazer no DNS. [a confirmar: se a Cloudflare
+           exige que o DNS do dominio passe a ser gerenciado por ela; se isso
+           acontecer, recriar na Cloudflare todos os registros listados no
+           passo 5.2]
+       (b) GitHub Pages: verificar o dominio no nivel da conta (Settings >
+           Pages > Add a domain); depois Repositorio > Settings > Pages >
+           Custom domain (o GitHub cria um arquivo CNAME no repositorio
+           publico, que deve ser mantido nas proximas publicacoes); depois o
+           DNS: registros A em @ para 185.199.108.153, 185.199.109.153,
+           185.199.110.153 e 185.199.111.153; CNAME www para
+           jeanavila997-ux.github.io; esperar a propagacao; so entao marcar
+           Enforce HTTPS. [Conferido na documentacao do GitHub]
+       (c) Hospedagem propria: a confirmar o procedimento.
+   5.4 Nao alterar registros que nao sejam os do site. Hoje nao ha registro MX
+       [Conferido]. Se algum surgir antes desta etapa, manter.
+   5.5 Dominio do pixel na Cakto: criar o registro CNAME "pixels" apontando
+       para pixels.cakto.com.br e cadastrar pixels.ebooksaude.shop na
+       configuracao do pixel do produto.
+       [a confirmar na Cakto: os valores exatos e o formato, com ou sem barra
+       no final. Hoje o dominio cadastrado termina com barra]
+   5.6 Testar:
+       (a) https://ebooksaude.shop abre com HTTPS e responde HTTP 200;
+       (b) www abre ou cai na raiz;
+       (c) /tdah cai na raiz e deixa de responder 404;
+       (d) se a pagina estava no GitHub Pages, testar se o endereco antigo
+           github.io cai no dominio novo e se mantem os parametros do endereco
+           (?utm_source=teste e ?fbclid=teste123). [a confirmar: os dois pontos;
+           se os parametros nao forem mantidos, os anuncios usam so o endereco
+           novo]
+   Pronto quando: os itens de 5.6 passam e o dominio do pixel na Cakto e o novo.
+   Evidencia: secoes 9.2 e 9.4 preenchidas.
+   Responsavel: dono altera o DNS e a Cakto; assistente testa e registra.
+
+ETAPA 6 - Medicao da compra (resolve P1, P10, P11 e P12)
+   6.1 Meta, Gerenciador de Eventos: pixel > Configuracoes > API de Conversoes >
+       Gerar token de acesso. [a confirmar: a Meta so mostra a opcao para quem
+       tem privilegio de desenvolvedor na empresa] O token e uma senha: nao vai
+       para este arquivo, nem para nenhum repositorio.
+   6.2 Cakto: Produtos > Configuracoes do produto > Pixel de conversao >
+       Facebook: no icone de engrenagem do pixel, informar o Token da API de
+       Conversao e o dominio (pixels.ebooksaude.shop). Depois clicar em Salvar
+       produto. Nao colar o token no campo do ID do pixel. [Conferido: ajuda da
+       Cakto] A ativacao inicial pode levar de 24 a 48 horas. [Conferido]
+   6.3 Momento do Purchase: nesta mesma tela, conferir para qual momento o
+       Purchase esta configurado para Pix. Recomendacao desta revisao: so no
+       pagamento aprovado. Se ficar em "Pix gerado", o numero de compras inclui
+       pedidos que podem nunca ser pagos. [a confirmar no painel: os dados
+       publicos do checkout mostram "gerado"]
+   6.4 Identificador do clique: abrir o endereco final com
+       ?fbclid=teste123&utm_source=teste, clicar no botao e olhar o endereco do
+       checkout.
+       - Se o fbclid aparecer no endereco do checkout, esta certo.
+       - Se nao aparecer, perguntar a Cakto se o checkout usa o fbclid recebido
+         no endereco [a confirmar]. Se usar, incluir "fbclid" na lista de
+         parametros repassados do codigo-fonte e publicar de novo (voltar a
+         Etapa 4).
+   6.5 Compra de teste, feita pelo dono a partir do endereco final, depois de
+       clicar num link com utm_source=teste_compra: no cartao e, se possivel,
+       no Pix pago depois. [Conferido: sem o token, o Purchase de um Pix pago
+       depois nao chega a Meta] [a confirmar: se a Cakto tem modo de teste ou se
+       a compra real precisa ser reembolsada]
+   6.6 Conferir no Gerenciador de Eventos e na Cakto:
+       (a) o Purchase chegou, com o valor da compra;
+       (b) a lista de pixels do produto na Cakto mostra "Navegador + servidor";
+       (c) o dominio do evento e o dominio final;
+       (d) anotar quantos InitiateCheckout um unico clique gerou. Se forem
+           dois (um da pagina e um do checkout), registrar que o numero de
+           InitiateCheckout nao e o numero de pessoas.
+   6.7 Conferir que a compra de teste recebeu o produto. Isso fecha a tabela da
+       Etapa 2. Anotar o numero do pedido e a data, e reembolsar ou cancelar se
+       possivel, para separar essa compra das medicoes dos anuncios.
+   Pronto quando: a compra de teste aparece como Purchase vindo de navegador e
+   servidor, com o dominio final, e o produto foi recebido.
+   Evidencia: secao 9.3 preenchida, com captura do Gerenciador de Eventos.
+   Responsavel: somente o dono (token e pagamento); assistente confere e
+   registra.
+
+ETAPA 7 - Teste final de ponta a ponta (antes de qualquer anuncio)
+   7.1 Fazer a compra inteira em um celular, Android e iPhone se houver: abrir
+       o endereco final, responder o quiz, clicar no botao, preencher o
+       checkout, receber o acesso e abrir os arquivos.
+   7.2 Conferir no celular: a pagina abre sem corte; nome, total e promessas
+       sao os mesmos da pagina vista no computador, do checkout e da entrega;
+       o botao funciona.
+   7.3 Conta de anuncios da Meta: forma de pagamento cadastrada, acesso do dono
+       ao Gerenciador de Negocios, pixel compartilhado com a conta de anuncios,
+       nenhuma restricao ativa. [a confirmar: pelo dono]
+   7.4 Trocar o endereco relativo da imagem de pre-visualizacao por um
+       endereco completo, se o dono quiser miniatura ao compartilhar o link.
+       [Conferido: hoje e relativo; a confirmar o efeito ao compartilhar]
+   7.5 Conferir que a secao 6 esta inteira, cada item com evidencia.
+   Pronto quando: o percurso completo funciona no celular e a secao 6 nao tem
+   item pendente.
+   Evidencia: secao 9.4.
+   Responsavel: dono faz a compra; assistente confere a lista.
+
+ETAPA 8 - Anuncios
+   8.1 Endereco do anuncio: sempre a raiz do dominio proprio. Nunca /tdah e
+       nunca o endereco github.io.
+   8.2 Parametros: preencher no nivel do anuncio os parametros de URL com os
+       valores escritos na secao 8.3 (utm_source, utm_medium, utm_campaign,
+       utm_content). O fbclid e acrescentado pela Meta no clique.
+   8.3 Texto e imagem do anuncio: seguem a regra do passo 3.5 e mostram o mesmo
+       nome e o mesmo preco da pagina.
+   8.4 Evento de otimizacao: o dono escolhe entre Purchase e InitiateCheckout,
+       sabendo disto: um conjunto de anuncios costuma sair da fase de
+       aprendizado depois de cerca de 50 resultados em uma semana, contando o
+       evento escolhido [Conferido: Central de Ajuda da Meta]. Com pouca verba e
+       produto de R$ 47, otimizar para Purchase pode deixar o conjunto em
+       "Aprendizado limitado". Se escolher InitiateCheckout, vale o aviso do
+       passo 6.6.
+   8.5 Verba (dono preenche na secao 8.4): orcamento diario, teto total e data
+       para reavaliar.
+   8.6 Criterio de parada, com numeros (dono preenche na secao 8.4). Formato:
+       pausar se gastar R$ ___ sem nenhuma venda paga na Cakto; pausar se o
+       custo por venda paga passar de R$ ___; pausar se a pagina ou o checkout
+       estiver fora do ar. Venda conta como paga na Cakto, nao pelo numero do
+       pixel.
+   8.7 Rotina diaria com o anuncio ligado:
+       (a) abrir a pagina e o checkout e ver se estao no ar;
+       (b) comparar as vendas pagas na Cakto com o Purchase da Meta e anotar a
+           diferenca;
+       (c) anotar gasto, cliques, InitiateCheckout, Purchase e custo por venda;
+       (d) nao editar o conjunto de anuncios todo dia: mudanca de publico,
+           criativo, evento de otimizacao ou lance reinicia o aprendizado
+           [Conferido: Central de Ajuda da Meta].
+   8.8 Se a pagina sair do ar, se a hospedagem mandar aviso ou se o pixel parar
+       de registrar: pausar os anuncios primeiro, corrigir depois.
+   Pronto quando: campanha no ar com endereco, parametros, verba e parada
+   registrados na secao 8.
+   Evidencia: secao 9.4.
+   Responsavel: dono.
+
+============================================================
+5. PLANO B DE HOSPEDAGEM (P8)
+============================================================
+O plano B e preparado antes do anuncio, nao depois do problema.
+
+5.1 Antes de ligar o anuncio: guardar uma copia da pasta dist/ aprovada fora
+    dos repositorios e deixar a segunda hospedagem pronta: conta criada pelo
+    dono, projeto criado e uma publicacao de teste feita no endereco
+    provisorio do servico. [a confirmar: custos e limites da segunda hospedagem]
+5.2 Situacoes que acionam o plano B: aviso ou retirada pelo GitHub; pagina
+    fora do ar por mais de ___ (dono define); decisao de sair da hospedagem
+    atual.
+5.3 Como trocar: publicar a pasta dist/ guardada na segunda hospedagem; apontar
+    o dominio; repetir os testes dos passos 4.5 e 5.6; conferir o dominio do
+    pixel na Cakto; so entao religar os anuncios. Enquanto a pagina estiver
+    fora, os anuncios ficam pausados.
+5.4 Regras de uso, lidas em 11/12/2026:
+    - GitHub Pages: nao se destina nem e permitido para paginas voltadas
+      principalmente a facilitar transacoes comerciais. [Conferido]
+    - Cloudflare: o acordo geral nao restringe uso comercial e proibe coletar
+      dados de cartao em site que recebe o servico gratuito. Nao e o caso
+      aqui, porque o pagamento e feito na Cakto. [Conferido no acordo geral; a
+      confirmar os termos especificos da plataforma de desenvolvedor]
+    - Hospedagem propria: a confirmar o contrato.
+5.5 O plano B nao cobre queda do checkout da Cakto nem vencimento do dominio.
+    Nesses casos: pausar os anuncios e avisar o dono.
+
+============================================================
+6. CRITERIOS PARA LIGAR ANUNCIO
+============================================================
+Marque so com a evidencia anotada na secao 9.4.
+[ ] Decisoes da Etapa 0 registradas (hospedagem, nome, audios, endereco oficial)
+[ ] Nome igual na pagina, no checkout e no arquivo entregue
+[ ] Total cobrado e garantia iguais na pagina e no checkout
+[ ] Tabela "promessa x entrega" sem linha pendente (inclui audios, bonus,
+    planner, acesso e relatos)
+[ ] Frases de saude reescritas e aprovadas; busca das frases antigas vazia no
+    build
+[ ] Contato ou suporte, privacidade e termos de compra na pagina, ou decisao
+    registrada depois da consulta de quem entende de direito (item 7.14)
+[ ] PDF e leitor respondem 404 no site; verificacao do build aprovada na
+    ultima publicacao
+[ ] Endereco final em dominio proprio, com HTTPS e HTTP 200; /tdah sem 404
+[ ] Token da API de Conversao na Cakto: "Navegador + servidor"
+[ ] Compra de teste concluida no endereco final, produto recebido e Purchase
+    visivel, com valor
+[ ] Momento do Purchase para Pix conferido no painel da Cakto
+[ ] Teste do fbclid feito e resultado registrado
+[ ] Percurso completo testado no celular
+[ ] Conta de anuncios liberada e com pagamento cadastrado
+[ ] Plano B preparado: segunda hospedagem com publicacao de teste
+[ ] Orcamento diario, teto total e criterio de parada com numeros
+[ ] Evento de otimizacao escolhido
+
+============================================================
+7. O QUE FALTA CONFIRMAR
+============================================================
+Cada item abaixo esta marcado com "a confirmar" no ponto do plano onde entra.
+7.1  Titular e acesso ao dominio ebooksaude.shop. O dono abre o registrador e
+     o painel DNS da Hostinger e ve se consegue editar. Quem: dono.
+7.2  O que o dominio mostra no navegador do dono (daqui responde 403) e se ha
+     site ou servico que dependa dele. Quem: dono.
+7.3  Se a Hostinger tem plano ativo que permita publicar arquivos. Quem: dono.
+7.4  Conteudo da entrega na Cakto: os arquivos que o comprador recebe e o
+     limite de tamanho de cada um. Quem: dono.
+7.5  Se o leitor.html e a forma de leitura dos compradores. Quem: dono.
+7.6  Configuracao do produto na Cakto: garantia de 7 dias; se a taxa de servico
+     pode ser absorvida e se vale para todas as formas de pagamento; em que
+     momento o Purchase dispara para Pix; valores exatos do dominio do pixel.
+     Quem: dono.
+7.7  Se a Cakto usa o fbclid recebido no endereco do checkout. Quem: dono
+     pergunta a Cakto; assistente faz o teste do passo 6.4.
+7.8  Quantos InitiateCheckout um clique gera. Quem: assistente, no passo 6.6.
+7.9  Se "TDAH Descomplicado" e nome ou marca de terceiro e se pode ser usado.
+     Quem: dono.
+7.10 Se existem as autorizacoes dos relatos publicados. Quem: dono.
+7.11 Estado da copia local do codigo: alteracoes nao salvas, PDF e leitor em
+     public/, nome do comando de build. Quem: assistente, na Etapa 1.
+7.12 Qual das duas versoes da pagina e a oficial. Quem: dono.
+7.13 Para que serve o campo de nome da pagina e se o dado e guardado. Quem:
+     assistente, na Etapa 3.
+7.14 Quais textos e canais a pagina e obrigada a ter, como funciona o reembolso
+     e se os precos individuais usados como referencia (R$ 67, R$ 47, R$ 27 e o
+     total R$ 335) podem ser usados. Quem: dono, com quem entende de direito.
+7.15 Estado da conta de anuncios da Meta: pagamento, acesso, restricoes e se o
+     dono ve a opcao de gerar o token. Quem: dono.
+7.16 Se a Cakto tem modo de compra de teste ou se a compra precisa ser
+     reembolsada. Quem: dono.
+7.17 Segunda hospedagem: custos; se a Cloudflare Pages exige que o DNS do
+     dominio seja gerenciado pela Cloudflare; como ela mostra a pagina 404;
+     termos especificos da plataforma de desenvolvedor da Cloudflare; contrato
+     da hospedagem propria. Quem: assistente pesquisa; dono decide.
+7.18 Registro exato que o GitHub pede para verificar o dominio no nivel da
+     conta; se o redirecionamento do endereco antigo para o novo preserva os
+     parametros do endereco. Quem: assistente, na Etapa 5.
+7.19 Se o audio carregado de assets.mixkit.co pode ser usado e se a pagina
+     depende dele. Quem: assistente.
+7.20 Numeros do anuncio: orcamento diario, teto total, custo maximo por venda.
+     Quem: dono.
+
+============================================================
+8. DECISOES E NUMEROS DO DONO
+============================================================
+8.1 Decisoes (Etapa 0)
+- Hospedagem definitiva (0.1): .........................  Data: .....  Decidiu: .........
+- Nome unico do produto (0.2): .........................  Data: .....  Decidiu: .........
+- Audios (0.3): gravar e entregar / tirar a promessa   Data: .....  Decidiu: .........
+- Endereco oficial (0.4): https://ebooksaude.shop/ ; versao oficial: padrao / ?v=1
+- Quem aprova cada etapa (0.5): .........................
+
+8.2 Tabela "promessa x entrega" (Etapa 2)
+Item prometido hoje na pagina         | Esta na entrega? | O que a pagina dira | Conferido por, em
+e-book com 3 modulos                  |                  |                     |
+planner                                |                  |                     |
+6 audios de 5 minutos                  |                  |                     |
+bonus "Caderno de Micro-Vitorias"      |                  |                     |
+"guia bonus"                           |                  |                     |
+acesso imediato                        |                  |                     |
+acesso vitalicio                       |                  |                     |
+garantia de 7 dias (devolucao de 100%)  |                  |                     |
+relatos de leitores                    |                  |                     |
+
+8.3 Parametros dos anuncios (Etapa 8)
+utm_source=..............  utm_medium=..............
+utm_campaign=..............  utm_content=..............
+
+8.4 Verba e parada (Etapa 8)
+Orcamento diario: R$ ........  Teto total: R$ ........  Reavaliar em: ........
+Pausar se gastar R$ ........ sem venda paga na Cakto.
+Pausar se o custo por venda paga passar de R$ ........
+Custo maximo aceitavel por venda (secao 1): R$ ........
+Evento de otimizacao: Purchase / InitiateCheckout
+
+8.5 Tres frases longas que so existem no ebook, para a verificacao do build
+1) .............................................................................
+2) .............................................................................
+3) .............................................................................
+
+8.6 Lista "frase antiga -> frase nova" (Etapa 3). Aprovada por ........ em ........
+1) antiga: .............................................
+   nova:  .............................................
+2) antiga: .............................................
+   nova:  .............................................
+(continuar em arquivo anexo, se necessario)
+
+============================================================
+9. REGISTRO DE EVIDENCIAS
+============================================================
+9.1 Publicacoes (passo 4.5)
+Data e hora | Endereco testado | Commit | Resultado dos testes (a) a (f)
+
+9.2 DNS antes da mudanca (passo 5.2)
+Tipo | Nome | Valor
+
+9.3 Medicao (Etapa 6)
+Compra de teste: pedido ........, data ........, meio de pagamento ........
+Purchase visto em ........ | Origem: navegador + servidor | Dominio: ........
+InitiateCheckout por clique: ........
+Teste do fbclid: ........
+Momento do Purchase para Pix: ........
+
+9.4 Criterios da secao 6 e Etapas 7 e 8
+Item | Data | O que foi visto | Quem conferiu
+
+============================================================
+10. O que mudou e por que
+============================================================
+Os numeros entre parenteses sao os das etapas e das secoes do plano original.
+
+PASSOS FORA DE ORDEM
+1. Proteger o ebook (Etapa 4) vinha depois de tres etapas que alteram a pagina
+   e exigem nova publicacao (Etapas 1, 2 e 3). Qualquer publicacao feita antes
+   do passo 4.1 poderia publicar o PDF. Agora a protecao e a Etapa 1, vem
+   antes de qualquer mudanca de texto, e a conferencia do build virou regra de
+   toda publicacao (passos 1.4, 4.2 e 4.5).
+2. A medicao da compra (Etapa 2) vinha antes do dominio proprio (Etapa 5), mas
+   o dominio cadastrado no pixel faz parte da medicao. Trocar o dominio depois
+   invalidaria o teste. Agora o dominio vem primeiro (Etapa 5) e o token e a
+   compra de teste vem depois (Etapa 6).
+3. A hospedagem (P8) era tratada num plano B reativo, disparado depois de a
+   pagina sair do ar. A documentacao do GitHub diz que Pages nao serve para
+   paginas voltadas a transacoes comerciais [Conferido]. Configurar dominio,
+   DNS e pixel sobre uma hospedagem que pode retirar a pagina e retrabalho, e o
+   risco e pagar anuncio para uma pagina fora do ar. A escolha virou decisao
+   inicial (passo 0.1) e o plano B passa a ser preparado antes do anuncio
+   (secao 5).
+4. O passo 5.2 original (verificar o dominio na conta do GitHub) parecia
+   repetir o 5.3. A documentacao do GitHub mostra que sao duas etapas
+   diferentes e que cadastrar o dominio no repositorio antes do DNS e a ordem
+   certa [Conferido]. A ordem foi mantida e o texto explica a diferenca.
+
+FALHAS E RISCOS NAO TRATADOS
+5. P4 (/tdah responde 404) nao era resolvido por nenhuma etapa. O passo 4.5
+   original (copiar index.html para 404.html) e exatamente o que produz o
+   404, e ja esta publicado [Conferido]. A Etapa 6 original apenas desviava do
+   endereco. Agora /tdah sai de uso e, na hospedagem definitiva, redireciona
+   para a raiz (passos 4.3 e 5.6).
+6. Preco. O plano original so comparava o nome. A pagina diz R$ 47,00 e avisa,
+   logo abaixo, que a Cakto soma R$ 0,99 de taxa; o checkout mostra total de
+   R$ 47,99 [Conferido]. Entrou como P9, no passo 2.5 e nos criterios da secao
+   6.
+7. Promessas nao cobertas. P3 so tratava os audios. A pagina promete tambem
+   planner, o bonus "Caderno de Micro-Vitorias", "guia bonus", acesso
+   imediato, acesso vitalicio, garantia de 7 dias com devolucao de 100% e
+   publica relatos [Conferido]. Entrou como P14 e virou tabela obrigatoria
+   (passo 2.2 e secao 8.2).
+8. Frases de saude. P5 citava duas frases. A pagina tem outras mais fortes,
+   como "descubra sua cura neuro-compativel" [Conferido]. O passo 3.3 original
+   pedia para incluir um aviso de que o material nao substitui avaliacao
+   profissional, mas esse aviso ja existe no rodape, no FAQ e no quiz
+   [Conferido]. A etapa agora lista as frases encontradas e diz quais avisos ja
+   existem.
+9. Regra de anuncio da Meta. A Meta rejeita anuncio que afirme ou sugira
+   atributo pessoal do leitor, inclusive de saude mental, e examina tambem a
+   pagina de destino [Conferido]. O plano original tratava o texto so como
+   risco de promessa, nao como motivo de rejeicao do anuncio. Entrou como P15,
+   nos passos 3.5 e 8.3.
+10. Medicao. Nenhum destes riscos estava no plano original:
+    (a) a pagina nao repassa o fbclid ao checkout [Conferido no codigo];
+    (b) a pagina e o checkout podem disparar InitiateCheckout cada um
+        [a confirmar];
+    (c) os dados publicos do checkout indicam Purchase para Pix no momento
+        "gerado", antes do pagamento [a confirmar].
+    Entraram como P10, P11 e P12, tratados nos passos 6.3 a 6.6.
+11. Nome que pode ser de terceiro. O rodape da pagina diz que o site nao tem
+    vinculo com o "Instituto TDAH Descomplicado", e o checkout usa o nome
+    "PlayBook - TDAH Descomplicado" [Conferido]. O plano original via nisso so
+    uma diferenca de nome. Agora o dono confirma se pode usar esse nome antes de
+    fixa-lo (passo 2.4), registrado como P16.
+12. Dominio. O plano original trocaria os registros DNS sem saber o que ha
+    hoje. O DNS aponta para a Hostinger e o dominio responde 403 [Conferido].
+    Tambem nao ha registro MX, que o aviso "nao mexer nos MX" protegia
+    [Conferido]. Entraram o registro do estado atual antes da mudanca (passo
+    5.2) e a conferencia de acesso ao dominio (passo 5.1). Registrado como P18.
+13. Publicacao. O passo 4.6 original nao dizia como substituir o conteudo do
+    repositorio publico. Sem apagar o build anterior, arquivos velhos ficam
+    publicados. Apagando tudo sem cuidado, some o arquivo CNAME que o GitHub
+    cria no repositorio ao cadastrar o dominio [Conferido], e o dominio proprio
+    para de funcionar. O passo 4.4 agora descreve a substituicao e a manutencao
+    do CNAME.
+14. Copia local atrasada. O passo 4.2 original fazia o pull sem conferir
+    antes se ha trabalho nao salvo na copia local, que esta 6 commits atras.
+    O passo 1.1 agora manda rodar git status e parar se houver alteracao
+    pendente.
+15. Segredo. O token da API de Conversao e uma senha. O plano original nao
+    dizia onde guarda-lo. O passo 6.1 agora determina que so o dono manipula o
+    token e que ele nao vai para arquivo nem repositorio.
+16. Plano do anuncio. A Etapa 6 original nao definia evento de otimizacao nem
+    ligava verba a aprendizado. Um conjunto de anuncios costuma sair do
+    aprendizado depois de cerca de 50 resultados em uma semana [Conferido].
+    Com produto de R$ 47 e pouca verba, otimizar para Purchase tende a deixar
+    o conjunto em aprendizado limitado. Entrou como P19, nos passos 8.4 a 8.6,
+    com numeros a preencher pelo dono.
+17. Duas versoes da pagina. O codigo publicado tem a pagina padrao e outra
+    ativada por ?v=1 [Conferido]. O plano original falava de "a pagina" como
+    se fosse uma so. Entrou como P17, na decisao 0.4 e no passo 3.6.
+
+CRITERIOS DE PRONTO VAGOS
+18. "Cada item prometido na pagina existe na entrega" (Etapa 1) nao dizia
+    quais itens nem quem confere. Virou a tabela da secao 8.2, com lista
+    inicial e campo "conferido por, em".
+19. "O dono aprova o texto final" (Etapa 3) nao dizia o que e aprovado. Virou
+    a lista "frase antiga -> frase nova", aprovada com data, mais a busca das
+    frases antigas no build.
+20. "A Cakto mostra Navegador + servidor e o Purchase aparece" (Etapa 2) nao
+    dizia quanto esperar, por qual pagamento nem em qual dominio. A ajuda da
+    Cakto fala em 24 a 48 horas de ativacao e em Purchase de Pix pago depois so
+    por API, com token [Conferido]. Virou compra de teste no endereco final,
+    com valor e dominio conferidos (passos 6.5 a 6.6).
+21. "Conferir que dist/ nao tem ... texto dos capitulos" (passo 4.4) nao dizia
+    conferir como. Virou verificacao automatica com lista de extensoes e tres
+    frases escolhidas pelo dono (passo 1.4).
+22. As Etapas 4, 5 e 6 originais nao tinham "Pronto quando" nem "Responsavel".
+    Agora toda etapa tem "Pronto quando", "Evidencia" e "Responsavel".
+23. A lista de criterios original nao exigia dominio proprio nem endereco
+    final do anuncio, embora a ordem das etapas pedisse o dominio antes do
+    anuncio. Tambem nao pedia teste no celular nem prova. A lista nova (secao
+    6) fecha essas lacunas e so aceita item com evidencia anotada (secao 9.4).
+24. "Orcamento e criterio de parada definidos" nao e criterio sem numeros.
+    Virou formulario com valores a preencher pelo dono (secao 8.4), e a parada
+    passou a usar a venda paga na Cakto, nao o numero do pixel.
+
+O QUE FALTAVA
+25. Decisoes antes da execucao. Nome, audios, hospedagem e endereco oficial
+    eram decididos no meio das etapas. Viraram a Etapa 0, que trava as demais.
+26. O estado do dominio. O dominio ebooksaude.shop aparecia pela primeira vez
+    na Etapa 5 original, sem dados. O estado atual (secao 2.4) agora traz
+    registro, vencimento, DNS e a resposta 403 [Conferido].
+27. Itens de compra ausentes da pagina: canal de contato ou suporte,
+    politica de privacidade e termos de compra e reembolso [Conferido que nao
+    aparecem no pacote publicado]. Entraram como P13 e no passo 3.4. O que e
+    obrigatorio ficou marcado "a confirmar", porque depende de consulta
+    juridica.
+28. Rotina depois de ligar o anuncio: conferir se a pagina e o checkout estao
+    no ar, comparar vendas da Cakto com o Purchase da Meta e saber quando
+    pausar. Entrou nos passos 8.7 e 8.8 e na secao 5.
+29. Lugar para registrar. O plano original nao tinha onde anotar decisoes,
+    numeros e provas. Entraram as secoes 8 e 9.
+30. Lista unica do que nao foi possivel conferir. Entrou a secao 7, com como
+    confirmar e quem confirma cada item.
+
+CONFERIDO E MANTIDO
+- Os passos da Meta (gerar token) e da Cakto (pixel, token e dominio) batem
+  com a ajuda da Cakto de 10/12/2026 [Conferido]. So foram detalhados: o token
+  vai no icone de engrenagem, e preciso Salvar produto e a ativacao leva de
+  24 a 48 horas.
+- Os registros DNS para o GitHub Pages (quatro enderecos A e CNAME de www
+  para jeanavila997-ux.github.io) batem com a documentacao do GitHub
+  [Conferido].
+- O repositorio publico esta limpo: um unico commit, sem PDF nem leitor
+  [Conferido].
+- P2, P4, P7 e a chegada do utm_source ao checkout [Conferido].
+- O comando de build e a ordem de listar a entrega antes de alterar os textos
+  do site.

@@ -1,0 +1,108 @@
+PLANO COMPLETO - LANDING "SISTEMA ATRITO ZERO" (ebooksaude)
+Data: 11/12/2026
+
+============================================================
+1. OBJETIVO
+============================================================
+Vender o ebook de R$ 47 por uma landing page no ar, com checkout na Cakto,
+compra medida no Meta Pixel e promessa da pagina igual ao que o cliente recebe.
+Nenhum anuncio pago antes de cumprir os criterios da secao 6.
+
+============================================================
+2. ESTADO ATUAL (conferido em 11/12/2026)
+============================================================
+- Site no ar: https://jeanavila997-ux.github.io/ebooksaude-site/
+- Repositorio publico, so com o build: jeanavila997-ux/ebooksaude-site (commit bd0e21a)
+- Codigo-fonte: repositorio privado jeanavila997-ux/tdah-descomplicado (main, commit 3fc3d74)
+- Copia local do codigo: %USERPROFILE%\Projetos\tdah-descomplicado (6 commits atras da main)
+- GitHub Pages: branch main, pasta raiz. Dominio proprio ainda nao configurado.
+- PDF do ebook e leitor.html respondem 404 no site publicado.
+- Botao de compra leva a Cakto: https://pay.cakto.com.br/9u9w6q4_940459
+  O parametro utm_source chega ao checkout.
+- A pagina dispara PageView e InitiateCheckout. Meta Pixel: 1035453502180423
+
+============================================================
+3. PROBLEMAS EM ABERTO
+============================================================
+P1. Purchase incompleto: na Cakto o pixel esta "So navegador", sem token da API
+    de Conversoes. Compras por Pix pagas depois nao chegam ao anuncio.
+P2. Nome diferente: a pagina vende "Sistema Atrito Zero", o checkout mostra
+    "PlayBook - TDAH Descomplicado".
+P3. A pagina promete 6 audios de 5 minutos. No codigo ha 6 roteiros em texto e
+    4 sons de fundo. Nao foi conferido o que a Cakto entrega.
+P4. O endereco /tdah abre a pagina, mas responde com codigo HTTP 404.
+P5. Textos de saude ("desenhado para o cerebro TDAH", "neuro-compativel")
+    ainda nao revisados.
+P6. O PDF e o leitor continuam em public/ no repositorio privado: um build
+    publicado sem remover os dois entrega o ebook de graca.
+P7. O dominio do pixel na Cakto e um subdominio temporario da Hostinger.
+    O endereco github.io nao serve, pois exige CNAME em DNS proprio.
+P8. Os termos do GitHub Pages restringem uso comercial. A pagina pode ser
+    retirada do ar.
+
+============================================================
+4. ETAPAS, EM ORDEM
+============================================================
+ETAPA 1 - Entrega e promessa (resolve P2 e P3)
+  1.1 Abrir a area de membros ou entrega do produto na Cakto e listar os arquivos.
+  1.2 Decidir um nome unico e usar na pagina, no checkout e no arquivo entregue.
+  1.3 Audios: anexar as 6 gravacoes na Cakto ou tirar a promessa da pagina.
+  Pronto quando: cada item prometido na pagina existe na entrega.
+  Responsavel: dono do produto decide; assistente altera o texto da pagina.
+
+ETAPA 2 - Medicao da compra (resolve P1)
+  2.1 Meta, Gerenciador de Eventos: pixel > Configuracoes > API de Conversoes >
+      Gerar token de acesso.
+  2.2 Cakto: produto > Configurar Pixel > Ativar > colar o token > Salvar.
+  2.3 Fazer uma compra de teste e conferir o Purchase no Gerenciador de Eventos.
+  Pronto quando: a Cakto mostra "Navegador + servidor" e o Purchase aparece.
+  Responsavel: somente o dono (token e pagamento).
+
+ETAPA 3 - Revisao dos textos (resolve P5)
+  3.1 Listar toda frase que sugira diagnostico, tratamento ou resultado de saude.
+  3.2 Reescrever como organizacao e produtividade, sem prometer efeito clinico.
+  3.3 Incluir aviso de que o material nao substitui avaliacao profissional.
+  Pronto quando: o dono aprova o texto final.
+
+ETAPA 4 - Protecao do ebook e atualizacao do site (resolve P6)
+  4.1 No repositorio privado, tirar o PDF e o leitor.html de public/.
+  4.2 git checkout main; git pull
+  4.3 npm ci; npm run build -- --base=./
+  4.4 Conferir que dist/ nao tem .pdf, leitor.html, .env nem texto dos capitulos.
+  4.5 Copiar dist/index.html para dist/404.html e criar dist/.nojekyll
+  4.6 Enviar dist/ para o ebooksaude-site, sem usar push forcado.
+  4.7 Conferir pagina, botao, utm e que o PDF segue em 404.
+
+ETAPA 5 - Dominio proprio (resolve P7)
+  5.1 Confirmar que ebooksaude.shop ainda pertence ao dono.
+  5.2 Verificar o dominio na conta do GitHub (Settings > Pages > Add a domain).
+  5.3 Repositorio > Settings > Pages > Custom domain: ebooksaude.shop
+  5.4 DNS: registros A em @ para 185.199.108.153, 185.199.109.153,
+      185.199.110.153 e 185.199.111.153; CNAME www para jeanavila997-ux.github.io
+  5.5 DNS: CNAME pixels para pixels.cakto.com.br e cadastrar
+      pixels.ebooksaude.shop na Cakto.
+  5.6 Nao mexer nos registros MX. Esperar propagar e marcar Enforce HTTPS.
+
+ETAPA 6 - Anuncios
+  6.1 Usar sempre o endereco principal do site, nunca /tdah.
+  6.2 Padronizar utm_source, utm_medium, utm_campaign e utm_content.
+  6.3 Dono define orcamento diario, teto total e criterio de parada.
+  6.4 Comecar com orcamento pequeno e acompanhar: cliques, InitiateCheckout,
+      Purchase e custo por compra.
+
+============================================================
+5. PLANO B DE HOSPEDAGEM (P8)
+============================================================
+Se o GitHub retirar a pagina: publicar o mesmo dist/ (sem PDF e sem leitor) no
+Cloudflare Pages e apontar o dominio para la. Pausar os anuncios enquanto isso.
+
+============================================================
+6. CRITERIOS PARA LIGAR ANUNCIO
+============================================================
+[ ] Nome igual na pagina, no checkout e no arquivo entregue
+[ ] Tudo o que a pagina promete esta na entrega
+[ ] Compra de teste concluida e arquivo recebido
+[ ] Pixel "Navegador + servidor" e Purchase visivel
+[ ] Textos de saude revisados e aprovados
+[ ] PDF e leitor respondendo 404 no site
+[ ] Orcamento e criterio de parada definidos
