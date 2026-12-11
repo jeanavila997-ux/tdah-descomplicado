@@ -32,7 +32,6 @@ import { ValueCalculator } from "./components/ValueCalculator";
 import { DopamineChecklist } from "./components/DopamineChecklist";
 import { WinsChecklist } from "./components/WinsChecklist";
 import { AutoFocusTimer } from "./components/AutoFocusTimer";
-import { CheckoutModal } from "./components/CheckoutModal";
 import { buildCheckoutUrl } from "./checkout";
 import { benefitItems, kitModules, testimonials, faqItems } from "./data";
 
@@ -74,7 +73,6 @@ export default function App() {
   const [scrollProgress, setScrollProgress] = useState<number>(0);
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
   const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
-  const [isCheckoutOpen, setIsCheckoutOpen] = useState<boolean>(false);
 
   // Track scroll for the focus progress bar
   useEffect(() => {
@@ -261,10 +259,7 @@ export default function App() {
         
         {/* Safe navigation anchor focusing purely on buying to bypass decision paralysis */}
         <button
-          onClick={() => {
-            window.fbq?.("track", "InitiateCheckout");
-            setIsCheckoutOpen(true);
-          }}
+          onClick={handleOpenCheckout}
           className="text-xs font-mono font-bold tracking-wider uppercase text-brand-primary hover:text-brand-primary/80 transition-all border-b border-brand-primary/30 hover:border-brand-primary"
         >
           Ir Direto para o Kit ⚡
@@ -885,12 +880,6 @@ export default function App() {
           </p>
         </div>
       </footer>
-
-      {/* 17. SECURE CHECKOUT SIMULATION OVERLAY */}
-      <CheckoutModal 
-        isOpen={isCheckoutOpen} 
-        onClose={() => setIsCheckoutOpen(false)} 
-      />
 
     </div>
   );
