@@ -1,12 +1,10 @@
 import os
-import shutil
 import markdown
 from playwright.sync_api import sync_playwright
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INPUT = os.path.join(BASE_DIR, "content", "sistema-atrito-zero.md")
 OUTPUT = os.path.join(BASE_DIR, "content", "sistema-atrito-zero.pdf")
-PUBLIC = os.path.join(BASE_DIR, "public", "sistema-atrito-zero.pdf")
 
 
 def build_html(md_content: str) -> str:
@@ -246,12 +244,8 @@ def export_pdf():
         )
         browser.close()
 
-    # O PDF é entregue localmente: public/ servido pelo vite no build/dev.
-    shutil.copyfile(OUTPUT, PUBLIC)
-
     size_kb = os.path.getsize(OUTPUT) / 1024
     print(f"PDF gerado: {OUTPUT} ({size_kb:.1f} KB)")
-    print(f"Publicado para o site: {PUBLIC}")
 
 
 if __name__ == "__main__":

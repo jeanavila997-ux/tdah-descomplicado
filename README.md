@@ -57,10 +57,10 @@ Os dois usam o mesmo checkout (`src/checkout.ts`). Como o conteúdo está duplic
 python scripts/compile_ebook.py         # junta content/NN_*.md em content/sistema-atrito-zero.md
 pip install markdown playwright
 playwright install chromium
-python scripts/export_ebook_pdf.py      # gera o PDF e copia para public/
+python scripts/export_ebook_pdf.py      # gera o PDF em content/
 ```
 
-**Atenção:** `public/sistema-atrito-zero.pdf` fica acessível por URL direta, sem login. A entrega do ebook somente a compradores ainda não foi implementada; ver `plano-melhorias/plano-completo.md`.
+**Atenção:** o PDF e o `leitor.html` ficam em `content/` e nunca podem ir para `public/`, que é publicado sem login. A entrega ao comprador é feita fora do site; o build falha se esses arquivos aparecerem em `dist/` (`scripts/check-dist.mjs`).
 
 ## Deploy
 
