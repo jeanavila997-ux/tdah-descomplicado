@@ -194,7 +194,7 @@ export default function App() {
                 <Headphones className="h-4 w-4 text-brand-primary" />
               </div>
               <div className="flex-1">
-                <span className="text-[10px] font-mono font-bold text-brand-primary uppercase tracking-wider block">ÁUDIO DE FOCO</span>
+                <span className="text-[10px] font-mono font-bold text-brand-primary uppercase tracking-wider block">SOM DE FOCO</span>
                 <span className="text-xs font-bold block truncate">{AUDIO_TRACKS.find(t => t.id === activeTrackId)?.name}</span>
               </div>
               <button 
@@ -407,7 +407,7 @@ export default function App() {
           </h2>
           <p className="text-sm md:text-base text-brand-text/70 max-w-2xl mx-auto font-light leading-relaxed">
             <FocusReading
-              text="Agendas tradicionais foram feitas por pessoas neurotípicas para pessoas neurotípicas. Tentar seguir um planejamento mecânico rígido gera ansiedade e culpa instantânea em mentes aceleradas, levando à procrastinação protetora. Nosso sistema joga A FAVOR da sua química cerebral, não contra ela."
+              text="Agendas tradicionais foram feitas por pessoas neurotípicas para pessoas neurotípicas. Tentar seguir um planejamento mecânico rígido gera ansiedade e culpa instantânea em mentes aceleradas, levando à procrastinação protetora. Nosso sistema joga A FAVOR do seu jeito de funcionar, não contra ele."
               isBionic={isBionic}
             />
           </p>
@@ -419,7 +419,7 @@ export default function App() {
         <div className="text-center mb-10 space-y-2">
           <span className="text-xs font-mono font-bold text-brand-primary uppercase tracking-widest">AUTOAVALIAÇÃO COGNITIVA</span>
           <h2 className="font-display text-3xl md:text-4xl font-extrabold text-brand-text">
-            Teste de Sobrecarga Dopaminérgica 🧠
+            Teste de Sobrecarga 🧠
           </h2>
           <p className="text-sm md:text-base text-brand-text/60 max-w-xl mx-auto">
             Identifique onde seu cérebro mais perde energia de foco hoje. Responda em 30 segundos.

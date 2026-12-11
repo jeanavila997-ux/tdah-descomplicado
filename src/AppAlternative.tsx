@@ -114,7 +114,7 @@ export default function AppAlternative() {
       id: 4,
       title: "Ciclo de Esgotamento",
       desc: "Trabalhar 14 horas seguidas no embalo e depois passar 3 dias sem energia.",
-      hack: "Regulação Dopaminérgica Ativa: Tire micro-pausas programadas de 5 minutos ANTES que a exaustão chegue.",
+      hack: "Pausas Planejadas: Tire micro-pausas programadas de 5 minutos ANTES que a exaustão chegue.",
       color: "border-emerald-500/30 text-emerald-300 bg-emerald-950/20"
     }
   ];
@@ -248,8 +248,8 @@ export default function AppAlternative() {
           title="Ruído de Foco"
         >
           {isAudioPlaying ? <Volume2 className="h-3.5 w-3.5 animate-bounce" /> : <VolumeX className="h-3.5 w-3.5" />}
-          <span className="hidden sm:inline">{isAudioPlaying ? "Áudio Ativo" : "Som Foco"}</span>
-          <span className="sm:hidden">Áudio</span>
+          <span className="hidden sm:inline">{isAudioPlaying ? "Som Ativo" : "Som Foco"}</span>
+          <span className="sm:hidden">Som</span>
         </button>
       </div>
 
@@ -381,7 +381,7 @@ export default function AppAlternative() {
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-5 w-5 text-indigo-400 shrink-0" />
-                <span className="text-sm font-medium text-slate-300">Guias de Áudio Rápidos Inclusos</span>
+                <span className="text-sm font-medium text-slate-300">Roteiros Rápidos Inclusos</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="h-5 w-5 text-indigo-400 shrink-0" />
@@ -490,7 +490,7 @@ export default function AppAlternative() {
             A culpa não é da sua força de vontade. É do método tradicional.
           </h2>
           <p className="text-sm md:text-base text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
-            {renderBionicText("Agendas rígidas foram feitas por pessoas neurotípicas para pessoas neurotípicas. Exigir que uma mente acelerada funcione de forma linear e previsível gera ansiedade instantânea, levando a um ciclo constante de procrastinação e culpa. O segredo é atuar a favor da química do seu cérebro, não contra ela.")}
+            {renderBionicText("Agendas rígidas foram feitas por pessoas neurotípicas para pessoas neurotípicas. Exigir que uma mente acelerada funcione de forma linear e previsível gera ansiedade instantânea, levando a um ciclo constante de procrastinação e culpa. O segredo é atuar a favor do seu jeito de funcionar, não contra ele.")}
           </p>
         </div>
       </section>
@@ -754,7 +754,7 @@ export default function AppAlternative() {
         <div className="text-center mb-12 space-y-2">
           <span className="text-xs font-mono font-bold text-yellow-400 uppercase tracking-widest block">AUTOAVALIAÇÃO COGNITIVA</span>
           <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Teste de Sobrecarga Dopaminérgica 🧠
+            Teste de Sobrecarga 🧠
           </h2>
           <p className="text-sm md:text-slate-400 max-w-xl mx-auto text-slate-400">
             Saiba em qual perfil seu cérebro se enquadra sob pressão. Responda em 30 segundos.
@@ -870,7 +870,7 @@ export default function AppAlternative() {
                   Perfil de Adaptação Recomendado
                 </span>
                 <h4 className="font-bold text-base text-white mb-2">
-                  {overloadPercent >= 80 ? "Perfil Tempestade Dopaminérgica 🌪️" : overloadPercent >= 55 ? "Perfil Paralisia por Sobrecarga ⏳" : "Perfil Organizador Intuitivo 🧘‍♂️"}
+                  {overloadPercent >= 80 ? "Perfil Tempestade de Ideias 🌪️" : overloadPercent >= 55 ? "Perfil Paralisia por Sobrecarga ⏳" : "Perfil Organizador Intuitivo 🧘‍♂️"}
                 </h4>
                 <p className="text-xs text-slate-400 leading-relaxed mb-4">
                   {overloadPercent >= 80 
@@ -1081,7 +1081,7 @@ export default function AppAlternative() {
             { label: "Módulo 1: Hack do Hiperfoco Consciente + template" },
             { label: "Módulo 2: Segundo Cérebro de Atrito Zero + planner" },
             { label: "Módulo 3: Planejamento Não Linear" },
-            { label: "BÔNUS: Guia de Roteiros de Resgate de Foco (6 roteiros de 5 min)" },
+            { label: "BÔNUS: Guia de Resgate de Foco (6 roteiros de 5 min)" },
             { label: "Caderno de Produtividade 3 Prioridades" }
           ].map((item, i) => (
             <div

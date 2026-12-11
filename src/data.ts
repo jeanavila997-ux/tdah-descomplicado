@@ -92,7 +92,7 @@ export const benefitItems: BenefitItem[] = [
     id: 4,
     emoji: "⚖️",
     title: "Recompensas Rápidas",
-    description: "Estruture suas tarefas com ganchos de recompensa imediata, mantendo seu cérebro motivado mesmo nas atividades chatas.",
+    description: "Estruture suas tarefas com ganchos de recompensa imediata, para manter o ritmo mesmo nas atividades chatas.",
     focusPoint: "Aumenta a energia diária."
   }
 ];
@@ -125,7 +125,7 @@ export const checklistItems: ChecklistItem[] = [
   {
     id: 5,
     struggle: "Trabalhar até a exaustão num dia e passar os 3 dias seguintes sem energia",
-    solution: "Regulação de Ritmo Dopaminérgico ensina você a descansar ativamente ANTES de entrar em colapso.",
+    solution: "A Regulação de Ritmo ensina você a descansar ativamente ANTES de entrar em colapso.",
     tag: "Energia"
   }
 ];
@@ -197,13 +197,13 @@ export const kitModules: KitModule[] = [
   },
   {
     id: 4,
-    title: "Bônus Exclusivo: O Guia de Roteiros de Resgate de Foco",
+    title: "Bônus Exclusivo: O Guia de Resgate de Foco",
     subtitle: "Roteiros guiados de 5 minutos para reverter crises de procrastinação",
     duration: "6 roteiros de 5 minutos",
     points: [
       "Roteiro de resgate de emergência quando você travar",
       "Roteiro guiado de desaceleração mental pós-trabalho",
-      "Pausa guiada de respiração para recomeçar a tarefa"
+      "Roteiro de pausa e respiração para recomeçar a tarefa"
     ],
     cognitiveBenefit: "Roteiros curtos para retomar a tarefa quando travar."
   }
