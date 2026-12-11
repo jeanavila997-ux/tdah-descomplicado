@@ -43,7 +43,7 @@ export const WinsChecklist: React.FC<WinsChecklistProps> = ({ isBionic, onCtaCli
           Checklist de Pequenas Vitórias 🏆
         </h3>
         <p className="text-xs md:text-sm text-brand-text/60 mt-1">
-          O cérebro TDAH prospera com progresso visual. Marque as ações simples que você já realiza ou tentará hoje para liberar uma dose natural de dopamina!
+          O progresso visual ajuda a manter o ritmo. Marque as ações simples que você já realiza ou tentará hoje!
         </p>
       </div>
 
@@ -106,7 +106,7 @@ export const WinsChecklist: React.FC<WinsChecklistProps> = ({ isBionic, onCtaCli
           <div className="p-4 bg-brand-highlight border border-brand-accent/20 rounded-xl flex gap-3 animate-fade-in">
             <Sparkles className="h-5 w-5 text-brand-accent shrink-0 mt-0.5" />
             <div>
-              <p className="text-xs font-mono text-brand-accent font-bold uppercase mb-0.5">Dopamina Liberada! 🎉</p>
+              <p className="text-xs font-mono text-brand-accent font-bold uppercase mb-0.5">Bom começo! 🎉</p>
               <p className="text-xs text-brand-text/90 leading-relaxed">
                 Você já possui hábitos produtivos ativos! O e-book <strong>Sistema Atrito Zero</strong> não vai forçar você a mudar sua personalidade, mas sim a impulsionar essa energia inicial para estruturar o resto da sua rotina de forma leve.
               </p>
@@ -114,7 +114,7 @@ export const WinsChecklist: React.FC<WinsChecklistProps> = ({ isBionic, onCtaCli
           </div>
         ) : (
           <p className="text-[11px] text-brand-text/50 text-center leading-normal">
-            Marque uma ou mais ações acima para ver o seu potencial dopaminérgico em ação!
+            Marque uma ou mais ações acima para ver o seu progresso em ação!
           </p>
         )}
 

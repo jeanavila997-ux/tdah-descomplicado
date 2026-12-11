@@ -244,8 +244,11 @@ def export_pdf():
         )
         browser.close()
 
+    # O PDF é pago: fica só em content/ e NUNCA é copiado para public/
+    # (tudo em public/ vai para o build e fica acessível por URL direta).
     size_kb = os.path.getsize(OUTPUT) / 1024
     print(f"PDF gerado: {OUTPUT} ({size_kb:.1f} KB)")
+    print("Não copiado para public/ (conteúdo pago).")
 
 
 if __name__ == "__main__":

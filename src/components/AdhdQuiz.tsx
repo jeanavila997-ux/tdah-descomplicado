@@ -59,9 +59,9 @@ export const AdhdQuiz: React.FC<AdhdQuizProps> = ({ isBionic, onCtaClick }) => {
   let profileAdvice = "";
 
   if (overloadPercentage >= 80) {
-    profileName = "Perfil Tempestade Dopaminérgica 🌪️";
+    profileName = "Perfil Tempestade de Ideias 🌪️";
     profileDesc = "Seu cérebro está em constante busca por estímulos intensos. Você vive ciclos extremos de hiperfoco avassalador seguidos por paralisia completa e cansaço profundo.";
-    profileAdvice = "Você se beneficiará muito das 'Gavetas de Energia' do Módulo 3, que estruturam as atividades de acordo com seus níveis hormonais diários, sem rigidez.";
+    profileAdvice = "Você se beneficiará muito das 'Gavetas de Energia' do Módulo 3, que estruturam as atividades de acordo com seus horários de mais e menos energia, sem rigidez.";
   } else if (overloadPercentage >= 55) {
     profileName = "Perfil Paralisia por Sobrecarga ⏳";
     profileDesc = "Sua maior barreira é o início das tarefas. Quando vê uma lista longa, sua mente entra em travamento automático (fuga cognitiva) e busca refúgio em distrações rápidas.";

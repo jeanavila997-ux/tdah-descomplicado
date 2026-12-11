@@ -54,7 +54,6 @@ export const ValueCalculator: React.FC<ValueCalculatorProps> = ({ isBionic }) =>
           />
           <div className="flex justify-between text-[10px] text-brand-text/40 font-mono mt-1">
             <span>1h (Mínimo)</span>
-            <span>4h (Média TDAH)</span>
             <span>8h (Sério bloqueio)</span>
           </div>
         </div>

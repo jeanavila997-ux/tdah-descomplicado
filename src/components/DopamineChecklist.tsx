@@ -32,13 +32,13 @@ export const DopamineChecklist: React.FC<DopamineChecklistProps> = ({ isBionic }
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
         <div>
           <span className="text-xs font-mono font-bold text-brand-primary uppercase tracking-widest">
-            Mapeamento Dopaminérgico 🎯
+            Mapeamento de Foco 🎯
           </span>
           <h3 className="font-display text-xl md:text-2xl font-bold text-brand-text mt-1">
             Quais dessas batalhas você luta diariamente?
           </h3>
           <p className="text-xs md:text-sm text-brand-text/60 mt-1">
-            Selecione uma ou mais opções abaixo e descubra sua cura neuro-compatível.
+            Selecione uma ou mais opções abaixo e descubra uma estratégia para o seu caso.
           </p>
         </div>
         <button
