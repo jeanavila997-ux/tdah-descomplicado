@@ -24,15 +24,12 @@ def compile_ebook():
         print(f"Compilando: {file}")
         with open(filepath, "r", encoding="utf-8") as f:
             text = f.read().strip()
-            if text.startswith("# Sistema Atrito Zero") and extract_number(file) == 0:
-                # Capa do PDF vem do template; o 00_intro vira a abertura após a capa.
-                pass
-            if text and file != "00_intro.md":
-                parts.append(text)
-            elif text and file == "00_intro.md":
-                # Remove o título duplicado (a capa do PDF já traz o nome do produto)
-                text = re.sub(r"^#\s*Sistema Atrito Zero\s*\n+", "", text)
-                parts.append(text)
+        if not text:
+            continue
+        if file == "00_intro.md":
+            # Remove o título duplicado (a capa do PDF já traz o nome do produto)
+            text = re.sub(r"^#\s*Sistema Atrito Zero\s*\n+", "", text)
+        parts.append(text)
 
     compiled = "\n\n---\n\n".join(parts)
 
