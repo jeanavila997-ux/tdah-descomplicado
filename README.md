@@ -60,7 +60,7 @@ playwright install chromium
 python scripts/export_ebook_pdf.py      # gera content/sistema-atrito-zero.pdf (não copia para public/)
 ```
 
-**Atenção:** o PDF é conteúdo pago e não pode ficar em `public/`, porque tudo ali vai para o build e fica acessível por URL direta. A entrega do ebook somente a compradores ainda não foi implementada; ver `plano-melhorias/plano-completo.md`.
+**Atenção:** o PDF e o `leitor.html` ficam em `content/` e nunca podem ir para `public/`, que é publicado sem login. O build falha se esses arquivos aparecerem em `dist/` (`scripts/check-dist.mjs`). A entrega do ebook somente a compradores ainda não foi implementada; ver `plano-melhorias/plano-completo.md`.
 
 ## Deploy
 
