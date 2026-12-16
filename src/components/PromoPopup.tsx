@@ -1,30 +1,42 @@
 import {useEffect, useRef, useState} from 'react';
+import {buildCheckoutUrl} from '../checkout';
 
 /**
- * PromoPopup — pop-up de divulgação (plano-ebooksaude-revisado.txt, seção 5.6).
- * Mostra 1x por session (sessionStorage), 12s após o carregamento.
- * Fecha por X, tecla ESC ou clique no fundo. Pop-up estático, sem CTA de checkout.
+ * PromoPopup — pop-up de divulgação do produto real (e-book Sistema Atrito Zero,
+ * R$ 47, checkout Cakto, garantia de 7 dias).
+ * Mostra 1x por sessão (sessionStorage), 12s após o carregamento.
+ * Fecha por X, tecla ESC ou clique no fundo. O CTA vai para o checkout da Cakto
+ * repassando os parâmetros de campanha (UTM) da URL, como o resto da página.
  */
 
-const OFERTA = '20% de desconto no primeiro período';
-const CODIGO = 'UWEJEANAVLAH';
-const LINK_OFICIAL = 'https://www.hostinger.com/br?REFERRALCODE=UWEJEANAVLAH';
-
 const RECEBE = [
-  {icone: '📋', titulo: 'Plano Personalizado', texto: 'alimentação adequada ao seu tipo biológico'},
-  {icone: '🧠', titulo: 'Mapeamento Mental', texto: 'entendimento completo do seu padrão alimentar'},
-  {icone: '📱', titulo: 'Acompanhamento Digital', texto: 'acesso ao app com trackers e lembretes'},
-  {icone: '👥', titulo: 'Comunidade Exclusiva', texto: 'grupo de apoio com objetivos similares'},
-  {icone: '🎯', titulo: 'Sessões de Coaching', texto: 'orientação personalizada semanal'},
+  {
+    icone: '🎯',
+    titulo: 'Módulo 1 — Hack do Hiperfoco Consciente',
+    texto: 'a física da paralisia + protocolo de aquecimento cognitivo em 3 minutos',
+  },
+  {
+    icone: '🧠',
+    titulo: 'Módulo 2 — Segundo Cérebro de Atrito Zero',
+    texto: 'regra dos 3 cliques e lembretes invisíveis, com planner incluso',
+  },
+  {
+    icone: '📋',
+    titulo: 'Módulo 3 — Planejamento Não Linear',
+    texto: 'listas e calendários que aceitam a flutuação do seu ânimo',
+  },
+  {
+    icone: '🎁',
+    titulo: 'Bônus — Guia de Resgate de Foco',
+    texto: '6 roteiros guiados de 5 minutos para reverter crises de procrastinação',
+  },
 ];
 
 const BENEFICIOS = [
-  'Perda de peso saudável sem fome constante',
-  'Energia constante durante o dia',
-  'Sono de qualidade melhorado',
-  'Clareza mental e foco aumentados',
-  'Redução de inflamações corporais',
-  'Melhora nos exames de sangue',
+  {icone: '🎯', texto: 'Hiperfoco sob demanda — menos correria na véspera da entrega'},
+  {icone: '⏳', texto: 'Zera a paralisia inicial com metas de 5 minutos'},
+  {icone: '🧠', texto: 'Menos coisas para guardar de cabeça'},
+  {icone: '⚖️', texto: 'Recompensas rápidas que aumentam a energia diária'},
 ];
 
 const STORAGE_KEY = 'atrito-zero-popup:fechado';
@@ -107,22 +119,22 @@ export default function PromoPopup() {
         <div className="bg-gradient-to-br from-brand-primary to-brand-accent px-6 py-5 text-center text-white">
           <div className="text-3xl">🚀</div>
           <h2 className="mt-1.5 text-lg font-bold leading-snug">
-            Sistema Atrito Zero — Transformando sua saúde
+            Sistema Atrito Zero — Produtividade neuro-compatível
           </h2>
           <p className="mt-1 text-sm text-white/85">
-            Você já tentou emagrecer, ganhar energia ou melhorar sua saúde, mas desistiu no meio do caminho?
+            A culpa não é da sua força de vontade — é do método tradicional.
           </p>
         </div>
 
         <div className="px-6 py-5">
           <p className="text-sm leading-relaxed text-slate-600">
-            O <strong className="text-slate-800">Sistema Atrito Zero</strong> foi criado para mudar essa história.
-            Não é mais outra dieta restritiva ou exercício exaustivo. É um sistema completo de
-            otimização metabólica que trabalha <strong className="text-slate-800">com o seu corpo, não contra ele</strong>.
+            Um sistema de produtividade desenhado <strong className="text-slate-800">para mentes
+            aceleradas</strong>, com ou sem laudo de TDAH. Nada longo: texto de leitura curta
+            pensado para foco curto.
           </p>
 
           <h3 className="mt-5 text-xs font-bold tracking-wide text-brand-primary uppercase">
-            ✅ O que você vai receber
+            ✅ O que você recebe hoje
           </h3>
           <ul className="mt-2 space-y-1.5">
             {RECEBE.map(({icone, titulo, texto}) => (
@@ -136,57 +148,45 @@ export default function PromoPopup() {
           </ul>
 
           <h3 className="mt-5 text-xs font-bold tracking-wide text-brand-primary uppercase">
-            🌟 Benefícios comprovados
+            🌟 O que muda na prática
           </h3>
           <ul className="mt-2 space-y-1">
-            {BENEFICIOS.map((b) => (
-              <li key={b} className="flex items-start gap-2 text-sm leading-snug text-slate-600">
-                <span aria-hidden="true" className="mt-0.5 shrink-0">✅</span>
-                {b}
+            {BENEFICIOS.map(({icone, texto}) => (
+              <li key={texto} className="flex items-start gap-2 text-sm leading-snug text-slate-600">
+                <span aria-hidden="true" className="mt-0.5 shrink-0">{icone}</span>
+                {texto}
               </li>
             ))}
           </ul>
 
           <div className="mt-5 rounded-xl border-2 border-dashed border-brand-primary bg-brand-highlight p-4 text-center">
             <p className="text-[15px] leading-snug text-slate-800">
-              <strong>{OFERTA}</strong> ao usar o código:
+              Tudo isso por <strong className="text-2xl font-extrabold text-brand-primary">R$ 47</strong>,
+              com <strong>acesso imediato</strong>
             </p>
-            <p className="mt-2 inline-block rounded-lg bg-brand-primary px-3.5 py-1.5 font-mono text-sm font-bold tracking-wider text-white">
-              {CODIGO}
-            </p>
-            <p className="mt-2 text-[11px] leading-snug text-slate-500">
-              Válido apenas para novos assinantes via link oficial. Não vale para renovação
-              nem compra já feita. Não acumula com outros cupons.
+            <p className="mt-1.5 text-[13px] leading-snug text-slate-600">
+              🛡️ Garantia de <strong>7 dias</strong>, sem perguntas: um e-mail dentro do
+              prazo e o reembolso é 100%.
             </p>
           </div>
 
-          <h3 className="mt-5 text-xs font-bold tracking-wide text-brand-primary uppercase">
-            📅 Como começar
-          </h3>
-          <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm leading-snug text-slate-600">
-            <li>Clique no botão abaixo para acessar o site oficial</li>
-            <li>
-              Use o código <strong className="font-mono text-brand-primary">{CODIGO}</strong> para
-              garantir {OFERTA.toLowerCase()}
-            </li>
-            <li>Preencha o questionário inicial</li>
-            <li>Receba seu plano personalizado em até 24h</li>
+          <ol className="mt-5 list-decimal space-y-1 pl-5 text-sm leading-snug text-slate-600">
+            <li>Clique no botão abaixo</li>
+            <li>Pagamento seguro em segundos</li>
+            <li>Acesso imediato — comece hoje pelo protocolo de 3 minutos</li>
           </ol>
 
           <a
-            href={LINK_OFICIAL}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
+            href={buildCheckoutUrl()}
             className="mt-5 block rounded-xl bg-brand-primary px-4 py-3.5 text-center text-sm font-bold text-white shadow-lg transition hover:bg-brand-primary/85"
           >
-            ACESSAR SITE OFICIAL COM DESCONTO →
+            Quero Meu Acesso Imediato →
           </a>
         </div>
 
         <div className="border-t border-slate-100 px-6 py-3 text-center text-[11px] leading-relaxed text-slate-400">
-          Desenvolvido por Jean Carlos de Avila — Sistemas de otimização de saúde pessoal
-          <br />
-          Código de indicação válido até 31/12/2026
+          Material educativo. Não é diagnóstico e não substitui avaliação ou
+          acompanhamento profissional.
         </div>
       </div>
     </div>
